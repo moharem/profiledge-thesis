@@ -1,0 +1,173 @@
+{
+  "id": "p038",
+  "ms": 13464,
+  "error": "",
+  "normalized": {
+    "title": "Customer Success Manager",
+    "company": "DONE!Berlin",
+    "location": "Berlin, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Business Consulting and Services",
+    "requirements": [
+      "3+ years of work experience with Customer Success",
+      "3+ years of work experience with Project Stakeholder Management",
+      "Multiple years of experience in customer success, account or partner management in a B2B platform, SaaS or logistics-tech environment",
+      "A track record of moving KPIs, not just maintaining relationships",
+      "Hands-on with data: comfortable in Looker, Mixpanel or SQL/BigQuery, and able to turn numbers into a clear story",
+      "Experience with technical products and integrations, and credibility with engineers and product managers",
+      "Strong structuring and communication skills for business reviews, management reports and action follow-up",
+      "Fluent English, both written and spoken"
+    ],
+    "responsibilities": [
+      "Own customer relationships: Act as the main contact for connected customers across markets, from onboarding through to steady-state growth",
+      "Drive customer performance: Own adoption and performance KPIs per customer, such as platform utilisation and integration health, and deliver measurable improvement",
+      "Resolve blockers: Spot what is holding customers back and bring in the right GLS/NXT teams to solve it",
+      "Shape the roadmap: Turn customer requirements into prioritised roadmap input, and separate market-specific requests from true platform needs",
+      "Generate insights: Use platform and operational data (Looker, BigQuery, Mixpanel) to produce insights that customers act on, and share best practices across customers and markets",
+      "Run a structured engagement rhythm: Lead monthly reviews and quarterly deep-dives per customer and track the actions that come out of them",
+      "Build growth cases: Identify growth opportunities per market and build the business case for them"
+    ],
+    "nice_to_have": [],
+    "keywords": [
+      "Customer Success",
+      "Account Management",
+      "B2B SaaS",
+      "Logistics-tech",
+      "KPI Management",
+      "Looker",
+      "Mixpanel",
+      "SQL",
+      "BigQuery",
+      "Data Analysis",
+      "Technical Products",
+      "Integration Management",
+      "Stakeholder Management",
+      "Out-of-home delivery",
+      "Platform adoption",
+      "Customer onboarding",
+      "Business reviews",
+      "Cross-functional collaboration"
+    ],
+    "licences": [],
+    "experience_years": [
+      {
+        "years": 3,
+        "area": "Customer Success"
+      },
+      {
+        "years": 3,
+        "area": "Project Stakeholder Management"
+      }
+    ],
+    "language_requirements": [
+      {
+        "language": "English",
+        "level": "fluent"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Customer Success Management",
+        "ad_name": "Customer Success",
+        "category": "Technical"
+      },
+      {
+        "name": "Account Management",
+        "ad_name": "account or partner management",
+        "category": "Technical"
+      },
+      {
+        "name": "Stakeholder Management",
+        "ad_name": "Project Stakeholder Management",
+        "category": "Soft"
+      },
+      {
+        "name": "KPI Management",
+        "ad_name": "KPIs",
+        "category": "Technical"
+      },
+      {
+        "name": "Looker",
+        "ad_name": "Looker",
+        "category": "Tools"
+      },
+      {
+        "name": "Mixpanel",
+        "ad_name": "Mixpanel",
+        "category": "Tools"
+      },
+      {
+        "name": "SQL",
+        "ad_name": "SQL",
+        "category": "Technical"
+      },
+      {
+        "name": "BigQuery",
+        "ad_name": "BigQuery",
+        "category": "Tools"
+      },
+      {
+        "name": "Data Analysis",
+        "ad_name": "data",
+        "category": "Technical"
+      },
+      {
+        "name": "Business Communication",
+        "ad_name": "communication skills for business reviews",
+        "category": "Soft"
+      },
+      {
+        "name": "Cross-functional Collaboration",
+        "ad_name": "influence teams you do not manage, across functions",
+        "category": "Soft"
+      },
+      {
+        "name": "Platform Adoption",
+        "ad_name": "adoption and performance KPIs",
+        "category": "Technical"
+      },
+      {
+        "name": "Customer Onboarding",
+        "ad_name": "onboarding",
+        "category": "Technical"
+      },
+      {
+        "name": "Integration Management",
+        "ad_name": "technical products and integrations",
+        "category": "Technical"
+      }
+    ],
+    "summary": "DONE!Berlin is seeking a Customer Success Manager to own and develop relationships with customers using GLS/NXT's out-of-home delivery platform. The role involves driving customer performance, resolving blockers, and using data to generate insights across multiple markets. The ideal candidate has 3+ years of customer success and stakeholder management experience in B2B SaaS or logistics-tech, with strong data analysis skills and the ability to influence cross-functional teams."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr1bmPx6rm3TNYwwUqt9",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Customer Success Manager\",\n  \"company\": \"DONE!Berlin\",\n  \"location\": \"Berlin, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Business Consulting and Services\",\n  \"requirements\": [\n    \"3+ years of work experience with Customer Success\",\n    \"3+ years of work experience with Project Stakeholder Management\",\n    \"Multiple years of experience in customer success, account or partner management in a B2B platform, SaaS or logistics-tech environment\",\n    \"A track record of moving KPIs, not just maintaining relationships\",\n    \"Hands-on with data: comfortable in Looker, Mixpanel or SQL/BigQuery, and able to turn numbers into a clear story\",\n    \"Experience with technical products and integrations, and credibility with engineers and product managers\",\n    \"Strong structuring and communication skills for business reviews, management reports and action follow-up\",\n    \"Fluent English, both written and spoken\"\n  ],\n  \"responsibilities\": [\n    \"Own customer relationships: Act as the main contact for connected customers across markets, from onboarding through to steady-state growth\",\n    \"Drive customer performance: Own adoption and performance KPIs per customer, such as platform utilisation and integration health, and deliver measurable improvement\",\n    \"Resolve blockers: Spot what is holding customers back and bring in the right GLS/NXT teams to solve it\",\n    \"Shape the roadmap: Turn customer requirements into prioritised roadmap input, and separate market-specific requests from true platform needs\",\n    \"Generate insights: Use platform and operational data (Looker, BigQuery, Mixpanel) to produce insights that customers act on, and share best practices across customers and markets\",\n    \"Run a structured engagement rhythm: Lead monthly reviews and quarterly deep-dives per customer and track the actions that come out of them\",\n    \"Build growth cases: Identify growth opportunities per market and build the business case for them\"\n  ],\n  \"nice_to_have\": [],\n  \"keywords\": [\n    \"Customer Success\",\n    \"Account Management\",\n    \"B2B SaaS\",\n    \"Logistics-tech\",\n    \"KPI Management\",\n    \"Looker\",\n    \"Mixpanel\",\n    \"SQL\",\n    \"BigQuery\",\n    \"Data Analysis\",\n    \"Technical Products\",\n    \"Integration Management\",\n    \"Stakeholder Management\",\n    \"Out-of-home delivery\",\n    \"Platform adoption\",\n    \"Customer onboarding\",\n    \"Business reviews\",\n    \"Cross-functional collaboration\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 3,\n      \"area\": \"Customer Success\"\n    },\n    {\n      \"years\": 3,\n      \"area\": \"Project Stakeholder Management\"\n    }\n  ],\n  \"language_requirements\": [\n    {\n      \"language\": \"English\",\n      \"level\": \"fluent\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Customer Success Management\",\n      \"ad_name\": \"Customer Success\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Account Management\",\n      \"ad_name\": \"account or partner management\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Stakeholder Management\",\n      \"ad_name\": \"Project Stakeholder Management\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"KPI Management\",\n      \"ad_name\": \"KPIs\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Looker\",\n      \"ad_name\": \"Looker\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Mixpanel\",\n      \"ad_name\": \"Mixpanel\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"SQL\",\n      \"ad_name\": \"SQL\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"BigQuery\",\n      \"ad_name\": \"BigQuery\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Data Analysis\",\n      \"ad_name\": \"data\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Business Communication\",\n      \"ad_name\": \"communication skills for business reviews\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Cross-functional Collaboration\",\n      \"ad_name\": \"influence teams you do not manage, across functions\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Platform Adoption\",\n      \"ad_name\": \"adoption and performance KPIs\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Customer Onboarding\",\n      \"ad_name\": \"onboarding\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Integration Management\",\n      \"ad_name\": \"technical products and integrations\",\n      \"category\": \"Technical\"\n    }\n  ],\n  \"summary\": \"DONE!Berlin is seeking a Customer Success Manager to own and develop relationships with customers using GLS/NXT's out-of-home delivery platform. The role involves driving customer performance, resolving blockers, and using data to generate insights across multiple markets. The ideal candidate has 3+ years of customer success and stakeholder management experience in B2B SaaS or logistics-tech, with strong data analysis skills and the ability to influence cross-functional teams.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 8536,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1347,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

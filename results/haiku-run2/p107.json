@@ -1,0 +1,108 @@
+{
+  "id": "p107",
+  "ms": 6404,
+  "error": "",
+  "normalized": {
+    "title": "AI Engineer",
+    "company": "Mastra",
+    "location": "Remote",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "AI/ML framework development",
+    "requirements": [
+      "Shipped agents and agentic applications into production",
+      "Tuned and tweaked agents to improve accuracy",
+      "Ability to benchmark results against existing datasets or intelligently create benchmarks",
+      "Experience building features for understanding traces and evaluating agent behavior",
+      "Experience running experiments on AI primitives and investigating performance"
+    ],
+    "responsibilities": [
+      "Build features that help developers understand their agents' behavior, evaluate performance, and improve them over time",
+      "Work on agentic features including Trace intelligence, Autoevals, Suggestions, and Rollouts",
+      "Run experiments on Mastra's primitives to investigate performance and identify areas for improvement",
+      "Benchmark Mastra primitives against industry-standard datasets and use results to fine-tune configuration",
+      "Turn experimental findings into capabilities developers can use in their own applications",
+      "Move between experiments, benchmarks, and product code to shape the framework"
+    ],
+    "nice_to_have": [],
+    "keywords": [
+      "AI agents",
+      "Agent evaluation",
+      "Benchmarking",
+      "Trace intelligence",
+      "Autoevals",
+      "Agent learning",
+      "TypeScript",
+      "Open-source",
+      "Production deployment",
+      "Performance tuning",
+      "Agentic applications"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [],
+    "skills": [
+      {
+        "name": "AI agent development",
+        "ad_name": "agents and agentic applications",
+        "category": "Technical"
+      },
+      {
+        "name": "Agent evaluation",
+        "ad_name": "evaluating agent behavior",
+        "category": "Technical"
+      },
+      {
+        "name": "Benchmarking",
+        "ad_name": "benchmark",
+        "category": "Technical"
+      },
+      {
+        "name": "Performance tuning",
+        "ad_name": "Tuned and tweaked",
+        "category": "Technical"
+      },
+      {
+        "name": "Experimental design",
+        "ad_name": "experiments",
+        "category": "Technical"
+      },
+      {
+        "name": "TypeScript",
+        "ad_name": "TypeScript",
+        "category": "Technical"
+      }
+    ],
+    "summary": "Mastra is seeking an AI Engineer to build features for understanding, evaluating, and improving AI agents within their open-source TypeScript framework. You'll work on agentic features like Trace intelligence and Agent Learning, running experiments and benchmarks to enhance agent performance and configuration. This is a hands-on role combining experimental work with product development on a rapidly growing framework backed by Y Combinator."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr25rZ35guRfrFHgR5gv",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"AI Engineer\",\n  \"company\": \"Mastra\",\n  \"location\": \"Remote\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"AI/ML framework development\",\n  \"requirements\": [\n    \"Shipped agents and agentic applications into production\",\n    \"Tuned and tweaked agents to improve accuracy\",\n    \"Ability to benchmark results against existing datasets or intelligently create benchmarks\",\n    \"Experience building features for understanding traces and evaluating agent behavior\",\n    \"Experience running experiments on AI primitives and investigating performance\"\n  ],\n  \"responsibilities\": [\n    \"Build features that help developers understand their agents' behavior, evaluate performance, and improve them over time\",\n    \"Work on agentic features including Trace intelligence, Autoevals, Suggestions, and Rollouts\",\n    \"Run experiments on Mastra's primitives to investigate performance and identify areas for improvement\",\n    \"Benchmark Mastra primitives against industry-standard datasets and use results to fine-tune configuration\",\n    \"Turn experimental findings into capabilities developers can use in their own applications\",\n    \"Move between experiments, benchmarks, and product code to shape the framework\"\n  ],\n  \"nice_to_have\": [],\n  \"keywords\": [\n    \"AI agents\",\n    \"Agent evaluation\",\n    \"Benchmarking\",\n    \"Trace intelligence\",\n    \"Autoevals\",\n    \"Agent learning\",\n    \"TypeScript\",\n    \"Open-source\",\n    \"Production deployment\",\n    \"Performance tuning\",\n    \"Agentic applications\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [],\n  \"language_requirements\": [],\n  \"skills\": [\n    {\n      \"name\": \"AI agent development\",\n      \"ad_name\": \"agents and agentic applications\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Agent evaluation\",\n      \"ad_name\": \"evaluating agent behavior\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Benchmarking\",\n      \"ad_name\": \"benchmark\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Performance tuning\",\n      \"ad_name\": \"Tuned and tweaked\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Experimental design\",\n      \"ad_name\": \"experiments\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"TypeScript\",\n      \"ad_name\": \"TypeScript\",\n      \"category\": \"Technical\"\n    }\n  ],\n  \"summary\": \"Mastra is seeking an AI Engineer to build features for understanding, evaluating, and improving AI agents within their open-source TypeScript framework. You'll work on agentic features like Trace intelligence and Agent Learning, running experiments and benchmarks to enhance agent performance and configuration. This is a hands-on role combining experimental work with product development on a rapidly growing framework backed by Y Combinator.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2699,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 725,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

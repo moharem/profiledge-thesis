@@ -1,0 +1,153 @@
+{
+  "id": "p074",
+  "ms": 10812,
+  "error": "",
+  "normalized": {
+    "title": "Cloud Engineer",
+    "company": "Michael Page",
+    "location": "Hamburg, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Telecommunications",
+    "requirements": [
+      "Experience in designing and developing cloud architectures in Microsoft Azure",
+      "Knowledge of Infrastructure as Code (particularly Terraform), software development, and Docker",
+      "Familiarity with current development frameworks",
+      "Ability to work into technical topics and derive necessary measures",
+      "Completed degree in Computer Science or a technical/natural science field (MINT)",
+      "Several years of professional experience in IT or consulting",
+      "Strong interest in modern IT technologies",
+      "Ability for analytical and strategic thinking",
+      "Goal orientation and willingness to take responsibility"
+    ],
+    "responsibilities": [
+      "Active monitoring of the private cloud and execution of corresponding control tasks",
+      "Active content development of the private cloud, including the possibility of taking on sub-project management",
+      "Active design and maintenance of internal cloud architecture using Infrastructure as Code in Microsoft Azure",
+      "Verification of service delivery regarding quality and contract compliance, and initiation of corrective measures or escalations if necessary",
+      "Analysis and implementation of requirements to meet regulatory and legal requirements in the cloud architecture",
+      "Advising application development regarding cloud technology and DevOps",
+      "Participation in projects, including the possibility of taking on project or sub-project management",
+      "Updating documentation and ensuring quality according to applicable quality guidelines in the area of responsibility"
+    ],
+    "nice_to_have": [
+      "Knowledge of Google Cloud"
+    ],
+    "keywords": [
+      "Microsoft Azure",
+      "Infrastructure as Code",
+      "Terraform",
+      "Docker",
+      "Cloud architecture",
+      "DevOps",
+      "Google Cloud",
+      "Private Cloud",
+      "Cloud-First strategy",
+      "Development frameworks",
+      "Cloud security",
+      "Regulatory compliance",
+      "Project management"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [],
+    "skills": [
+      {
+        "name": "Cloud architecture design",
+        "ad_name": "Gestaltung und Weiterentwicklung von Cloud-Architekturen",
+        "category": "Technical"
+      },
+      {
+        "name": "Microsoft Azure",
+        "ad_name": "Microsoft Azure",
+        "category": "Tools"
+      },
+      {
+        "name": "Infrastructure as Code",
+        "ad_name": "Infrastructure as Code",
+        "category": "Technical"
+      },
+      {
+        "name": "Terraform",
+        "ad_name": "Terraform",
+        "category": "Tools"
+      },
+      {
+        "name": "Docker",
+        "ad_name": "Docker",
+        "category": "Tools"
+      },
+      {
+        "name": "Software development",
+        "ad_name": "Softwareentwicklung",
+        "category": "Technical"
+      },
+      {
+        "name": "DevOps",
+        "ad_name": "DevOps",
+        "category": "Technical"
+      },
+      {
+        "name": "Google Cloud",
+        "ad_name": "Google Cloud",
+        "category": "Tools"
+      },
+      {
+        "name": "Cloud monitoring",
+        "ad_name": "Überwachung der Private Cloud",
+        "category": "Technical"
+      },
+      {
+        "name": "Analytical thinking",
+        "ad_name": "analytischem Denken",
+        "category": "Soft"
+      },
+      {
+        "name": "Strategic thinking",
+        "ad_name": "strategischem Denken",
+        "category": "Soft"
+      },
+      {
+        "name": "Project management",
+        "ad_name": "Projektleitungen",
+        "category": "Soft"
+      },
+      {
+        "name": "Technical documentation",
+        "ad_name": "Dokumentation",
+        "category": "Technical"
+      }
+    ],
+    "summary": "This is a Cloud Engineer role at a telecommunications company in Hamburg, focused on designing, developing, and maintaining cloud architectures in Microsoft Azure using Infrastructure as Code and DevOps practices. The position involves monitoring private cloud infrastructure, advising development teams, managing projects, and ensuring compliance with regulatory requirements in a modern, cloud-first IT environment."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSwwNouZ5e8zpydPXHKF",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Cloud Engineer\",\n  \"company\": \"Michael Page\",\n  \"location\": \"Hamburg, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Telecommunications\",\n  \"requirements\": [\n    \"Experience in designing and developing cloud architectures in Microsoft Azure\",\n    \"Knowledge of Infrastructure as Code (particularly Terraform), software development, and Docker\",\n    \"Familiarity with current development frameworks\",\n    \"Ability to work into technical topics and derive necessary measures\",\n    \"Completed degree in Computer Science or a technical/natural science field (MINT)\",\n    \"Several years of professional experience in IT or consulting\",\n    \"Strong interest in modern IT technologies\",\n    \"Ability for analytical and strategic thinking\",\n    \"Goal orientation and willingness to take responsibility\"\n  ],\n  \"responsibilities\": [\n    \"Active monitoring of the private cloud and execution of corresponding control tasks\",\n    \"Active content development of the private cloud, including the possibility of taking on sub-project management\",\n    \"Active design and maintenance of internal cloud architecture using Infrastructure as Code in Microsoft Azure\",\n    \"Verification of service delivery regarding quality and contract compliance, and initiation of corrective measures or escalations if necessary\",\n    \"Analysis and implementation of requirements to meet regulatory and legal requirements in the cloud architecture\",\n    \"Advising application development regarding cloud technology and DevOps\",\n    \"Participation in projects, including the possibility of taking on project or sub-project management\",\n    \"Updating documentation and ensuring quality according to applicable quality guidelines in the area of responsibility\"\n  ],\n  \"nice_to_have\": [\n    \"Knowledge of Google Cloud\"\n  ],\n  \"keywords\": [\n    \"Microsoft Azure\",\n    \"Infrastructure as Code\",\n    \"Terraform\",\n    \"Docker\",\n    \"Cloud architecture\",\n    \"DevOps\",\n    \"Google Cloud\",\n    \"Private Cloud\",\n    \"Cloud-First strategy\",\n    \"Development frameworks\",\n    \"Cloud security\",\n    \"Regulatory compliance\",\n    \"Project management\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 0,\n      \"area\": \"IT or consulting\"\n    }\n  ],\n  \"language_requirements\": [],\n  \"skills\": [\n    {\n      \"name\": \"Cloud architecture design\",\n      \"ad_name\": \"Gestaltung und Weiterentwicklung von Cloud-Architekturen\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Microsoft Azure\",\n      \"ad_name\": \"Microsoft Azure\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Infrastructure as Code\",\n      \"ad_name\": \"Infrastructure as Code\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Terraform\",\n      \"ad_name\": \"Terraform\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Docker\",\n      \"ad_name\": \"Docker\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Software development\",\n      \"ad_name\": \"Softwareentwicklung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"DevOps\",\n      \"ad_name\": \"DevOps\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Google Cloud\",\n      \"ad_name\": \"Google Cloud\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Cloud monitoring\",\n      \"ad_name\": \"Überwachung der Private Cloud\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Analytical thinking\",\n      \"ad_name\": \"analytischem Denken\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Strategic thinking\",\n      \"ad_name\": \"strategischem Denken\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Project management\",\n      \"ad_name\": \"Projektleitungen\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Technical documentation\",\n      \"ad_name\": \"Dokumentation\",\n      \"category\": \"Technical\"\n    }\n  ],\n  \"summary\": \"This is a Cloud Engineer role at a telecommunications company in Hamburg, focused on designing, developing, and maintaining cloud architectures in Microsoft Azure using Infrastructure as Code and DevOps practices. The position involves monitoring private cloud infrastructure, advising development teams, managing projects, and ensuring compliance with regulatory requirements in a modern, cloud-first IT environment.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4216,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1106,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

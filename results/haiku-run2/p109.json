@@ -1,0 +1,150 @@
+{
+  "id": "p109",
+  "ms": 9713,
+  "error": "",
+  "normalized": {
+    "title": "Data Platform Engineer",
+    "company": "Magentic",
+    "location": "London, United Kingdom",
+    "employment_type": "Full-time",
+    "salary_range": "£125,000 - £140,000 per annum",
+    "industry": "AI/Procurement software",
+    "requirements": [
+      "Experience at tech and product-driven companies with focus on data quality, DataOps and data management at scale",
+      "Experience developing data warehouses/lakehouses",
+      "Experience with a variety of tools across the data stack",
+      "Ability to design and implement data solutions end-to-end",
+      "Comfortable managing own CI/CD and integrations",
+      "Ability to communicate with both technical and non-technical stakeholders",
+      "Design, implement and operate ingestion pipelines processing high-volume data from global supply chain and procurement systems",
+      "Define, evolve, and manage data schemas and catalogues from raw staging to high-quality analytics and feature stores",
+      "Build end-to-end monitoring and observability for pipelines: owning data quality, latency, completeness, and lineage at every stage",
+      "Champion secure, governed data practices",
+      "Collaborate closely with AI, Platform, and Product teams, provisioning data sets, feature tables, and contracts for analytics and machine learning at scale"
+    ],
+    "responsibilities": [
+      "Design, implement and operate ingestion pipelines processing high-volume data from global supply chain and procurement systems",
+      "Define, evolve, and manage data schemas and catalogues—from raw staging to high-quality analytics and feature stores",
+      "Build end-to-end monitoring and observability for your pipelines: owning data quality, latency, completeness, and lineage at every stage",
+      "Champion secure, governed data practices",
+      "Collaborate closely with AI, Platform, and Product teams, provisioning data sets, feature tables, and contracts for analytics and machine learning at scale"
+    ],
+    "nice_to_have": [],
+    "keywords": [
+      "Data ingestion pipelines",
+      "Data warehouses",
+      "Data lakehouses",
+      "Data schemas",
+      "Data catalogues",
+      "Data quality",
+      "DataOps",
+      "Data lineage",
+      "Data observability",
+      "Feature stores",
+      "CI/CD",
+      "ERP systems",
+      "Supply chain data",
+      "Procurement systems",
+      "Data governance",
+      "Analytics",
+      "Machine learning",
+      "Data management"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [],
+    "skills": [
+      {
+        "name": "Data pipeline development",
+        "ad_name": "ingestion pipelines",
+        "category": "Technical"
+      },
+      {
+        "name": "Data warehouse design",
+        "ad_name": "data warehouses",
+        "category": "Technical"
+      },
+      {
+        "name": "Data lakehouse design",
+        "ad_name": "lakehouses",
+        "category": "Technical"
+      },
+      {
+        "name": "Data schema design",
+        "ad_name": "data schemas",
+        "category": "Technical"
+      },
+      {
+        "name": "Data quality management",
+        "ad_name": "data quality",
+        "category": "Technical"
+      },
+      {
+        "name": "DataOps",
+        "ad_name": "DataOps",
+        "category": "Technical"
+      },
+      {
+        "name": "Data lineage",
+        "ad_name": "lineage",
+        "category": "Technical"
+      },
+      {
+        "name": "Data observability",
+        "ad_name": "observability",
+        "category": "Technical"
+      },
+      {
+        "name": "Feature store development",
+        "ad_name": "feature stores",
+        "category": "Technical"
+      },
+      {
+        "name": "CI/CD",
+        "ad_name": "CI/CD",
+        "category": "Tools"
+      },
+      {
+        "name": "Data governance",
+        "ad_name": "governed data practices",
+        "category": "Technical"
+      },
+      {
+        "name": "Stakeholder communication",
+        "ad_name": "communicating with both technical and non-technical stakeholders",
+        "category": "Soft"
+      }
+    ],
+    "summary": "Magentic is seeking a Data Platform Engineer to design and operate data ingestion pipelines and schemas that transform messy procurement data from multiple sources into trustworthy data for AI agents to reason over. You'll own the data foundation serving hundreds of enterprise customers, building end-to-end monitoring, data quality standards, and governance practices while collaborating with AI, Platform, and Product teams. This is a hybrid role in London at a well-funded AI/procurement software company backed by Sequoia Capital."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr26KvKxWhQnL8WnzHtx",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Data Platform Engineer\",\n  \"company\": \"Magentic\",\n  \"location\": \"London, United Kingdom\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"£125,000 - £140,000 per annum\",\n  \"industry\": \"AI/Procurement software\",\n  \"requirements\": [\n    \"Experience at tech and product-driven companies with focus on data quality, DataOps and data management at scale\",\n    \"Experience developing data warehouses/lakehouses\",\n    \"Experience with a variety of tools across the data stack\",\n    \"Ability to design and implement data solutions end-to-end\",\n    \"Comfortable managing own CI/CD and integrations\",\n    \"Ability to communicate with both technical and non-technical stakeholders\",\n    \"Design, implement and operate ingestion pipelines processing high-volume data from global supply chain and procurement systems\",\n    \"Define, evolve, and manage data schemas and catalogues from raw staging to high-quality analytics and feature stores\",\n    \"Build end-to-end monitoring and observability for pipelines: owning data quality, latency, completeness, and lineage at every stage\",\n    \"Champion secure, governed data practices\",\n    \"Collaborate closely with AI, Platform, and Product teams, provisioning data sets, feature tables, and contracts for analytics and machine learning at scale\"\n  ],\n  \"responsibilities\": [\n    \"Design, implement and operate ingestion pipelines processing high-volume data from global supply chain and procurement systems\",\n    \"Define, evolve, and manage data schemas and catalogues—from raw staging to high-quality analytics and feature stores\",\n    \"Build end-to-end monitoring and observability for your pipelines: owning data quality, latency, completeness, and lineage at every stage\",\n    \"Champion secure, governed data practices\",\n    \"Collaborate closely with AI, Platform, and Product teams, provisioning data sets, feature tables, and contracts for analytics and machine learning at scale\"\n  ],\n  \"nice_to_have\": [],\n  \"keywords\": [\n    \"Data ingestion pipelines\",\n    \"Data warehouses\",\n    \"Data lakehouses\",\n    \"Data schemas\",\n    \"Data catalogues\",\n    \"Data quality\",\n    \"DataOps\",\n    \"Data lineage\",\n    \"Data observability\",\n    \"Feature stores\",\n    \"CI/CD\",\n    \"ERP systems\",\n    \"Supply chain data\",\n    \"Procurement systems\",\n    \"Data governance\",\n    \"Analytics\",\n    \"Machine learning\",\n    \"Data management\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [],\n  \"language_requirements\": [],\n  \"skills\": [\n    {\n      \"name\": \"Data pipeline development\",\n      \"ad_name\": \"ingestion pipelines\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data warehouse design\",\n      \"ad_name\": \"data warehouses\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data lakehouse design\",\n      \"ad_name\": \"lakehouses\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data schema design\",\n      \"ad_name\": \"data schemas\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data quality management\",\n      \"ad_name\": \"data quality\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"DataOps\",\n      \"ad_name\": \"DataOps\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data lineage\",\n      \"ad_name\": \"lineage\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data observability\",\n      \"ad_name\": \"observability\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Feature store development\",\n      \"ad_name\": \"feature stores\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"CI/CD\",\n      \"ad_name\": \"CI/CD\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Data governance\",\n      \"ad_name\": \"governed data practices\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Stakeholder communication\",\n      \"ad_name\": \"communicating with both technical and non-technical stakeholders\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"Magentic is seeking a Data Platform Engineer to design and operate data ingestion pipelines and schemas that transform messy procurement data from multiple sources into trustworthy data for AI agents to reason over. You'll own the data foundation serving hundreds of enterprise customers, building end-to-end monitoring, data quality standards, and governance practices while collaborating with AI, Platform, and Product teams. This is a hybrid role in London at a well-funded AI/procurement software company backed by Sequoia Capital.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3390,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1192,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

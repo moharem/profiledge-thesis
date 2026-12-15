@@ -1,0 +1,144 @@
+{
+  "id": "p027",
+  "ms": 11385,
+  "error": "",
+  "normalized": {
+    "title": "Junior Category Manager / Strategischer Einkäufer",
+    "company": "SARIA Germany",
+    "location": "Selm, North Rhine-Westphalia, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Waste management and circular economy",
+    "requirements": [
+      "Successfully completed Bachelor's or Master's degree in Business Administration, Computer Science, or comparable training",
+      "System and process understanding with first practical experience in handling ERP and E-Procurement systems",
+      "Proficient use of MS Office applications",
+      "Pronounced communication skills and enjoyment of exchange with internal and external partners",
+      "Very good German and English language skills in written and spoken form"
+    ],
+    "responsibilities": [
+      "Conduct contract negotiations independently in areas such as software, hardware, IT services, and general services",
+      "Review and continuously improve existing contracts with focus on cost-effectiveness, budget compliance, and independent identification of cost-saving potential",
+      "Validate commercial data in IT environments to ensure transparent cost overview and efficient budget planning",
+      "Manage and monitor contract terms and identify and implement optimization opportunities according to current requirements",
+      "Apply strategic approaches to efficient management and optimization of procurement resources",
+      "Actively participate in and further develop processes, such as software asset management, including contributing own ideas for improvement"
+    ],
+    "nice_to_have": [
+      "Relevant further training in procurement (e.g., procurement processes, negotiation training, BME procurement course)"
+    ],
+    "keywords": [
+      "Contract negotiation",
+      "Contract management",
+      "ERP systems",
+      "E-Procurement",
+      "Budget planning",
+      "Cost control",
+      "Software asset management",
+      "Procurement strategy",
+      "Process optimization",
+      "MS Office",
+      "Commercial data validation"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [
+      {
+        "language": "German",
+        "level": "very good"
+      },
+      {
+        "language": "English",
+        "level": "very good"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Contract negotiation",
+        "ad_name": "Vertragsverhandlungen",
+        "category": "Technical"
+      },
+      {
+        "name": "Contract management",
+        "ad_name": "Vertragsmanagement",
+        "category": "Technical"
+      },
+      {
+        "name": "Budget planning",
+        "ad_name": "Budgetplanung",
+        "category": "Technical"
+      },
+      {
+        "name": "Cost control",
+        "ad_name": "Kosten- und Budgetkontrolle",
+        "category": "Technical"
+      },
+      {
+        "name": "ERP systems",
+        "ad_name": "ERP-Systemen",
+        "category": "Tools"
+      },
+      {
+        "name": "E-Procurement",
+        "ad_name": "E-Procurement-Systemen",
+        "category": "Tools"
+      },
+      {
+        "name": "MS Office",
+        "ad_name": "MS Office",
+        "category": "Tools"
+      },
+      {
+        "name": "Process optimization",
+        "ad_name": "Prozessentwicklung",
+        "category": "Technical"
+      },
+      {
+        "name": "Software asset management",
+        "ad_name": "Software-Asset-Management",
+        "category": "Technical"
+      },
+      {
+        "name": "Resource management",
+        "ad_name": "Ressourcenmanagement",
+        "category": "Technical"
+      },
+      {
+        "name": "Communication",
+        "ad_name": "Kommunikationsstärke",
+        "category": "Soft"
+      }
+    ],
+    "summary": "SARIA Germany seeks a Junior Category Manager / Strategic Procurement Officer to conduct contract negotiations, manage and optimize procurement contracts, and control budgets across software, hardware, IT services, and general services. The role involves ERP and E-Procurement system management, cost analysis, and process development within a circular economy company. This is a full-time hybrid position requiring a Bachelor's or Master's degree and strong German and English language skills."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSwdS1e6zpjvLyWLohPK",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Junior Category Manager / Strategischer Einkäufer\",\n  \"company\": \"SARIA Germany\",\n  \"location\": \"Selm, North Rhine-Westphalia, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Waste management and circular economy\",\n  \"requirements\": [\n    \"Successfully completed Bachelor's or Master's degree in Business Administration, Computer Science, or comparable training\",\n    \"System and process understanding with first practical experience in handling ERP and E-Procurement systems\",\n    \"Proficient use of MS Office applications\",\n    \"Pronounced communication skills and enjoyment of exchange with internal and external partners\",\n    \"Very good German and English language skills in written and spoken form\"\n  ],\n  \"responsibilities\": [\n    \"Conduct contract negotiations independently in areas such as software, hardware, IT services, and general services\",\n    \"Review and continuously improve existing contracts with focus on cost-effectiveness, budget compliance, and independent identification of cost-saving potential\",\n    \"Validate commercial data in IT environments to ensure transparent cost overview and efficient budget planning\",\n    \"Manage and monitor contract terms and identify and implement optimization opportunities according to current requirements\",\n    \"Apply strategic approaches to efficient management and optimization of procurement resources\",\n    \"Actively participate in and further develop processes, such as software asset management, including contributing own ideas for improvement\"\n  ],\n  \"nice_to_have\": [\n    \"Relevant further training in procurement (e.g., procurement processes, negotiation training, BME procurement course)\"\n  ],\n  \"keywords\": [\n    \"Contract negotiation\",\n    \"Contract management\",\n    \"ERP systems\",\n    \"E-Procurement\",\n    \"Budget planning\",\n    \"Cost control\",\n    \"Software asset management\",\n    \"Procurement strategy\",\n    \"Process optimization\",\n    \"MS Office\",\n    \"Commercial data validation\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [],\n  \"language_requirements\": [\n    {\n      \"language\": \"German\",\n      \"level\": \"very good\"\n    },\n    {\n      \"language\": \"English\",\n      \"level\": \"very good\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Contract negotiation\",\n      \"ad_name\": \"Vertragsverhandlungen\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Contract management\",\n      \"ad_name\": \"Vertragsmanagement\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Budget planning\",\n      \"ad_name\": \"Budgetplanung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Cost control\",\n      \"ad_name\": \"Kosten- und Budgetkontrolle\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"ERP systems\",\n      \"ad_name\": \"ERP-Systemen\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"E-Procurement\",\n      \"ad_name\": \"E-Procurement-Systemen\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"MS Office\",\n      \"ad_name\": \"MS Office\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Process optimization\",\n      \"ad_name\": \"Prozessentwicklung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Software asset management\",\n      \"ad_name\": \"Software-Asset-Management\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Resource management\",\n      \"ad_name\": \"Ressourcenmanagement\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Communication\",\n      \"ad_name\": \"Kommunikationsstärke\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"SARIA Germany seeks a Junior Category Manager / Strategic Procurement Officer to conduct contract negotiations, manage and optimize procurement contracts, and control budgets across software, hardware, IT services, and general services. The role involves ERP and E-Procurement system management, cost analysis, and process development within a circular economy company. This is a full-time hybrid position requiring a Bachelor's or Master's degree and strong German and English language skills.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 6148,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1060,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

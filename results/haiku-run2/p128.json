@@ -1,0 +1,194 @@
+{
+  "id": "p128",
+  "ms": 10325,
+  "error": "",
+  "normalized": {
+    "title": "Sales Representative",
+    "company": "PickUp",
+    "location": "Remote",
+    "employment_type": "Full-time",
+    "salary_range": "$60,000 - $80,000 + Commission",
+    "industry": "HR tech",
+    "requirements": [
+      "2+ years of B2C or B2B sales experience",
+      "Proven track record of meeting or exceeding sales quotas",
+      "Excellent verbal and written communication skills",
+      "Strong presentation and negotiation abilities",
+      "Self-motivated with a results-driven approach",
+      "Comfortable with technology and SaaS products",
+      "Experience with CRM tools (HubSpot, Salesforce, etc.)",
+      "High school diploma required"
+    ],
+    "responsibilities": [
+      "Generate new business through outbound prospecting and inbound lead follow-up",
+      "Conduct product demonstrations and consultations with potential customers",
+      "Meet and exceed monthly and quarterly sales targets",
+      "Build and maintain strong relationships with customers throughout their journey",
+      "Collaborate with marketing to optimize lead generation strategies",
+      "Provide feedback to product team based on customer insights",
+      "Maintain accurate records in CRM and provide regular sales forecasts",
+      "Stay up-to-date on product features and competitive landscape"
+    ],
+    "nice_to_have": [
+      "Experience in HR tech, recruiting, or career services",
+      "Background in subscription-based sales",
+      "Bilingual (English/Spanish)",
+      "Experience with social selling and LinkedIn outreach",
+      "Understanding of the job search process and pain points",
+      "Previous startup experience",
+      "Bachelor's degree"
+    ],
+    "keywords": [
+      "B2C sales",
+      "B2B sales",
+      "Sales quotas",
+      "Product demonstrations",
+      "CRM",
+      "HubSpot",
+      "Salesforce",
+      "SaaS",
+      "Lead generation",
+      "Sales forecasting",
+      "Outbound prospecting",
+      "Inbound lead follow-up",
+      "Negotiation",
+      "Customer relationship management",
+      "LinkedIn outreach",
+      "Social selling",
+      "Subscription-based sales",
+      "HR tech",
+      "Recruiting"
+    ],
+    "licences": [],
+    "experience_years": [
+      {
+        "years": 2,
+        "area": "B2C or B2B sales"
+      }
+    ],
+    "language_requirements": [],
+    "skills": [
+      {
+        "name": "B2C sales",
+        "ad_name": "B2C sales",
+        "category": "Technical"
+      },
+      {
+        "name": "B2B sales",
+        "ad_name": "B2B sales",
+        "category": "Technical"
+      },
+      {
+        "name": "Sales quotas",
+        "ad_name": "meeting or exceeding sales quotas",
+        "category": "Technical"
+      },
+      {
+        "name": "Product demonstrations",
+        "ad_name": "product demonstrations",
+        "category": "Technical"
+      },
+      {
+        "name": "Presentation skills",
+        "ad_name": "presentation",
+        "category": "Soft"
+      },
+      {
+        "name": "Negotiation",
+        "ad_name": "negotiation",
+        "category": "Soft"
+      },
+      {
+        "name": "Communication",
+        "ad_name": "verbal and written communication",
+        "category": "Soft"
+      },
+      {
+        "name": "CRM",
+        "ad_name": "CRM tools",
+        "category": "Tools"
+      },
+      {
+        "name": "HubSpot",
+        "ad_name": "HubSpot",
+        "category": "Tools"
+      },
+      {
+        "name": "Salesforce",
+        "ad_name": "Salesforce",
+        "category": "Tools"
+      },
+      {
+        "name": "SaaS",
+        "ad_name": "SaaS products",
+        "category": "Technical"
+      },
+      {
+        "name": "Lead generation",
+        "ad_name": "lead generation",
+        "category": "Technical"
+      },
+      {
+        "name": "Sales forecasting",
+        "ad_name": "sales forecasts",
+        "category": "Technical"
+      },
+      {
+        "name": "Outbound prospecting",
+        "ad_name": "outbound prospecting",
+        "category": "Technical"
+      },
+      {
+        "name": "LinkedIn outreach",
+        "ad_name": "LinkedIn outreach",
+        "category": "Technical"
+      },
+      {
+        "name": "Social selling",
+        "ad_name": "social selling",
+        "category": "Technical"
+      },
+      {
+        "name": "Subscription-based sales",
+        "ad_name": "subscription-based sales",
+        "category": "Technical"
+      },
+      {
+        "name": "Customer relationship management",
+        "ad_name": "customer relationships",
+        "category": "Soft"
+      }
+    ],
+    "summary": "PickUp is seeking a Sales Representative to drive new business and guide job seekers through their career journey using the company's AI-powered job application platform. The role combines outbound prospecting, product demonstrations, and customer relationship management to meet sales targets in a remote, full-time position. Ideal candidates have 2+ years of B2C or B2B sales experience, strong communication skills, and familiarity with CRM tools and SaaS products."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr2DW9fxjoSuXrhra2UA",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Sales Representative\",\n  \"company\": \"PickUp\",\n  \"location\": \"Remote\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"$60,000 - $80,000 + Commission\",\n  \"industry\": \"HR tech\",\n  \"requirements\": [\n    \"2+ years of B2C or B2B sales experience\",\n    \"Proven track record of meeting or exceeding sales quotas\",\n    \"Excellent verbal and written communication skills\",\n    \"Strong presentation and negotiation abilities\",\n    \"Self-motivated with a results-driven approach\",\n    \"Comfortable with technology and SaaS products\",\n    \"Experience with CRM tools (HubSpot, Salesforce, etc.)\",\n    \"High school diploma required\"\n  ],\n  \"responsibilities\": [\n    \"Generate new business through outbound prospecting and inbound lead follow-up\",\n    \"Conduct product demonstrations and consultations with potential customers\",\n    \"Meet and exceed monthly and quarterly sales targets\",\n    \"Build and maintain strong relationships with customers throughout their journey\",\n    \"Collaborate with marketing to optimize lead generation strategies\",\n    \"Provide feedback to product team based on customer insights\",\n    \"Maintain accurate records in CRM and provide regular sales forecasts\",\n    \"Stay up-to-date on product features and competitive landscape\"\n  ],\n  \"nice_to_have\": [\n    \"Experience in HR tech, recruiting, or career services\",\n    \"Background in subscription-based sales\",\n    \"Bilingual (English/Spanish)\",\n    \"Experience with social selling and LinkedIn outreach\",\n    \"Understanding of the job search process and pain points\",\n    \"Previous startup experience\",\n    \"Bachelor's degree\"\n  ],\n  \"keywords\": [\n    \"B2C sales\",\n    \"B2B sales\",\n    \"Sales quotas\",\n    \"Product demonstrations\",\n    \"CRM\",\n    \"HubSpot\",\n    \"Salesforce\",\n    \"SaaS\",\n    \"Lead generation\",\n    \"Sales forecasting\",\n    \"Outbound prospecting\",\n    \"Inbound lead follow-up\",\n    \"Negotiation\",\n    \"Customer relationship management\",\n    \"LinkedIn outreach\",\n    \"Social selling\",\n    \"Subscription-based sales\",\n    \"HR tech\",\n    \"Recruiting\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 2,\n      \"area\": \"B2C or B2B sales\"\n    }\n  ],\n  \"language_requirements\": [],\n  \"skills\": [\n    {\n      \"name\": \"B2C sales\",\n      \"ad_name\": \"B2C sales\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"B2B sales\",\n      \"ad_name\": \"B2B sales\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Sales quotas\",\n      \"ad_name\": \"meeting or exceeding sales quotas\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Product demonstrations\",\n      \"ad_name\": \"product demonstrations\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Presentation skills\",\n      \"ad_name\": \"presentation\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Negotiation\",\n      \"ad_name\": \"negotiation\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Communication\",\n      \"ad_name\": \"verbal and written communication\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"CRM\",\n      \"ad_name\": \"CRM tools\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"HubSpot\",\n      \"ad_name\": \"HubSpot\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Salesforce\",\n      \"ad_name\": \"Salesforce\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"SaaS\",\n      \"ad_name\": \"SaaS products\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Lead generation\",\n      \"ad_name\": \"lead generation\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Sales forecasting\",\n      \"ad_name\": \"sales forecasts\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Outbound prospecting\",\n      \"ad_name\": \"outbound prospecting\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"LinkedIn outreach\",\n      \"ad_name\": \"LinkedIn outreach\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Social selling\",\n      \"ad_name\": \"social selling\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Subscription-based sales\",\n      \"ad_name\": \"subscription-based sales\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Customer relationship management\",\n      \"ad_name\": \"customer relationships\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"PickUp is seeking a Sales Representative to drive new business and guide job seekers through their career journey using the company's AI-powered job application platform. The role combines outbound prospecting, product demonstrations, and customer relationship management to meet sales targets in a remote, full-time position. Ideal candidates have 2+ years of B2C or B2B sales experience, strong communication skills, and familiarity with CRM tools and SaaS products.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2821,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1384,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

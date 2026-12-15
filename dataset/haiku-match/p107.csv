@@ -1,0 +1,13 @@
+item_no,list,item,sentence_nos,adds_fact
+1,requirements,"Shipped agents and agentic applications into production",24,
+2,requirements,"Tuned and tweaked agents to improve accuracy",25,
+3,requirements,"Ability to benchmark results against existing datasets or intelligently create benchmarks",26,
+4,requirements,"Experience building features for understanding traces and evaluating agent behavior",20,
+5,requirements,"Experience running experiments on AI primitives and investigating performance",21,
+6,responsibilities,"Build features that enable developers to understand their agents' behavior and evaluate performance",13,
+7,responsibilities,"Move between experiments, benchmarks, and product code to develop agentic features",15,
+8,responsibilities,"Run experiments on Mastra's primitives to investigate performance strengths and weaknesses",21,
+9,responsibilities,"Turn experimental findings into improvements to configuration and behavior",21,
+10,responsibilities,"Help develop capabilities for trace intelligence and Agent Learning features (Autoevals, Suggestions, Rollouts)",17,
+11,responsibilities,"Use benchmark results to fine-tune configuration of Mastra primitives like memory",18,
+12,responsibilities,"Transform experimental work into capabilities developers can use in their own applications",22,

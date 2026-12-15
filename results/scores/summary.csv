@@ -1,0 +1,11 @@
+ads,parser,correct,wrong_group,missing,extra,invented_items,items_that_add_a_fact,invented_years,invented_languages
+all,haiku,770,17,100,37,0,0,5,9
+all,reader,774,66,47,162,0,0,10,10
+german,haiku,279,7,15,21,0,0,2,4
+german,reader,271,14,16,28,0,0,0,2
+english,haiku,491,10,85,16,0,0,3,5
+english,reader,503,52,31,134,0,0,10,8
+it,haiku,446,9,64,26,0,0,4,3
+it,reader,457,43,19,71,0,0,6,2
+non-it,haiku,324,8,36,11,0,0,1,6
+non-it,reader,317,23,28,91,0,0,4,8

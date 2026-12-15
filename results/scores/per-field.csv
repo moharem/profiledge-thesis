@@ -1,0 +1,86 @@
+ads,parser,field,precision,recall,f1,f1_interval_low,f1_interval_high
+all,haiku,requirements,0.8183,0.9099,0.8399,0.7794,0.8934
+all,reader,requirements,0.8463,0.9418,0.8712,0.8290,0.9096
+all,reader minus haiku,requirements,,,0.0313,-0.0271,0.0977
+all,haiku,responsibilities,0.8922,0.8478,0.8574,0.7817,0.9221
+all,reader,responsibilities,0.8297,0.8952,0.8489,0.7848,0.9027
+all,reader minus haiku,responsibilities,,,-0.0086,-0.0571,0.0487
+all,haiku,nice_to_have,0.7677,0.8150,0.7774,0.6697,0.8728
+all,reader,nice_to_have,0.6774,0.6560,0.6547,0.5304,0.7714
+all,reader minus haiku,nice_to_have,,,-0.1228,-0.2496,0.0039
+all,haiku,experience_years,0.8900,0.8500,0.8600,0.7667,0.9400
+all,reader,experience_years,0.8667,0.9000,0.8760,0.7860,0.9560
+all,reader minus haiku,experience_years,,,0.0160,-0.0767,0.1100
+all,haiku,language_requirements,0.8867,0.9200,0.8967,0.8133,0.9667
+all,reader,language_requirements,0.8600,0.9000,0.8727,0.7793,0.9520
+all,reader minus haiku,language_requirements,,,-0.0240,-0.1040,0.0560
+german,haiku,requirements,0.8146,0.9076,0.8376,0.7352,0.9209
+german,reader,requirements,0.9033,0.9602,0.9221,0.8863,0.9561
+german,reader minus haiku,requirements,,,0.0844,0.0030,0.1875
+german,haiku,responsibilities,0.8626,0.8767,0.8579,0.7336,0.9551
+german,reader,responsibilities,0.8732,0.8927,0.8745,0.7839,0.9375
+german,reader minus haiku,responsibilities,,,0.0166,-0.0481,0.1134
+german,haiku,nice_to_have,0.7600,0.8000,0.7733,0.6000,0.9200
+german,reader,nice_to_have,0.7800,0.7800,0.7627,0.6053,0.8960
+german,reader minus haiku,nice_to_have,,,-0.0107,-0.1680,0.1493
+german,haiku,experience_years,0.9000,0.9000,0.8933,0.7733,0.9867
+german,reader,experience_years,0.9200,0.9200,0.9200,0.8000,1.0000
+german,reader minus haiku,experience_years,,,0.0267,-0.0667,0.1333
+german,haiku,language_requirements,0.8600,0.8800,0.8667,0.7200,0.9867
+german,reader,language_requirements,0.9000,0.9200,0.9067,0.7867,1.0000
+german,reader minus haiku,language_requirements,,,0.0400,-0.0667,0.1733
+english,haiku,requirements,0.8219,0.9121,0.8421,0.7749,0.9037
+english,reader,requirements,0.7894,0.9234,0.8202,0.7506,0.8843
+english,reader minus haiku,requirements,,,-0.0218,-0.0961,0.0524
+english,haiku,responsibilities,0.9218,0.8189,0.8569,0.7604,0.9313
+english,reader,responsibilities,0.7861,0.8977,0.8232,0.7257,0.9000
+english,reader minus haiku,responsibilities,,,-0.0337,-0.1014,0.0268
+english,haiku,nice_to_have,0.7753,0.8300,0.7816,0.6409,0.9049
+english,reader,nice_to_have,0.5749,0.5320,0.5467,0.3681,0.7243
+english,reader minus haiku,nice_to_have,,,-0.2349,-0.4155,-0.0498
+english,haiku,experience_years,0.8800,0.8000,0.8267,0.6800,0.9467
+english,reader,experience_years,0.8133,0.8800,0.8320,0.6840,0.9520
+english,reader minus haiku,experience_years,,,0.0053,-0.1533,0.1707
+english,haiku,language_requirements,0.9133,0.9600,0.9267,0.8267,1.0000
+english,reader,language_requirements,0.8200,0.8800,0.8387,0.6933,0.9560
+english,reader minus haiku,language_requirements,,,-0.0880,-0.1947,-0.0080
+it,haiku,requirements,0.8277,0.9185,0.8468,0.7878,0.9015
+it,reader,requirements,0.8373,0.9355,0.8654,0.8145,0.9131
+it,reader minus haiku,requirements,,,0.0187,-0.0419,0.0775
+it,haiku,responsibilities,0.9218,0.8870,0.8853,0.8217,0.9407
+it,reader,responsibilities,0.8415,0.9442,0.8778,0.8218,0.9239
+it,reader minus haiku,responsibilities,,,-0.0075,-0.0553,0.0390
+it,haiku,nice_to_have,0.8571,0.8929,0.8595,0.7464,0.9548
+it,reader,nice_to_have,0.7143,0.6582,0.6677,0.5090,0.8181
+it,reader minus haiku,nice_to_have,,,-0.1918,-0.3616,-0.0215
+it,haiku,experience_years,0.8750,0.8750,0.8690,0.7381,0.9762
+it,reader,experience_years,0.8810,0.9286,0.8929,0.7857,0.9821
+it,reader minus haiku,experience_years,,,0.0238,-0.0893,0.1548
+it,haiku,language_requirements,0.9286,0.9643,0.9405,0.8571,1.0000
+it,reader,language_requirements,0.8929,0.9286,0.9048,0.7976,0.9881
+it,reader minus haiku,language_requirements,,,-0.0357,-0.1310,0.0714
+non-it,haiku,requirements,0.8062,0.8988,0.8311,0.7194,0.9251
+non-it,reader,requirements,0.8579,0.9499,0.8785,0.8042,0.9376
+non-it,reader minus haiku,requirements,,,0.0474,-0.0557,0.1721
+non-it,haiku,responsibilities,0.8545,0.7979,0.8220,0.6709,0.9500
+non-it,reader,responsibilities,0.8146,0.8328,0.8120,0.6847,0.9152
+non-it,reader minus haiku,responsibilities,,,-0.0100,-0.1009,0.1054
+non-it,haiku,nice_to_have,0.6538,0.7159,0.6730,0.4848,0.8485
+non-it,reader,nice_to_have,0.6305,0.6532,0.6381,0.4416,0.8182
+non-it,reader minus haiku,nice_to_have,,,-0.0349,-0.2026,0.1386
+non-it,haiku,experience_years,0.9091,0.8182,0.8485,0.7121,0.9545
+non-it,reader,experience_years,0.8485,0.8636,0.8545,0.7000,0.9909
+non-it,reader minus haiku,experience_years,,,0.0061,-0.1394,0.1515
+non-it,haiku,language_requirements,0.8333,0.8636,0.8409,0.6818,0.9773
+non-it,reader,language_requirements,0.8182,0.8636,0.8318,0.6727,0.9591
+non-it,reader minus haiku,language_requirements,,,-0.0091,-0.1455,0.1273
+german minus english,haiku,requirements,,,-0.0045,-0.1258,0.1039
+german minus english,haiku,responsibilities,,,0.0010,-0.1476,0.1375
+german minus english,haiku,nice_to_have,,,-0.0082,-0.2149,0.1940
+german minus english,haiku,experience_years,,,0.0667,-0.0933,0.2400
+german minus english,haiku,language_requirements,,,-0.0600,-0.2200,0.0933
+german minus english,reader,requirements,,,0.1018,0.0301,0.1791
+german minus english,reader,responsibilities,,,0.0513,-0.0678,0.1696
+german minus english,reader,nice_to_have,,,0.2160,-0.0160,0.4444
+german minus english,reader,experience_years,,,0.0880,-0.0800,0.2600
+german minus english,reader,language_requirements,,,0.0680,-0.0987,0.2400

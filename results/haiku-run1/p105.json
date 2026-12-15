@@ -1,0 +1,199 @@
+{
+  "id": "p105",
+  "ms": 13402,
+  "error": "",
+  "normalized": {
+    "title": "Finance Manager",
+    "company": "Toku",
+    "location": "Remote, United States",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Payroll infrastructure, Crypto",
+    "requirements": [
+      "Finance or business degree",
+      "3-5 years of compliance experience",
+      "Working knowledge of VAT/GST mechanics",
+      "Working knowledge of US state tax compliance",
+      "Working knowledge of corporate income tax coordination",
+      "Working knowledge of statutory annual filings",
+      "Strong track record managing external consultants",
+      "Ability to spot consultant underperformance and negotiate fees",
+      "Strong written communication skills",
+      "Comfortable adopting LLMs to reduce manual work",
+      "Self-directed and calendar-driven with ownership mindset",
+      "Own the compliance calendar and maintain master filing obligations",
+      "Coordinate global VAT filings across non-US entities",
+      "Oversee US state tax compliance including payroll tax returns and franchise tax filings",
+      "Coordinate annual filings including annual reports and KYC renewals",
+      "Oversee direct tax compliance including CIT returns, TDS filings, 1099 filings, and FBAR reporting",
+      "Manage relationships with external consultants and auditors",
+      "Coordinate entity lifecycle including incorporations, closures, and share transfers",
+      "Track regulatory changes in tax, employment, and corporate law",
+      "Coordinate transfer pricing documentation and filings",
+      "Coordinate preparation and filing of annual financial statements across jurisdictions",
+      "Produce monthly Compliance & Reporting Report for executive leadership",
+      "Identify and implement process improvements and automation opportunities"
+    ],
+    "responsibilities": [
+      "Own and maintain the compliance calendar covering all entities, filing obligations, and deadlines",
+      "Drive weekly review cycle with team and escalate at-risk items before they become overdue",
+      "Coordinate monthly and quarterly VAT returns across all non-US entities, liaising with local consultants",
+      "Oversee state-level payroll tax returns, franchise tax filings, and annual reports across state registrations",
+      "Ensure annual reports, director filings, KYC renewals, and registered agent renewals happen across global entity base",
+      "Oversee CIT returns, CIT advance tax payments, TDS filings, TRC applications, 1099 filings, and FBAR reporting",
+      "Manage external relationships with local consultants and auditors, including engagement letters and fee negotiation",
+      "Coordinate new entity incorporations, closures, share transfers, and org chart changes",
+      "Track changes in tax, employment, and corporate law across operational jurisdictions and update internal documentation",
+      "Coordinate transfer pricing documentation and filings with external TP advisors",
+      "Coordinate preparation and filing of annual financial statements across jurisdictions",
+      "Produce monthly Compliance & Reporting Report covering filing status, deadlines, regulatory changes, and risk flags",
+      "Continuously improve compliance and reporting workflows by identifying automation opportunities"
+    ],
+    "nice_to_have": [
+      "Previous experience in a start-up environment",
+      "Comfort proposing new automations where repetitive patterns are identified"
+    ],
+    "keywords": [
+      "VAT",
+      "GST",
+      "US state tax compliance",
+      "Corporate income tax",
+      "Statutory annual filings",
+      "Transfer pricing",
+      "CIT returns",
+      "TDS filings",
+      "1099 filings",
+      "FBAR reporting",
+      "KYC renewals",
+      "Compliance calendar",
+      "Consultant management",
+      "Financial statements",
+      "Entity lifecycle",
+      "Regulatory monitoring",
+      "Claude",
+      "n8n",
+      "LLM automation"
+    ],
+    "licences": [],
+    "experience_years": [
+      {
+        "years": 3,
+        "area": "compliance"
+      }
+    ],
+    "language_requirements": [],
+    "skills": [
+      {
+        "name": "VAT/GST mechanics",
+        "ad_name": "VAT/GST mechanics",
+        "category": "Technical"
+      },
+      {
+        "name": "US state tax compliance",
+        "ad_name": "US state tax compliance",
+        "category": "Technical"
+      },
+      {
+        "name": "Corporate income tax coordination",
+        "ad_name": "corporate income tax coordination",
+        "category": "Technical"
+      },
+      {
+        "name": "Statutory annual filings",
+        "ad_name": "statutory annual filings",
+        "category": "Technical"
+      },
+      {
+        "name": "Transfer pricing",
+        "ad_name": "Transfer pricing",
+        "category": "Technical"
+      },
+      {
+        "name": "Compliance calendar management",
+        "ad_name": "compliance calendar",
+        "category": "Technical"
+      },
+      {
+        "name": "Consultant management",
+        "ad_name": "managing external consultants",
+        "category": "Soft"
+      },
+      {
+        "name": "Fee negotiation",
+        "ad_name": "negotiate fees",
+        "category": "Soft"
+      },
+      {
+        "name": "Written communication",
+        "ad_name": "written communication",
+        "category": "Soft"
+      },
+      {
+        "name": "Process automation",
+        "ad_name": "Process and automation",
+        "category": "Technical"
+      },
+      {
+        "name": "LLM adoption",
+        "ad_name": "adopting LLMs",
+        "category": "Technical"
+      },
+      {
+        "name": "Claude",
+        "ad_name": "Claude",
+        "category": "Tools"
+      },
+      {
+        "name": "n8n",
+        "ad_name": "n8n",
+        "category": "Tools"
+      },
+      {
+        "name": "Financial statement preparation",
+        "ad_name": "preparation of annual financial statements",
+        "category": "Technical"
+      },
+      {
+        "name": "Entity lifecycle management",
+        "ad_name": "Entity lifecycle",
+        "category": "Technical"
+      },
+      {
+        "name": "Regulatory monitoring",
+        "ad_name": "Regulatory monitoring",
+        "category": "Technical"
+      }
+    ],
+    "summary": "Toku is seeking a Finance Manager to coordinate compliance and reporting activities across their global entity network. The role focuses on managing the compliance calendar, coordinating VAT/tax filings, managing external consultants, and producing monthly reporting for executive leadership. The ideal candidate has 3-5 years of compliance experience, strong knowledge of tax and corporate compliance, and a bias toward automation and process improvement."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSxAnYmvDtS99eb1J1JA",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Finance Manager\",\n  \"company\": \"Toku\",\n  \"location\": \"Remote, United States\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Payroll infrastructure, Crypto\",\n  \"requirements\": [\n    \"Finance or business degree\",\n    \"3-5 years of compliance experience\",\n    \"Working knowledge of VAT/GST mechanics\",\n    \"Working knowledge of US state tax compliance\",\n    \"Working knowledge of corporate income tax coordination\",\n    \"Working knowledge of statutory annual filings\",\n    \"Strong track record managing external consultants\",\n    \"Ability to spot consultant underperformance and negotiate fees\",\n    \"Strong written communication skills\",\n    \"Comfortable adopting LLMs to reduce manual work\",\n    \"Self-directed and calendar-driven with ownership mindset\",\n    \"Own the compliance calendar and maintain master filing obligations\",\n    \"Coordinate global VAT filings across non-US entities\",\n    \"Oversee US state tax compliance including payroll tax returns and franchise tax filings\",\n    \"Coordinate annual filings including annual reports and KYC renewals\",\n    \"Oversee direct tax compliance including CIT returns, TDS filings, 1099 filings, and FBAR reporting\",\n    \"Manage relationships with external consultants and auditors\",\n    \"Coordinate entity lifecycle including incorporations, closures, and share transfers\",\n    \"Track regulatory changes in tax, employment, and corporate law\",\n    \"Coordinate transfer pricing documentation and filings\",\n    \"Coordinate preparation and filing of annual financial statements across jurisdictions\",\n    \"Produce monthly Compliance & Reporting Report for executive leadership\",\n    \"Identify and implement process improvements and automation opportunities\"\n  ],\n  \"responsibilities\": [\n    \"Own and maintain the compliance calendar covering all entities, filing obligations, and deadlines\",\n    \"Drive weekly review cycle with team and escalate at-risk items before they become overdue\",\n    \"Coordinate monthly and quarterly VAT returns across all non-US entities, liaising with local consultants\",\n    \"Oversee state-level payroll tax returns, franchise tax filings, and annual reports across state registrations\",\n    \"Ensure annual reports, director filings, KYC renewals, and registered agent renewals happen across global entity base\",\n    \"Oversee CIT returns, CIT advance tax payments, TDS filings, TRC applications, 1099 filings, and FBAR reporting\",\n    \"Manage external relationships with local consultants and auditors, including engagement letters and fee negotiation\",\n    \"Coordinate new entity incorporations, closures, share transfers, and org chart changes\",\n    \"Track changes in tax, employment, and corporate law across operational jurisdictions and update internal documentation\",\n    \"Coordinate transfer pricing documentation and filings with external TP advisors\",\n    \"Coordinate preparation and filing of annual financial statements across jurisdictions\",\n    \"Produce monthly Compliance & Reporting Report covering filing status, deadlines, regulatory changes, and risk flags\",\n    \"Continuously improve compliance and reporting workflows by identifying automation opportunities\"\n  ],\n  \"nice_to_have\": [\n    \"Previous experience in a start-up environment\",\n    \"Comfort proposing new automations where repetitive patterns are identified\"\n  ],\n  \"keywords\": [\n    \"VAT\",\n    \"GST\",\n    \"US state tax compliance\",\n    \"Corporate income tax\",\n    \"Statutory annual filings\",\n    \"Transfer pricing\",\n    \"CIT returns\",\n    \"TDS filings\",\n    \"1099 filings\",\n    \"FBAR reporting\",\n    \"KYC renewals\",\n    \"Compliance calendar\",\n    \"Consultant management\",\n    \"Financial statements\",\n    \"Entity lifecycle\",\n    \"Regulatory monitoring\",\n    \"Claude\",\n    \"n8n\",\n    \"LLM automation\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 3,\n      \"area\": \"compliance\"\n    }\n  ],\n  \"language_requirements\": [],\n  \"skills\": [\n    {\n      \"name\": \"VAT/GST mechanics\",\n      \"ad_name\": \"VAT/GST mechanics\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"US state tax compliance\",\n      \"ad_name\": \"US state tax compliance\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Corporate income tax coordination\",\n      \"ad_name\": \"corporate income tax coordination\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Statutory annual filings\",\n      \"ad_name\": \"statutory annual filings\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Transfer pricing\",\n      \"ad_name\": \"Transfer pricing\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Compliance calendar management\",\n      \"ad_name\": \"compliance calendar\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Consultant management\",\n      \"ad_name\": \"managing external consultants\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Fee negotiation\",\n      \"ad_name\": \"negotiate fees\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Written communication\",\n      \"ad_name\": \"written communication\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Process automation\",\n      \"ad_name\": \"Process and automation\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"LLM adoption\",\n      \"ad_name\": \"adopting LLMs\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Claude\",\n      \"ad_name\": \"Claude\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"n8n\",\n      \"ad_name\": \"n8n\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Financial statement preparation\",\n      \"ad_name\": \"preparation of annual financial statements\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Entity lifecycle management\",\n      \"ad_name\": \"Entity lifecycle\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Regulatory monitoring\",\n      \"ad_name\": \"Regulatory monitoring\",\n      \"category\": \"Technical\"\n    }\n  ],\n  \"summary\": \"Toku is seeking a Finance Manager to coordinate compliance and reporting activities across their global entity network. The role focuses on managing the compliance calendar, coordinating VAT/tax filings, managing external consultants, and producing monthly reporting for executive leadership. The ideal candidate has 3-5 years of compliance experience, strong knowledge of tax and corporate compliance, and a bias toward automation and process improvement.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3454,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1649,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

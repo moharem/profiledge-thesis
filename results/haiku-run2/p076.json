@@ -1,0 +1,137 @@
+{
+  "id": "p076",
+  "ms": 9058,
+  "error": "",
+  "normalized": {
+    "title": "Business Intelligence Developer",
+    "company": "Hahne Holding",
+    "location": "Hannover, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "€4,964 – €5,933 per month (€52,000 – €71,500 annually)",
+    "industry": "Healthcare and care services",
+    "requirements": [
+      "Completed degree in Computer Science, Business Informatics, Data Analytics or comparable qualification",
+      "Very good German language skills at minimum C1 level for close collaboration with German-speaking departments",
+      "Good knowledge of SQL and Excel",
+      "Experience in data analysis, preparation and integration",
+      "Practical experience in Business Intelligence environment",
+      "Knowledge of ETL processes and Data Warehouse structures",
+      "Structured and independent working approach",
+      "Analytical thinking and ability to independently drive data-based solutions"
+    ],
+    "responsibilities": [
+      "Develop meaningful reports and interactive dashboards that provide transparent key figures and decision-making foundations for departments",
+      "Connect and analyze data from different source systems and ensure reliable and meaningful data foundation",
+      "Develop and optimize ETL processes and actively contribute to further development of Data Warehouse",
+      "Contribute ideas and continuously develop BI and data architecture together with the team",
+      "Work closely with departments, translate requirements into data-based solutions and accompany them from idea to implementation"
+    ],
+    "nice_to_have": [
+      "Experience with IBM Cognos"
+    ],
+    "keywords": [
+      "Business Intelligence",
+      "SQL",
+      "Excel",
+      "ETL processes",
+      "Data Warehouse",
+      "Data analysis",
+      "Data integration",
+      "Dashboards",
+      "Reporting",
+      "IBM Cognos",
+      "Data architecture"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [
+      {
+        "language": "German",
+        "level": "C1"
+      }
+    ],
+    "skills": [
+      {
+        "name": "SQL",
+        "ad_name": "SQL",
+        "category": "Technical"
+      },
+      {
+        "name": "Excel",
+        "ad_name": "Excel",
+        "category": "Tools"
+      },
+      {
+        "name": "Data analysis",
+        "ad_name": "Datenanalyse",
+        "category": "Technical"
+      },
+      {
+        "name": "Data integration",
+        "ad_name": "Datenintegration",
+        "category": "Technical"
+      },
+      {
+        "name": "ETL processes",
+        "ad_name": "ETL-Prozesse",
+        "category": "Technical"
+      },
+      {
+        "name": "Data Warehouse",
+        "ad_name": "Data Warehouse",
+        "category": "Technical"
+      },
+      {
+        "name": "Business Intelligence",
+        "ad_name": "Business Intelligence",
+        "category": "Technical"
+      },
+      {
+        "name": "Dashboards",
+        "ad_name": "Dashboards",
+        "category": "Technical"
+      },
+      {
+        "name": "Reporting",
+        "ad_name": "Reporting",
+        "category": "Technical"
+      },
+      {
+        "name": "IBM Cognos",
+        "ad_name": "IBM Cognos",
+        "category": "Tools"
+      }
+    ],
+    "summary": "Hahne Holding seeks a Business Intelligence Developer to develop reports and dashboards, analyze data from multiple sources, and optimize ETL processes and Data Warehouse structures. The role involves close collaboration with departments to translate requirements into data-based solutions and continuously advance the company's BI and data architecture."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr1sB6tnf3sGoNkDsJf2",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Business Intelligence Developer (m/w/d)\",\n  \"company\": \"Hahne Holding\",\n  \"location\": \"Hannover, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"€4,964 – €5,933 per month (€52,000 – €71,500 annually)\",\n  \"industry\": \"Healthcare and care services\",\n  \"requirements\": [\n    \"Completed degree in Computer Science, Business Informatics, Data Analytics or comparable qualification\",\n    \"Very good German language skills at minimum C1 level for close collaboration with German-speaking departments\",\n    \"Good knowledge of SQL and Excel\",\n    \"Experience in data analysis, preparation and integration\",\n    \"Practical experience in Business Intelligence environment\",\n    \"Knowledge of ETL processes and Data Warehouse structures\",\n    \"Structured and independent working approach\",\n    \"Analytical thinking and ability to independently drive data-based solutions\"\n  ],\n  \"responsibilities\": [\n    \"Develop meaningful reports and interactive dashboards that provide transparent key figures and decision-making foundations for departments\",\n    \"Connect and analyze data from different source systems and ensure reliable and meaningful data foundation\",\n    \"Develop and optimize ETL processes and actively contribute to further development of Data Warehouse\",\n    \"Contribute ideas and continuously develop BI and data architecture together with the team\",\n    \"Work closely with departments, translate requirements into data-based solutions and accompany them from idea to implementation\"\n  ],\n  \"nice_to_have\": [\n    \"Experience with IBM Cognos\"\n  ],\n  \"keywords\": [\n    \"Business Intelligence\",\n    \"SQL\",\n    \"Excel\",\n    \"ETL processes\",\n    \"Data Warehouse\",\n    \"Data analysis\",\n    \"Data integration\",\n    \"Dashboards\",\n    \"Reporting\",\n    \"IBM Cognos\",\n    \"Data architecture\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [],\n  \"language_requirements\": [\n    {\n      \"language\": \"German\",\n      \"level\": \"C1\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"SQL\",\n      \"ad_name\": \"SQL\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Excel\",\n      \"ad_name\": \"Excel\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Data analysis\",\n      \"ad_name\": \"Datenanalyse\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data integration\",\n      \"ad_name\": \"Datenintegration\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"ETL processes\",\n      \"ad_name\": \"ETL-Prozesse\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data Warehouse\",\n      \"ad_name\": \"Data Warehouse\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Business Intelligence\",\n      \"ad_name\": \"Business Intelligence\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Dashboards\",\n      \"ad_name\": \"Dashboards\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Reporting\",\n      \"ad_name\": \"Reporting\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"IBM Cognos\",\n      \"ad_name\": \"IBM Cognos\",\n      \"category\": \"Tools\"\n    }\n  ],\n  \"summary\": \"Hahne Holding seeks a Business Intelligence Developer to develop reports and dashboards, analyze data from multiple sources, and optimize ETL processes and Data Warehouse structures. The role involves close collaboration with departments to translate requirements into data-based solutions and continuously advance the company's BI and data architecture.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 5485,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 935,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

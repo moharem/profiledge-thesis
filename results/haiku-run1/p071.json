@@ -1,0 +1,192 @@
+{
+  "id": "p071",
+  "ms": 12128,
+  "error": "",
+  "normalized": {
+    "title": "Project Manager Data Center Construction",
+    "company": "PORR Data Center Germany GmbH",
+    "location": "bundesweit",
+    "employment_type": "Full-time",
+    "salary_range": "57.000€ - 75.000€/Jahr",
+    "industry": "Data center construction",
+    "requirements": [
+      "Degree in civil, mechanical, or electrical engineering, or another relevant construction discipline",
+      "Minimum 10 years' experience in large construction projects",
+      "Good understanding of construction sequencing, design coordination, procurement, and commissioning interfaces",
+      "Experience managing subcontractors, consultants, and internal project teams",
+      "Good knowledge of programme control, risk management, reporting, and change management",
+      "Fluency in English",
+      "Management of day-to-day project execution and prioritisation across the project team",
+      "Coordination of construction, design, procurement, commercial, QA/QC, EHS, document control, and commissioning workstreams",
+      "Tracking of progress against the project programme and lookahead planning with the Construction Manager and Package Managers",
+      "Preparation of progress updates, risk logs, action trackers, and decision records for management and client meetings",
+      "Coordination of RFIs, design issues, procurement constraints, and site blockers with relevant team members",
+      "Monitoring of subcontractor performance and support of recovery actions where needed",
+      "Support of change control, progress validation, commercial records, and contract correspondence",
+      "Escalation of issues affecting safety, programme, cost, quality, commissioning, or client milestones"
+    ],
+    "responsibilities": [
+      "Management of day-to-day project execution and prioritisation across the project team",
+      "Coordination of construction, design, procurement, commercial, QA/QC, EHS, document control, and commissioning workstreams",
+      "Tracking of progress against the project programme and lookahead planning with the Construction Manager and Package Managers",
+      "Preparation of progress updates, risk logs, action trackers, and decision records for management and client meetings",
+      "Coordination of RFIs, design issues, procurement constraints, and site blockers with relevant team members",
+      "Monitoring of subcontractor performance and support of recovery actions where needed",
+      "Support of change control, progress validation, commercial records, and contract correspondence",
+      "Escalation of issues affecting safety, programme, cost, quality, commissioning, or client milestones"
+    ],
+    "nice_to_have": [
+      "Experience in data center, mission-critical, high-tech industrial, or MEP-heavy projects",
+      "Project management certifications (PMP, PRINCE2, IPMA, or comparable)",
+      "German or Polish language skills"
+    ],
+    "keywords": [
+      "Data center construction",
+      "Project management",
+      "Construction sequencing",
+      "Design coordination",
+      "Procurement management",
+      "Commissioning",
+      "Subcontractor management",
+      "Programme control",
+      "Risk management",
+      "Change management",
+      "RFI coordination",
+      "MEP projects",
+      "Mission-critical facilities",
+      "QA/QC",
+      "EHS",
+      "Document control"
+    ],
+    "licences": [
+      "Project management certification (PMP, PRINCE2, IPMA, or comparable)"
+    ],
+    "experience_years": [
+      {
+        "years": 10,
+        "area": "large construction projects"
+      }
+    ],
+    "language_requirements": [
+      {
+        "language": "English",
+        "level": "fluent"
+      },
+      {
+        "any_of": [
+          {
+            "language": "German",
+            "level": ""
+          },
+          {
+            "language": "Polish",
+            "level": ""
+          }
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "name": "Project management",
+        "ad_name": "Project management",
+        "category": "Technical"
+      },
+      {
+        "name": "Construction sequencing",
+        "ad_name": "construction sequencing",
+        "category": "Technical"
+      },
+      {
+        "name": "Design coordination",
+        "ad_name": "design coordination",
+        "category": "Technical"
+      },
+      {
+        "name": "Procurement management",
+        "ad_name": "procurement",
+        "category": "Technical"
+      },
+      {
+        "name": "Commissioning",
+        "ad_name": "commissioning",
+        "category": "Technical"
+      },
+      {
+        "name": "Subcontractor management",
+        "ad_name": "managing subcontractors",
+        "category": "Soft"
+      },
+      {
+        "name": "Programme control",
+        "ad_name": "programme control",
+        "category": "Technical"
+      },
+      {
+        "name": "Risk management",
+        "ad_name": "risk management",
+        "category": "Technical"
+      },
+      {
+        "name": "Change management",
+        "ad_name": "change management",
+        "category": "Technical"
+      },
+      {
+        "name": "Progress reporting",
+        "ad_name": "progress updates",
+        "category": "Technical"
+      },
+      {
+        "name": "RFI coordination",
+        "ad_name": "RFIs",
+        "category": "Technical"
+      },
+      {
+        "name": "Stakeholder management",
+        "ad_name": "managing consultants and internal project teams",
+        "category": "Soft"
+      },
+      {
+        "name": "Data center projects",
+        "ad_name": "data center",
+        "category": "Other"
+      },
+      {
+        "name": "MEP projects",
+        "ad_name": "MEP-heavy projects",
+        "category": "Other"
+      }
+    ],
+    "summary": "PORR Data Center Germany GmbH seeks an experienced Project Manager to oversee day-to-day delivery of large data center construction projects, coordinating multiple workstreams including construction, design, procurement, and commissioning. The role requires a minimum of 10 years' large construction experience, strong programme and risk management skills, and fluency in English, with German or Polish as advantageous additions."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSwvUtjvqCN1q9V73pJH",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Project Manager (m/f/d) Data Center Construction\",\n  \"company\": \"PORR Data Center Germany GmbH\",\n  \"location\": \"bundesweit\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"57.000€ - 75.000€/Jahr\",\n  \"industry\": \"Data center construction\",\n  \"requirements\": [\n    \"Degree in civil, mechanical, or electrical engineering, or another relevant construction discipline\",\n    \"Minimum 10 years' experience in large construction projects\",\n    \"Good understanding of construction sequencing, design coordination, procurement, and commissioning interfaces\",\n    \"Experience managing subcontractors, consultants, and internal project teams\",\n    \"Good knowledge of programme control, risk management, reporting, and change management\",\n    \"Fluency in English\",\n    \"Management of day-to-day project execution and prioritisation across the project team\",\n    \"Coordination of construction, design, procurement, commercial, QA/QC, EHS, document control, and commissioning workstreams\",\n    \"Tracking of progress against the project programme and lookahead planning with the Construction Manager and Package Managers\",\n    \"Preparation of progress updates, risk logs, action trackers, and decision records for management and client meetings\",\n    \"Coordination of RFIs, design issues, procurement constraints, and site blockers with relevant team members\",\n    \"Monitoring of subcontractor performance and support of recovery actions where needed\",\n    \"Support of change control, progress validation, commercial records, and contract correspondence\",\n    \"Escalation of issues affecting safety, programme, cost, quality, commissioning, or client milestones\"\n  ],\n  \"responsibilities\": [\n    \"Management of day-to-day project execution and prioritisation across the project team\",\n    \"Coordination of construction, design, procurement, commercial, QA/QC, EHS, document control, and commissioning workstreams\",\n    \"Tracking of progress against the project programme and lookahead planning with the Construction Manager and Package Managers\",\n    \"Preparation of progress updates, risk logs, action trackers, and decision records for management and client meetings\",\n    \"Coordination of RFIs, design issues, procurement constraints, and site blockers with relevant team members\",\n    \"Monitoring of subcontractor performance and support of recovery actions where needed\",\n    \"Support of change control, progress validation, commercial records, and contract correspondence\",\n    \"Escalation of issues affecting safety, programme, cost, quality, commissioning, or client milestones\"\n  ],\n  \"nice_to_have\": [\n    \"Experience in data center, mission-critical, high-tech industrial, or MEP-heavy projects\",\n    \"Project management certifications (PMP, PRINCE2, IPMA, or comparable)\",\n    \"German or Polish language skills\"\n  ],\n  \"keywords\": [\n    \"Data center construction\",\n    \"Project management\",\n    \"Construction sequencing\",\n    \"Design coordination\",\n    \"Procurement management\",\n    \"Commissioning\",\n    \"Subcontractor management\",\n    \"Programme control\",\n    \"Risk management\",\n    \"Change management\",\n    \"RFI coordination\",\n    \"MEP projects\",\n    \"Mission-critical facilities\",\n    \"QA/QC\",\n    \"EHS\",\n    \"Document control\"\n  ],\n  \"licences\": [\n    \"Project management certification (PMP, PRINCE2, IPMA, or comparable)\"\n  ],\n  \"experience_years\": [\n    {\n      \"years\": 10,\n      \"area\": \"large construction projects\"\n    }\n  ],\n  \"language_requirements\": [\n    {\n      \"language\": \"English\",\n      \"level\": \"fluent\"\n    },\n    {\n      \"any_of\": [\n        {\n          \"language\": \"German\",\n          \"level\": \"\"\n        },\n        {\n          \"language\": \"Polish\",\n          \"level\": \"\"\n        }\n      ]\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Project management\",\n      \"ad_name\": \"Project management\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Construction sequencing\",\n      \"ad_name\": \"construction sequencing\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Design coordination\",\n      \"ad_name\": \"design coordination\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Procurement management\",\n      \"ad_name\": \"procurement\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Commissioning\",\n      \"ad_name\": \"commissioning\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Subcontractor management\",\n      \"ad_name\": \"managing subcontractors\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Programme control\",\n      \"ad_name\": \"programme control\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Risk management\",\n      \"ad_name\": \"risk management\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Change management\",\n      \"ad_name\": \"change management\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Progress reporting\",\n      \"ad_name\": \"progress updates\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"RFI coordination\",\n      \"ad_name\": \"RFIs\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Stakeholder management\",\n      \"ad_name\": \"managing consultants and internal project teams\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Data center projects\",\n      \"ad_name\": \"data center\",\n      \"category\": \"Other\"\n    },\n    {\n      \"name\": \"MEP projects\",\n      \"ad_name\": \"MEP-heavy projects\",\n      \"category\": \"Other\"\n    }\n  ],\n  \"summary\": \"PORR Data Center Germany GmbH seeks an experienced Project Manager to oversee day-to-day delivery of large data center construction projects, coordinating multiple workstreams including construction, design, procurement, and commissioning. The role requires a minimum of 10 years' large construction experience, strong programme and risk management skills, and fluency in English, with German or Polish as advantageous additions.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4240,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1546,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

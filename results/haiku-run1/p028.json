@@ -1,0 +1,301 @@
+{
+  "id": "p028",
+  "ms": 16975,
+  "error": "",
+  "normalized": {
+    "title": "Python Developer",
+    "company": "Fujitsu",
+    "location": "Brussels, Belgium",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "IT Services and IT Consulting",
+    "requirements": [
+      "Bachelor's degree in Computer Science or a related field",
+      "Strong Python programming skills and experience with web frameworks such as Django, Flask, or FastAPI",
+      "Experience designing and implementing RESTful APIs",
+      "Knowledge of code quality tools such as Pylint, Black, and Flake8",
+      "Experience with relational and non-relational databases, such as Oracle, PostgreSQL, Elasticsearch, and MongoDB",
+      "Strong understanding of ORM, database schema design, and query optimisation",
+      "Experience with Docker, Podman, and Kubernetes",
+      "Knowledge of secure coding practices, vulnerability scanning, authentication, authorisation, and encryption",
+      "Familiarity with version control tools such as Git or SVN",
+      "Experience with CI/CD tools such as Jenkins, GitLab CI, or GitHub Actions",
+      "Knowledge of configuration management tools such as Ansible",
+      "Experience with Linux and virtual machine management",
+      "5+ years of work experience with Django",
+      "5+ years of work experience with RESTful architecture",
+      "5+ years of work experience with Python",
+      "EU citizenship is mandatory",
+      "Relocation to Brussels is required"
+    ],
+    "responsibilities": [
+      "Design, develop, and maintain server-side components and services using Python",
+      "Build and maintain RESTful APIs to integrate front-end and back-end systems",
+      "Design and optimise database schemas, queries, and ORM solutions",
+      "Improve application performance, scalability, and reliability",
+      "Implement secure coding practices and protect applications against vulnerabilities",
+      "Work with containerised applications and cloud-based environments",
+      "Set up and maintain CI/CD pipelines to automate testing and deployments",
+      "Participate in code reviews, debugging, troubleshooting, and production support",
+      "Collaborate with cross-functional teams to translate business requirements into technical solutions",
+      "Contribute to technical documentation and continuous improvement"
+    ],
+    "nice_to_have": [
+      "Knowledge of the European Commission's grant management ecosystem, particularly eGrants",
+      "Familiarity with AI-powered coding assistants, such as GitHub Copilot or Amazon Kiro"
+    ],
+    "keywords": [
+      "Python",
+      "Django",
+      "Flask",
+      "FastAPI",
+      "RESTful APIs",
+      "PostgreSQL",
+      "Oracle",
+      "MongoDB",
+      "Elasticsearch",
+      "ORM",
+      "Docker",
+      "Podman",
+      "Kubernetes",
+      "Git",
+      "SVN",
+      "Jenkins",
+      "GitLab CI",
+      "GitHub Actions",
+      "Ansible",
+      "Linux",
+      "Pylint",
+      "Black",
+      "Flake8",
+      "Secure coding",
+      "Vulnerability scanning",
+      "Authentication",
+      "Authorisation",
+      "Encryption",
+      "CI/CD",
+      "eGrants",
+      "GitHub Copilot",
+      "Amazon Kiro"
+    ],
+    "licences": [],
+    "experience_years": [
+      {
+        "years": 5,
+        "area": "Django"
+      },
+      {
+        "years": 5,
+        "area": "RESTful architecture"
+      },
+      {
+        "years": 5,
+        "area": "Python"
+      }
+    ],
+    "language_requirements": [],
+    "skills": [
+      {
+        "name": "Python",
+        "ad_name": "Python",
+        "category": "Technical"
+      },
+      {
+        "name": "Django",
+        "ad_name": "Django",
+        "category": "Tools"
+      },
+      {
+        "name": "Flask",
+        "ad_name": "Flask",
+        "category": "Tools"
+      },
+      {
+        "name": "FastAPI",
+        "ad_name": "FastAPI",
+        "category": "Tools"
+      },
+      {
+        "name": "RESTful API design",
+        "ad_name": "RESTful APIs",
+        "category": "Technical"
+      },
+      {
+        "name": "PostgreSQL",
+        "ad_name": "PostgreSQL",
+        "category": "Tools"
+      },
+      {
+        "name": "Oracle",
+        "ad_name": "Oracle",
+        "category": "Tools"
+      },
+      {
+        "name": "MongoDB",
+        "ad_name": "MongoDB",
+        "category": "Tools"
+      },
+      {
+        "name": "Elasticsearch",
+        "ad_name": "Elasticsearch",
+        "category": "Tools"
+      },
+      {
+        "name": "ORM",
+        "ad_name": "ORM",
+        "category": "Technical"
+      },
+      {
+        "name": "Database schema design",
+        "ad_name": "database schema design",
+        "category": "Technical"
+      },
+      {
+        "name": "Query optimisation",
+        "ad_name": "query optimisation",
+        "category": "Technical"
+      },
+      {
+        "name": "Docker",
+        "ad_name": "Docker",
+        "category": "Tools"
+      },
+      {
+        "name": "Podman",
+        "ad_name": "Podman",
+        "category": "Tools"
+      },
+      {
+        "name": "Kubernetes",
+        "ad_name": "Kubernetes",
+        "category": "Tools"
+      },
+      {
+        "name": "Git",
+        "ad_name": "Git",
+        "category": "Tools"
+      },
+      {
+        "name": "SVN",
+        "ad_name": "SVN",
+        "category": "Tools"
+      },
+      {
+        "name": "Jenkins",
+        "ad_name": "Jenkins",
+        "category": "Tools"
+      },
+      {
+        "name": "GitLab CI",
+        "ad_name": "GitLab CI",
+        "category": "Tools"
+      },
+      {
+        "name": "GitHub Actions",
+        "ad_name": "GitHub Actions",
+        "category": "Tools"
+      },
+      {
+        "name": "Ansible",
+        "ad_name": "Ansible",
+        "category": "Tools"
+      },
+      {
+        "name": "Linux",
+        "ad_name": "Linux",
+        "category": "Technical"
+      },
+      {
+        "name": "Virtual machine management",
+        "ad_name": "virtual machine management",
+        "category": "Technical"
+      },
+      {
+        "name": "Pylint",
+        "ad_name": "Pylint",
+        "category": "Tools"
+      },
+      {
+        "name": "Black",
+        "ad_name": "Black",
+        "category": "Tools"
+      },
+      {
+        "name": "Flake8",
+        "ad_name": "Flake8",
+        "category": "Tools"
+      },
+      {
+        "name": "Secure coding",
+        "ad_name": "secure coding practices",
+        "category": "Technical"
+      },
+      {
+        "name": "Vulnerability scanning",
+        "ad_name": "vulnerability scanning",
+        "category": "Technical"
+      },
+      {
+        "name": "Authentication",
+        "ad_name": "authentication",
+        "category": "Technical"
+      },
+      {
+        "name": "Authorisation",
+        "ad_name": "authorisation",
+        "category": "Technical"
+      },
+      {
+        "name": "Encryption",
+        "ad_name": "encryption",
+        "category": "Technical"
+      },
+      {
+        "name": "CI/CD",
+        "ad_name": "CI/CD",
+        "category": "Technical"
+      },
+      {
+        "name": "GitHub Copilot",
+        "ad_name": "GitHub Copilot",
+        "category": "Tools"
+      },
+      {
+        "name": "Amazon Kiro",
+        "ad_name": "Amazon Kiro",
+        "category": "Tools"
+      }
+    ],
+    "summary": "Fujitsu is seeking a Python Back-End Software Engineer to join a project for an EU Institution in Brussels. The role involves designing, developing, and maintaining robust server-side components, RESTful APIs, and database solutions using Python frameworks like Django, Flask, or FastAPI. The candidate must have 5+ years of experience with Python, Django, and RESTful architecture, along with expertise in containerisation, CI/CD, and secure coding practices."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSweGerESp88NzFAqMUZ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Python Developer\",\n  \"company\": \"Fujitsu\",\n  \"location\": \"Brussels, Belgium\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"IT Services and IT Consulting\",\n  \"requirements\": [\n    \"Bachelor's degree in Computer Science or a related field\",\n    \"Strong Python programming skills and experience with web frameworks such as Django, Flask, or FastAPI\",\n    \"Experience designing and implementing RESTful APIs\",\n    \"Knowledge of code quality tools such as Pylint, Black, and Flake8\",\n    \"Experience with relational and non-relational databases, such as Oracle, PostgreSQL, Elasticsearch, and MongoDB\",\n    \"Strong understanding of ORM, database schema design, and query optimisation\",\n    \"Experience with Docker, Podman, and Kubernetes\",\n    \"Knowledge of secure coding practices, vulnerability scanning, authentication, authorisation, and encryption\",\n    \"Familiarity with version control tools such as Git or SVN\",\n    \"Experience with CI/CD tools such as Jenkins, GitLab CI, or GitHub Actions\",\n    \"Knowledge of configuration management tools such as Ansible\",\n    \"Experience with Linux and virtual machine management\",\n    \"5+ years of work experience with Django\",\n    \"5+ years of work experience with RESTful architecture\",\n    \"5+ years of work experience with Python\",\n    \"EU citizenship is mandatory\",\n    \"Relocation to Brussels is required\"\n  ],\n  \"responsibilities\": [\n    \"Design, develop, and maintain server-side components and services using Python\",\n    \"Build and maintain RESTful APIs to integrate front-end and back-end systems\",\n    \"Design and optimise database schemas, queries, and ORM solutions\",\n    \"Improve application performance, scalability, and reliability\",\n    \"Implement secure coding practices and protect applications against vulnerabilities\",\n    \"Work with containerised applications and cloud-based environments\",\n    \"Set up and maintain CI/CD pipelines to automate testing and deployments\",\n    \"Participate in code reviews, debugging, troubleshooting, and production support\",\n    \"Collaborate with cross-functional teams to translate business requirements into technical solutions\",\n    \"Contribute to technical documentation and continuous improvement\"\n  ],\n  \"nice_to_have\": [\n    \"Knowledge of the European Commission's grant management ecosystem, particularly eGrants\",\n    \"Familiarity with AI-powered coding assistants, such as GitHub Copilot or Amazon Kiro\"\n  ],\n  \"keywords\": [\n    \"Python\",\n    \"Django\",\n    \"Flask\",\n    \"FastAPI\",\n    \"RESTful APIs\",\n    \"PostgreSQL\",\n    \"Oracle\",\n    \"MongoDB\",\n    \"Elasticsearch\",\n    \"ORM\",\n    \"Docker\",\n    \"Podman\",\n    \"Kubernetes\",\n    \"Git\",\n    \"SVN\",\n    \"Jenkins\",\n    \"GitLab CI\",\n    \"GitHub Actions\",\n    \"Ansible\",\n    \"Linux\",\n    \"Pylint\",\n    \"Black\",\n    \"Flake8\",\n    \"Secure coding\",\n    \"Vulnerability scanning\",\n    \"Authentication\",\n    \"Authorisation\",\n    \"Encryption\",\n    \"CI/CD\",\n    \"eGrants\",\n    \"GitHub Copilot\",\n    \"Amazon Kiro\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 5,\n      \"area\": \"Django\"\n    },\n    {\n      \"years\": 5,\n      \"area\": \"RESTful architecture\"\n    },\n    {\n      \"years\": 5,\n      \"area\": \"Python\"\n    }\n  ],\n  \"language_requirements\": [],\n  \"skills\": [\n    {\n      \"name\": \"Python\",\n      \"ad_name\": \"Python\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Django\",\n      \"ad_name\": \"Django\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Flask\",\n      \"ad_name\": \"Flask\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"FastAPI\",\n      \"ad_name\": \"FastAPI\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"RESTful API design\",\n      \"ad_name\": \"RESTful APIs\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"PostgreSQL\",\n      \"ad_name\": \"PostgreSQL\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Oracle\",\n      \"ad_name\": \"Oracle\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"MongoDB\",\n      \"ad_name\": \"MongoDB\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Elasticsearch\",\n      \"ad_name\": \"Elasticsearch\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"ORM\",\n      \"ad_name\": \"ORM\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Database schema design\",\n      \"ad_name\": \"database schema design\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Query optimisation\",\n      \"ad_name\": \"query optimisation\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Docker\",\n      \"ad_name\": \"Docker\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Podman\",\n      \"ad_name\": \"Podman\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Kubernetes\",\n      \"ad_name\": \"Kubernetes\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Git\",\n      \"ad_name\": \"Git\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"SVN\",\n      \"ad_name\": \"SVN\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Jenkins\",\n      \"ad_name\": \"Jenkins\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"GitLab CI\",\n      \"ad_name\": \"GitLab CI\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"GitHub Actions\",\n      \"ad_name\": \"GitHub Actions\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Ansible\",\n      \"ad_name\": \"Ansible\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Linux\",\n      \"ad_name\": \"Linux\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Virtual machine management\",\n      \"ad_name\": \"virtual machine management\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Pylint\",\n      \"ad_name\": \"Pylint\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Black\",\n      \"ad_name\": \"Black\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Flake8\",\n      \"ad_name\": \"Flake8\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Secure coding\",\n      \"ad_name\": \"secure coding practices\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Vulnerability scanning\",\n      \"ad_name\": \"vulnerability scanning\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Authentication\",\n      \"ad_name\": \"authentication\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Authorisation\",\n      \"ad_name\": \"authorisation\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Encryption\",\n      \"ad_name\": \"encryption\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"CI/CD\",\n      \"ad_name\": \"CI/CD\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"GitHub Copilot\",\n      \"ad_name\": \"GitHub Copilot\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Amazon Kiro\",\n      \"ad_name\": \"Amazon Kiro\",\n      \"category\": \"Tools\"\n    }\n  ],\n  \"summary\": \"Fujitsu is seeking a Python Back-End Software Engineer to join a project for an EU Institution in Brussels. The role involves designing, developing, and maintaining robust server-side components, RESTful APIs, and database solutions using Python frameworks like Django, Flask, or FastAPI. The candidate must have 5+ years of experience with Python, Django, and RESTful architecture, along with expertise in containerisation, CI/CD, and secure coding practices.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4960,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 2178,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

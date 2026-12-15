@@ -1,0 +1,207 @@
+{
+  "id": "p020",
+  "ms": 13916,
+  "error": "",
+  "normalized": {
+    "title": "Linux System Administrator Defense Products",
+    "company": "IONOS",
+    "location": "Berlin, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Cloud hosting and infrastructure",
+    "requirements": [
+      "3-5 years of professional experience in platform operations of large infrastructures",
+      "Expert knowledge of Linux (Debian/CentOS)",
+      "Expert knowledge of Nginx (Reverse Proxy/WAF)",
+      "Fluent English communication skills",
+      "Experience with DDoS mitigation and attack pattern analysis",
+      "Participation in on-call duty (one week per month)",
+      "Experience operating in high-availability environments",
+      "Knowledge of complex, Linux-based proxy and defense infrastructures"
+    ],
+    "responsibilities": [
+      "Administer and optimize complex, Linux-based proxy and defense infrastructures at the highest level",
+      "Actively analyze attack patterns and implement precise countermeasures before outages occur",
+      "Utilize modern technologies such as AI for log analysis and pattern detection",
+      "Shape the operating architecture in an agile DevOps environment and ensure continuous evolution of defense systems",
+      "Participate in essential on-call duty (one week per month) as primary defender to prevent massive outages",
+      "Operate in a high-stakes environment managing approximately 800 infrastructure components to neutralize threats in real-time"
+    ],
+    "nice_to_have": [
+      "Networking concepts expertise such as BGP, Flowspec, and Anycast",
+      "Proficiency with automation tools such as Ansible, Puppet, or Python",
+      "German language skills"
+    ],
+    "keywords": [
+      "Linux",
+      "Debian",
+      "CentOS",
+      "Nginx",
+      "Reverse Proxy",
+      "WAF",
+      "DDoS mitigation",
+      "BGP",
+      "Flowspec",
+      "Anycast",
+      "Ansible",
+      "Puppet",
+      "Python",
+      "DevOps",
+      "Site Reliability Engineering",
+      "Network Engineering",
+      "High availability",
+      "Infrastructure automation",
+      "Log analysis",
+      "Pattern detection",
+      "AI",
+      "Security",
+      "Active Defense"
+    ],
+    "licences": [],
+    "experience_years": [
+      {
+        "years": 3,
+        "area": "platform operations of large infrastructures"
+      }
+    ],
+    "language_requirements": [
+      {
+        "language": "English",
+        "level": "fluent"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Linux administration",
+        "ad_name": "Linux",
+        "category": "Technical"
+      },
+      {
+        "name": "Debian",
+        "ad_name": "Debian",
+        "category": "Technical"
+      },
+      {
+        "name": "CentOS",
+        "ad_name": "CentOS",
+        "category": "Technical"
+      },
+      {
+        "name": "Nginx",
+        "ad_name": "Nginx",
+        "category": "Tools"
+      },
+      {
+        "name": "Reverse proxy configuration",
+        "ad_name": "Reverse Proxy",
+        "category": "Technical"
+      },
+      {
+        "name": "Web Application Firewall",
+        "ad_name": "WAF",
+        "category": "Technical"
+      },
+      {
+        "name": "DDoS mitigation",
+        "ad_name": "DDoS-Mitigation",
+        "category": "Technical"
+      },
+      {
+        "name": "BGP",
+        "ad_name": "BGP",
+        "category": "Technical"
+      },
+      {
+        "name": "Flowspec",
+        "ad_name": "Flowspec",
+        "category": "Technical"
+      },
+      {
+        "name": "Anycast",
+        "ad_name": "Anycast",
+        "category": "Technical"
+      },
+      {
+        "name": "Ansible",
+        "ad_name": "Ansible",
+        "category": "Tools"
+      },
+      {
+        "name": "Puppet",
+        "ad_name": "Puppet",
+        "category": "Tools"
+      },
+      {
+        "name": "Python",
+        "ad_name": "Python",
+        "category": "Technical"
+      },
+      {
+        "name": "DevOps",
+        "ad_name": "DevOps",
+        "category": "Technical"
+      },
+      {
+        "name": "Site Reliability Engineering",
+        "ad_name": "Site Reliability Engineering",
+        "category": "Technical"
+      },
+      {
+        "name": "Network engineering",
+        "ad_name": "Network Engineering",
+        "category": "Technical"
+      },
+      {
+        "name": "High availability systems",
+        "ad_name": "hochverfügbarer Betrieb",
+        "category": "Technical"
+      },
+      {
+        "name": "Infrastructure automation",
+        "ad_name": "Automatisierung",
+        "category": "Technical"
+      },
+      {
+        "name": "Log analysis",
+        "ad_name": "Log-Analyse",
+        "category": "Technical"
+      },
+      {
+        "name": "Pattern detection",
+        "ad_name": "Pattern-Detection",
+        "category": "Technical"
+      }
+    ],
+    "summary": "IONOS seeks an experienced Linux System Administrator to manage and defend their critical infrastructure as part of the Defense Platform Services team in Berlin. The role involves operating a high-stakes environment with ~800 infrastructure components, implementing DDoS mitigation strategies, and participating in on-call duty to ensure continuous availability for millions of customers. The ideal candidate has 3-5 years of platform operations experience, deep Linux expertise, and knowledge of networking concepts and automation tools."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSwbUe5kx4huFwA3cWi1",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Linux System Administrator (w/m/d) Defense Products\",\n  \"company\": \"IONOS\",\n  \"location\": \"Berlin, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Cloud hosting and infrastructure\",\n  \"requirements\": [\n    \"3-5 years of professional experience in platform operations of large infrastructures\",\n    \"Expert knowledge of Linux (Debian/CentOS)\",\n    \"Expert knowledge of Nginx (Reverse Proxy/WAF)\",\n    \"Fluent English communication skills\",\n    \"Experience with DDoS mitigation and attack pattern analysis\",\n    \"Participation in on-call duty (one week per month)\",\n    \"Experience operating in high-availability environments\",\n    \"Knowledge of complex, Linux-based proxy and defense infrastructures\"\n  ],\n  \"responsibilities\": [\n    \"Administer and optimize complex, Linux-based proxy and defense infrastructures at the highest level\",\n    \"Actively analyze attack patterns and implement precise countermeasures before outages occur\",\n    \"Utilize modern technologies such as AI for log analysis and pattern detection\",\n    \"Shape the operating architecture in an agile DevOps environment and ensure continuous evolution of defense systems\",\n    \"Participate in essential on-call duty (one week per month) as primary defender to prevent massive outages\",\n    \"Operate in a high-stakes environment managing approximately 800 infrastructure components to neutralize threats in real-time\"\n  ],\n  \"nice_to_have\": [\n    \"Networking concepts expertise such as BGP, Flowspec, and Anycast\",\n    \"Proficiency with automation tools such as Ansible, Puppet, or Python\",\n    \"German language skills\"\n  ],\n  \"keywords\": [\n    \"Linux\",\n    \"Debian\",\n    \"CentOS\",\n    \"Nginx\",\n    \"Reverse Proxy\",\n    \"WAF\",\n    \"DDoS mitigation\",\n    \"BGP\",\n    \"Flowspec\",\n    \"Anycast\",\n    \"Ansible\",\n    \"Puppet\",\n    \"Python\",\n    \"DevOps\",\n    \"Site Reliability Engineering\",\n    \"Network Engineering\",\n    \"High availability\",\n    \"Infrastructure automation\",\n    \"Log analysis\",\n    \"Pattern detection\",\n    \"AI\",\n    \"Security\",\n    \"Active Defense\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 3,\n      \"area\": \"platform operations of large infrastructures\"\n    }\n  ],\n  \"language_requirements\": [\n    {\n      \"language\": \"English\",\n      \"level\": \"fluent\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Linux administration\",\n      \"ad_name\": \"Linux\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Debian\",\n      \"ad_name\": \"Debian\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"CentOS\",\n      \"ad_name\": \"CentOS\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Nginx\",\n      \"ad_name\": \"Nginx\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Reverse proxy configuration\",\n      \"ad_name\": \"Reverse Proxy\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Web Application Firewall\",\n      \"ad_name\": \"WAF\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"DDoS mitigation\",\n      \"ad_name\": \"DDoS-Mitigation\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"BGP\",\n      \"ad_name\": \"BGP\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Flowspec\",\n      \"ad_name\": \"Flowspec\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Anycast\",\n      \"ad_name\": \"Anycast\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Ansible\",\n      \"ad_name\": \"Ansible\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Puppet\",\n      \"ad_name\": \"Puppet\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Python\",\n      \"ad_name\": \"Python\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"DevOps\",\n      \"ad_name\": \"DevOps\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Site Reliability Engineering\",\n      \"ad_name\": \"Site Reliability Engineering\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Network engineering\",\n      \"ad_name\": \"Network Engineering\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"High availability systems\",\n      \"ad_name\": \"hochverfügbarer Betrieb\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Infrastructure automation\",\n      \"ad_name\": \"Automatisierung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Log analysis\",\n      \"ad_name\": \"Log-Analyse\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Pattern detection\",\n      \"ad_name\": \"Pattern-Detection\",\n      \"category\": \"Technical\"\n    }\n  ],\n  \"summary\": \"IONOS seeks an experienced Linux System Administrator to manage and defend their critical infrastructure as part of the Defense Platform Services team in Berlin. The role involves operating a high-stakes environment with ~800 infrastructure components, implementing DDoS mitigation strategies, and participating in on-call duty to ensure continuous availability for millions of customers. The ideal candidate has 3-5 years of platform operations experience, deep Linux expertise, and knowledge of networking concepts and automation tools.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 5625,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1476,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

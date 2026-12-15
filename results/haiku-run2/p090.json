@@ -1,0 +1,202 @@
+{
+  "id": "p090",
+  "ms": 14577,
+  "error": "",
+  "normalized": {
+    "title": "Senior Backend Software Engineer - Loki",
+    "company": "Grafana Labs",
+    "location": "Remote, United States",
+    "employment_type": "Full-time",
+    "salary_range": "USD 154,000 - USD 185,000",
+    "industry": "Observability platform",
+    "requirements": [
+      "Solid experience with at least one programming language (Go preferred, or Python, C, C++, Rust)",
+      "Experience delivering projects from gathering requirements through shipping to customers in a self-driven way",
+      "Experience developing software that runs in the Cloud or systems engineering experience",
+      "Experience being on-call and following the DevOps model",
+      "Experience writing clean, robust, and performant software that is easily maintained by others",
+      "Familiarity with observability systems, knowing when to use metrics, logs, traces to debug problems",
+      "Strong communication skills and ability to work independently in a fully remote setup",
+      "Pragmatic approach to breaking down complex challenges and delivering iteratively",
+      "Customer-focused mindset with bias towards action"
+    ],
+    "responsibilities": [
+      "Take an active role in influencing the roadmap and your own career objectives",
+      "Work with your team to deliver new features, then iterate and improve based on results",
+      "Drive projects from initial idea through to operations in customers' hands",
+      "Design, build, operate, and maintain critical systems, owning reliability, performance, and availability",
+      "Participate in follow-the-sun on-call rotations and take ownership of services you're running",
+      "Support team members, participate in design discussions, and collaborate with the squad",
+      "Contribute to open-source projects beyond your team's direct scope",
+      "Write and review PRs and design documents from other engineers",
+      "Shepherd automated release rollouts"
+    ],
+    "nice_to_have": [
+      "Experience working with Kubernetes",
+      "Experience working with queue systems, e.g. the Kafka protocol",
+      "Been a user of Grafana and Prometheus in operational roles (including on-call or hobby/homelab projects)",
+      "Exposure to microservices architecture and distributed systems, or desire to learn",
+      "Familiarity with infrastructure as code"
+    ],
+    "keywords": [
+      "Go",
+      "Python",
+      "C",
+      "C++",
+      "Rust",
+      "Kubernetes",
+      "Kafka",
+      "Grafana",
+      "Prometheus",
+      "Mimir",
+      "Loki",
+      "Tempo",
+      "Pyroscope",
+      "Distributed systems",
+      "Microservices",
+      "Cloud platforms",
+      "AWS",
+      "GCP",
+      "Azure",
+      "DevOps",
+      "On-call",
+      "Observability",
+      "Metrics",
+      "Logs",
+      "Traces",
+      "Infrastructure as code",
+      "Multi-tenant systems"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [],
+    "skills": [
+      {
+        "name": "Go",
+        "ad_name": "Go",
+        "category": "Technical"
+      },
+      {
+        "name": "Python",
+        "ad_name": "Python",
+        "category": "Technical"
+      },
+      {
+        "name": "C",
+        "ad_name": "C",
+        "category": "Technical"
+      },
+      {
+        "name": "C++",
+        "ad_name": "C++",
+        "category": "Technical"
+      },
+      {
+        "name": "Rust",
+        "ad_name": "Rust",
+        "category": "Technical"
+      },
+      {
+        "name": "Kubernetes",
+        "ad_name": "Kubernetes",
+        "category": "Tools"
+      },
+      {
+        "name": "Kafka",
+        "ad_name": "Kafka",
+        "category": "Tools"
+      },
+      {
+        "name": "Grafana",
+        "ad_name": "Grafana",
+        "category": "Tools"
+      },
+      {
+        "name": "Prometheus",
+        "ad_name": "Prometheus",
+        "category": "Tools"
+      },
+      {
+        "name": "Distributed systems",
+        "ad_name": "distributed systems",
+        "category": "Technical"
+      },
+      {
+        "name": "Microservices architecture",
+        "ad_name": "microservices architecture",
+        "category": "Technical"
+      },
+      {
+        "name": "Cloud development",
+        "ad_name": "developing software that runs in the Cloud",
+        "category": "Technical"
+      },
+      {
+        "name": "Systems engineering",
+        "ad_name": "systems engineering",
+        "category": "Technical"
+      },
+      {
+        "name": "DevOps",
+        "ad_name": "DevOps model",
+        "category": "Technical"
+      },
+      {
+        "name": "On-call operations",
+        "ad_name": "being on-call",
+        "category": "Technical"
+      },
+      {
+        "name": "Observability systems",
+        "ad_name": "observability systems",
+        "category": "Technical"
+      },
+      {
+        "name": "Infrastructure as code",
+        "ad_name": "infrastructure as code",
+        "category": "Technical"
+      },
+      {
+        "name": "Communication",
+        "ad_name": "communication skills",
+        "category": "Soft"
+      },
+      {
+        "name": "Collaboration",
+        "ad_name": "Collaboration",
+        "category": "Soft"
+      }
+    ],
+    "summary": "Grafana Labs is seeking a Senior Backend Software Engineer to join the Mimir squad within the Databases team. You will design, build, and operate critical distributed systems at scale, working with Go and cloud technologies to maintain and improve the Mimir metrics database that powers Grafana Cloud. This is a fully remote role based in the US or Canada, requiring strong backend engineering skills, cloud experience, and a passion for observability systems."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr1vcpnLB9LQ9oegnmB7",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Senior Backend Software Engineer - Loki\",\n  \"company\": \"Grafana Labs\",\n  \"location\": \"Remote, United States\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"USD 154,000 - USD 185,000\",\n  \"industry\": \"Observability platform\",\n  \"requirements\": [\n    \"Solid experience with at least one programming language (Go preferred, or Python, C, C++, Rust)\",\n    \"Experience delivering projects from gathering requirements through shipping to customers in a self-driven way\",\n    \"Experience developing software that runs in the Cloud or systems engineering experience\",\n    \"Experience being on-call and following the DevOps model\",\n    \"Experience writing clean, robust, and performant software that is easily maintained by others\",\n    \"Familiarity with observability systems, knowing when to use metrics, logs, traces to debug problems\",\n    \"Strong communication skills and ability to work independently in a fully remote setup\",\n    \"Pragmatic approach to breaking down complex challenges and delivering iteratively\",\n    \"Customer-focused mindset with bias towards action\"\n  ],\n  \"responsibilities\": [\n    \"Take an active role in influencing the roadmap and your own career objectives\",\n    \"Work with your team to deliver new features, then iterate and improve based on results\",\n    \"Drive projects from initial idea through to operations in customers' hands\",\n    \"Design, build, operate, and maintain critical systems, owning reliability, performance, and availability\",\n    \"Participate in follow-the-sun on-call rotations and take ownership of services you're running\",\n    \"Support team members, participate in design discussions, and collaborate with the squad\",\n    \"Contribute to open-source projects beyond your team's direct scope\",\n    \"Write and review PRs and design documents from other engineers\",\n    \"Shepherd automated release rollouts\"\n  ],\n  \"nice_to_have\": [\n    \"Experience working with Kubernetes\",\n    \"Experience working with queue systems, e.g. the Kafka protocol\",\n    \"Been a user of Grafana and Prometheus in operational roles (including on-call or hobby/homelab projects)\",\n    \"Exposure to microservices architecture and distributed systems, or desire to learn\",\n    \"Familiarity with infrastructure as code\"\n  ],\n  \"keywords\": [\n    \"Go\",\n    \"Python\",\n    \"C\",\n    \"C++\",\n    \"Rust\",\n    \"Kubernetes\",\n    \"Kafka\",\n    \"Grafana\",\n    \"Prometheus\",\n    \"Mimir\",\n    \"Loki\",\n    \"Tempo\",\n    \"Pyroscope\",\n    \"Distributed systems\",\n    \"Microservices\",\n    \"Cloud platforms\",\n    \"AWS\",\n    \"GCP\",\n    \"Azure\",\n    \"DevOps\",\n    \"On-call\",\n    \"Observability\",\n    \"Metrics\",\n    \"Logs\",\n    \"Traces\",\n    \"Infrastructure as code\",\n    \"Multi-tenant systems\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [],\n  \"language_requirements\": [],\n  \"skills\": [\n    {\n      \"name\": \"Go\",\n      \"ad_name\": \"Go\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Python\",\n      \"ad_name\": \"Python\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"C\",\n      \"ad_name\": \"C\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"C++\",\n      \"ad_name\": \"C++\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Rust\",\n      \"ad_name\": \"Rust\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Kubernetes\",\n      \"ad_name\": \"Kubernetes\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Kafka\",\n      \"ad_name\": \"Kafka\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Grafana\",\n      \"ad_name\": \"Grafana\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Prometheus\",\n      \"ad_name\": \"Prometheus\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Distributed systems\",\n      \"ad_name\": \"distributed systems\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Microservices architecture\",\n      \"ad_name\": \"microservices architecture\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Cloud development\",\n      \"ad_name\": \"developing software that runs in the Cloud\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Systems engineering\",\n      \"ad_name\": \"systems engineering\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"DevOps\",\n      \"ad_name\": \"DevOps model\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"On-call operations\",\n      \"ad_name\": \"being on-call\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Observability systems\",\n      \"ad_name\": \"observability systems\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Infrastructure as code\",\n      \"ad_name\": \"infrastructure as code\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Communication\",\n      \"ad_name\": \"communication skills\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Collaboration\",\n      \"ad_name\": \"Collaboration\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"Grafana Labs is seeking a Senior Backend Software Engineer to join the Mimir squad within the Databases team. You will design, build, and operate critical distributed systems at scale, working with Go and cloud technologies to maintain and improve the Mimir metrics database that powers Grafana Cloud. This is a fully remote role based in the US or Canada, requiring strong backend engineering skills, cloud experience, and a passion for observability systems.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 5200,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1518,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

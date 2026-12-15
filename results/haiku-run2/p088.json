@@ -1,0 +1,110 @@
+{
+  "id": "p088",
+  "ms": 7269,
+  "error": "",
+  "normalized": {
+    "title": "Bürokaufmann für die Immobilienverwaltung",
+    "company": "abacus Immobilien Management",
+    "location": "Wuppertal, Germany",
+    "employment_type": "Part-time",
+    "salary_range": "",
+    "industry": "Property management",
+    "requirements": [
+      "Abgeschlossene Ausbildung als Bürokaufmann/-frau oder vergleichbare kaufmännische Ausbildung",
+      "Sorgfältige und strukturierte Arbeitsweise",
+      "Freundliches und serviceorientiertes Auftreten",
+      "Sicherer Umgang mit MS Office"
+    ],
+    "responsibilities": [
+      "Allgemeine Büroorganisation und administrative Tätigkeiten",
+      "Korrespondenz mit Eigentümern, Mietern und Dienstleistern",
+      "Pflege und Verwaltung von Stammdaten und Objektunterlagen",
+      "Unterstützung bei der Vorbereitung von Eigentümerversammlungen",
+      "Bearbeitung und Koordination von Versicherungsschäden",
+      "Bearbeitung des Posteingangs und -ausgangs"
+    ],
+    "nice_to_have": [
+      "Erste Erfahrungen in der Immobilienverwaltung"
+    ],
+    "keywords": [
+      "Immobilienverwaltung",
+      "WEG-Verwaltung",
+      "Büroorganisation",
+      "Stammdatenverwaltung",
+      "Versicherungsschadenverwaltung",
+      "Eigentümerversammlungen",
+      "MS Office"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [],
+    "skills": [
+      {
+        "name": "Office administration",
+        "ad_name": "Büroorganisation",
+        "category": "Technical"
+      },
+      {
+        "name": "Data management",
+        "ad_name": "Verwaltung von Stammdaten",
+        "category": "Technical"
+      },
+      {
+        "name": "Correspondence",
+        "ad_name": "Korrespondenz",
+        "category": "Technical"
+      },
+      {
+        "name": "Insurance claims handling",
+        "ad_name": "Bearbeitung von Versicherungsschäden",
+        "category": "Technical"
+      },
+      {
+        "name": "MS Office",
+        "ad_name": "MS Office",
+        "category": "Tools"
+      },
+      {
+        "name": "Customer service",
+        "ad_name": "serviceorientiertes Auftreten",
+        "category": "Soft"
+      },
+      {
+        "name": "Organizational skills",
+        "ad_name": "strukturierte Arbeitsweise",
+        "category": "Soft"
+      }
+    ],
+    "summary": "Sachbearbeiter (m/w/d) in der WEG-Verwaltung bei abacus Immobilien Management in Wuppertal. Die Teilzeitstelle (20 Stunden) umfasst Büroorganisation, Korrespondenz mit Eigentümern und Mietern, Stammdatenverwaltung und Versicherungsschadenverwaltung. Erforderlich ist eine abgeschlossene kaufmännische Ausbildung und sicherer Umgang mit MS Office."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr1uSdqMa2JDE3tAM8b4",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Bürokaufmann (m/w/d) für die Immobilienverwaltung\",\n  \"company\": \"abacus Immobilien Management\",\n  \"location\": \"Wuppertal, Germany\",\n  \"employment_type\": \"Part-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Property management\",\n  \"requirements\": [\n    \"Abgeschlossene Ausbildung als Bürokaufmann/-frau oder vergleichbare kaufmännische Ausbildung\",\n    \"Sorgfältige und strukturierte Arbeitsweise\",\n    \"Freundliches und serviceorientiertes Auftreten\",\n    \"Sicherer Umgang mit MS Office\"\n  ],\n  \"responsibilities\": [\n    \"Allgemeine Büroorganisation und administrative Tätigkeiten\",\n    \"Korrespondenz mit Eigentümern, Mietern und Dienstleistern\",\n    \"Pflege und Verwaltung von Stammdaten und Objektunterlagen\",\n    \"Unterstützung bei der Vorbereitung von Eigentümerversammlungen\",\n    \"Bearbeitung und Koordination von Versicherungsschäden\",\n    \"Bearbeitung des Posteingangs und -ausgangs\"\n  ],\n  \"nice_to_have\": [\n    \"Erste Erfahrungen in der Immobilienverwaltung\"\n  ],\n  \"keywords\": [\n    \"Immobilienverwaltung\",\n    \"WEG-Verwaltung\",\n    \"Büroorganisation\",\n    \"Stammdatenverwaltung\",\n    \"Versicherungsschadenverwaltung\",\n    \"Eigentümerversammlungen\",\n    \"MS Office\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [],\n  \"language_requirements\": [],\n  \"skills\": [\n    {\n      \"name\": \"Office administration\",\n      \"ad_name\": \"Büroorganisation\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data management\",\n      \"ad_name\": \"Verwaltung von Stammdaten\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Correspondence\",\n      \"ad_name\": \"Korrespondenz\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Insurance claims handling\",\n      \"ad_name\": \"Bearbeitung von Versicherungsschäden\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"MS Office\",\n      \"ad_name\": \"MS Office\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Customer service\",\n      \"ad_name\": \"serviceorientiertes Auftreten\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Organizational skills\",\n      \"ad_name\": \"strukturierte Arbeitsweise\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"Sachbearbeiter (m/w/d) in der WEG-Verwaltung bei abacus Immobilien Management in Wuppertal. Die Teilzeitstelle (20 Stunden) umfasst Büroorganisation, Korrespondenz mit Eigentümern und Mietern, Stammdatenverwaltung und Versicherungsschadenverwaltung. Erforderlich ist eine abgeschlossene kaufmännische Ausbildung und sicherer Umgang mit MS Office.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3409,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 901,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

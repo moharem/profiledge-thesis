@@ -1,0 +1,152 @@
+{
+  "id": "p022",
+  "ms": 12589,
+  "error": "",
+  "normalized": {
+    "title": "IT-Projektmanager",
+    "company": "FERCHAU",
+    "location": "Potsdam, Brandenburg, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "60K EUR/yr - 70K EUR/yr",
+    "industry": "Engineering Services",
+    "requirements": [
+      "Abgeschlossenes Studium der (Wirtschafts-)Informatik oder vergleichbarer IT-Studiengang oder anerkannte Berufsausbildung in einem IT-Ausbildungsberuf",
+      "ITIL Zertifizierung",
+      "Mehrjährige Berufserfahrung in der Projektleitung/Teilprojektleitung komplexer Projekte",
+      "Kenntnisse in der Steuerung und Kontrolle von (externen) Leistungserbringern",
+      "Erfahrung in den Maßnahmen zur Übergabe neuer IT-Services und IT-Lösungen an den Betrieb",
+      "Gute Teamfähigkeit sowie Führungsqualitäten",
+      "Sehr gute Deutschkenntnisse in Wort und Schrift (C1-Level)",
+      "Gute Englischkenntnisse",
+      "Verantwortliche Koordination, Planung und Durchführung von IT-Infrastruktur-Service-Projekten",
+      "Projekt-Controlling in Bezug auf Termine, Meilensteine und Kosten",
+      "Sicherstellung von Maßnahmen zur Qualitätssicherung",
+      "Aufzeigen und Koordinieren von Abhängigkeiten, Änderungen und Risiken in der Projektplanung",
+      "Reporting, Kommunikation und Berichterstattung gegenüber dem Management",
+      "Durchführung des Stakeholder-Managements im Rahmen von Einflussprojekten sowie Management von Ziel- und Interessenkonflikten"
+    ],
+    "responsibilities": [
+      "Verantwortliche Koordination, Planung und Durchführung von IT-Infrastruktur-Service-Projekten",
+      "Projekt-Controlling in Bezug auf Termine, Meilensteine und Kosten",
+      "Sicherstellung von Maßnahmen zur Qualitätssicherung",
+      "Aufzeigen und Koordinieren von Abhängigkeiten, Änderungen und Risiken in der Projektplanung",
+      "Reporting, Kommunikation und Berichterstattung gegenüber dem Management",
+      "Durchführung des Stakeholder-Managements im Rahmen von Einflussprojekten sowie Management von Ziel- und Interessenkonflikten"
+    ],
+    "nice_to_have": [],
+    "keywords": [
+      "IT-Infrastruktur",
+      "Projektmanagement",
+      "Projektleitung",
+      "Projekt-Controlling",
+      "Qualitätssicherung",
+      "Risikomanagement",
+      "Stakeholder-Management",
+      "IT-Services",
+      "Service-Übergabe",
+      "Leistungserbringer-Steuerung"
+    ],
+    "licences": [
+      "ITIL Zertifizierung"
+    ],
+    "experience_years": [],
+    "language_requirements": [
+      {
+        "language": "German",
+        "level": "C1"
+      },
+      {
+        "language": "English",
+        "level": ""
+      }
+    ],
+    "skills": [
+      {
+        "name": "Project management",
+        "ad_name": "Projektleitung",
+        "category": "Technical"
+      },
+      {
+        "name": "Project controlling",
+        "ad_name": "Projekt-Controlling",
+        "category": "Technical"
+      },
+      {
+        "name": "Quality assurance",
+        "ad_name": "Qualitätssicherung",
+        "category": "Technical"
+      },
+      {
+        "name": "Risk management",
+        "ad_name": "Risikomanagement",
+        "category": "Technical"
+      },
+      {
+        "name": "Stakeholder management",
+        "ad_name": "Stakeholder-Management",
+        "category": "Soft"
+      },
+      {
+        "name": "IT infrastructure",
+        "ad_name": "IT-Infrastruktur",
+        "category": "Technical"
+      },
+      {
+        "name": "IT service delivery",
+        "ad_name": "IT-Services",
+        "category": "Technical"
+      },
+      {
+        "name": "Vendor management",
+        "ad_name": "Steuerung von Leistungserbringern",
+        "category": "Soft"
+      },
+      {
+        "name": "Team leadership",
+        "ad_name": "Führungsqualitäten",
+        "category": "Soft"
+      },
+      {
+        "name": "Communication",
+        "ad_name": "Kommunikation",
+        "category": "Soft"
+      },
+      {
+        "name": "ITIL",
+        "ad_name": "ITIL",
+        "category": "Tools"
+      }
+    ],
+    "summary": "FERCHAU seeks an experienced IT Project Manager to coordinate, plan, and execute IT infrastructure service projects in a hybrid role based in Potsdam. The role involves project controlling, quality assurance, risk management, stakeholder management, and reporting to senior management, requiring ITIL certification and several years of complex project leadership experience."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSwcW8u3ax95aqPkNcC4",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"IT-Projektmanager (m/w/d)\",\n  \"company\": \"FERCHAU\",\n  \"location\": \"Potsdam, Brandenburg, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"60K EUR/yr - 70K EUR/yr\",\n  \"industry\": \"Engineering Services\",\n  \"requirements\": [\n    \"Abgeschlossenes Studium der (Wirtschafts-)Informatik oder vergleichbarer IT-Studiengang oder anerkannte Berufsausbildung in einem IT-Ausbildungsberuf\",\n    \"ITIL Zertifizierung\",\n    \"Mehrjährige Berufserfahrung in der Projektleitung/Teilprojektleitung komplexer Projekte\",\n    \"Kenntnisse in der Steuerung und Kontrolle von (externen) Leistungserbringern\",\n    \"Erfahrung in den Maßnahmen zur Übergabe neuer IT-Services und IT-Lösungen an den Betrieb\",\n    \"Gute Teamfähigkeit sowie Führungsqualitäten\",\n    \"Sehr gute Deutschkenntnisse in Wort und Schrift (C1-Level)\",\n    \"Gute Englischkenntnisse\",\n    \"Verantwortliche Koordination, Planung und Durchführung von IT-Infrastruktur-Service-Projekten\",\n    \"Projekt-Controlling in Bezug auf Termine, Meilensteine und Kosten\",\n    \"Sicherstellung von Maßnahmen zur Qualitätssicherung\",\n    \"Aufzeigen und Koordinieren von Abhängigkeiten, Änderungen und Risiken in der Projektplanung\",\n    \"Reporting, Kommunikation und Berichterstattung gegenüber dem Management\",\n    \"Durchführung des Stakeholder-Managements im Rahmen von Einflussprojekten sowie Management von Ziel- und Interessenkonflikten\"\n  ],\n  \"responsibilities\": [\n    \"Verantwortliche Koordination, Planung und Durchführung von IT-Infrastruktur-Service-Projekten\",\n    \"Projekt-Controlling in Bezug auf Termine, Meilensteine und Kosten\",\n    \"Sicherstellung von Maßnahmen zur Qualitätssicherung\",\n    \"Aufzeigen und Koordinieren von Abhängigkeiten, Änderungen und Risiken in der Projektplanung\",\n    \"Reporting, Kommunikation und Berichterstattung gegenüber dem Management\",\n    \"Durchführung des Stakeholder-Managements im Rahmen von Einflussprojekten sowie Management von Ziel- und Interessenkonflikten\"\n  ],\n  \"nice_to_have\": [],\n  \"keywords\": [\n    \"IT-Infrastruktur\",\n    \"Projektmanagement\",\n    \"Projektleitung\",\n    \"Projekt-Controlling\",\n    \"Qualitätssicherung\",\n    \"Risikomanagement\",\n    \"Stakeholder-Management\",\n    \"IT-Services\",\n    \"Service-Übergabe\",\n    \"Leistungserbringer-Steuerung\"\n  ],\n  \"licences\": [\n    \"ITIL Zertifizierung\"\n  ],\n  \"experience_years\": [\n    {\n      \"years\": 0,\n      \"area\": \"Projektleitung/Teilprojektleitung komplexer Projekte\"\n    }\n  ],\n  \"language_requirements\": [\n    {\n      \"language\": \"German\",\n      \"level\": \"C1\"\n    },\n    {\n      \"language\": \"English\",\n      \"level\": \"\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Project management\",\n      \"ad_name\": \"Projektleitung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Project controlling\",\n      \"ad_name\": \"Projekt-Controlling\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Quality assurance\",\n      \"ad_name\": \"Qualitätssicherung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Risk management\",\n      \"ad_name\": \"Risikomanagement\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Stakeholder management\",\n      \"ad_name\": \"Stakeholder-Management\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"IT infrastructure\",\n      \"ad_name\": \"IT-Infrastruktur\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"IT service delivery\",\n      \"ad_name\": \"IT-Services\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Vendor management\",\n      \"ad_name\": \"Steuerung von Leistungserbringern\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Team leadership\",\n      \"ad_name\": \"Führungsqualitäten\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Communication\",\n      \"ad_name\": \"Kommunikation\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"ITIL\",\n      \"ad_name\": \"ITIL\",\n      \"category\": \"Tools\"\n    }\n  ],\n  \"summary\": \"FERCHAU seeks an experienced IT Project Manager to coordinate, plan, and execute IT infrastructure service projects in a hybrid role based in Potsdam. The role involves project controlling, quality assurance, risk management, stakeholder management, and reporting to senior management, requiring ITIL certification and several years of complex project leadership experience.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 8856,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1471,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

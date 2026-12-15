@@ -1,0 +1,176 @@
+{
+  "id": "p054",
+  "ms": 10017,
+  "error": "",
+  "normalized": {
+    "title": "Technology Sales Manager, Boiler and Gasifier Solutions",
+    "company": "Valmet Inc.",
+    "location": "Darmstadt, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Energy technology",
+    "requirements": [
+      "MSc in Technology on thermal, energy and environmental, chemical or process engineering",
+      "Approximately 7-10 years of relevant industry experience",
+      "Fluent English and German language skills, both written and spoken",
+      "Strong knowledge of boiler plant systems, thermal processes, combustion technologies, and associated auxiliary equipment",
+      "Experience in the energy, power generation, process, or industrial sectors",
+      "Experience in technical sales, proposal engineering, project engineering, consulting, or technical customer-facing roles",
+      "Ability to understand complex customer requirements and translate them into practical technical solutions",
+      "Strong presentation and communication skills and confidence interacting with customers and stakeholders at different levels",
+      "Willingness to travel occasionally"
+    ],
+    "responsibilities": [
+      "Act as the technical lead throughout the sales phase of boiler and gasifier projects and support service sales as technical expert",
+      "Work closely with customers to understand their needs and technical requirements",
+      "Define and develop the most competitive technical solutions together with the sales team",
+      "Lead and coordinate the preparation of technical proposals",
+      "Perform boiler thermal design and equipment sizing in collaboration with product teams",
+      "Present technical solutions to customers and participate in technical discussions, bid clarification meetings, and negotiations",
+      "Serve as the primary technical contact for customers during the sales process",
+      "Support the successful handover of awarded projects to the execution team"
+    ],
+    "nice_to_have": [],
+    "keywords": [
+      "Boiler technology",
+      "Gasifier solutions",
+      "Fluidized bed combustion",
+      "Gasification",
+      "Thermal design",
+      "Equipment sizing",
+      "Combustion technologies",
+      "Boiler plant systems",
+      "Thermal processes",
+      "Technical sales",
+      "Proposal engineering",
+      "Project engineering",
+      "Energy sector",
+      "Power generation",
+      "Process engineering",
+      "Industrial sector",
+      "Pulp industry",
+      "Bioenergy",
+      "Circular economy"
+    ],
+    "licences": [],
+    "experience_years": [
+      {
+        "years": 7,
+        "area": "relevant industry experience"
+      }
+    ],
+    "language_requirements": [
+      {
+        "language": "English",
+        "level": "fluent"
+      },
+      {
+        "language": "German",
+        "level": "fluent"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Boiler thermal design",
+        "ad_name": "boiler thermal design",
+        "category": "Technical"
+      },
+      {
+        "name": "Equipment sizing",
+        "ad_name": "equipment sizing",
+        "category": "Technical"
+      },
+      {
+        "name": "Combustion technologies",
+        "ad_name": "combustion technologies",
+        "category": "Technical"
+      },
+      {
+        "name": "Thermal processes",
+        "ad_name": "thermal processes",
+        "category": "Technical"
+      },
+      {
+        "name": "Boiler plant systems",
+        "ad_name": "boiler plant systems",
+        "category": "Technical"
+      },
+      {
+        "name": "Technical sales",
+        "ad_name": "technical sales",
+        "category": "Technical"
+      },
+      {
+        "name": "Proposal engineering",
+        "ad_name": "proposal engineering",
+        "category": "Technical"
+      },
+      {
+        "name": "Project engineering",
+        "ad_name": "project engineering",
+        "category": "Technical"
+      },
+      {
+        "name": "Fluidized bed combustion",
+        "ad_name": "fluidized bed combustion",
+        "category": "Technical"
+      },
+      {
+        "name": "Gasification",
+        "ad_name": "gasification",
+        "category": "Technical"
+      },
+      {
+        "name": "Customer requirements analysis",
+        "ad_name": "understand complex customer requirements",
+        "category": "Soft"
+      },
+      {
+        "name": "Presentation skills",
+        "ad_name": "presentation skills",
+        "category": "Soft"
+      },
+      {
+        "name": "Communication",
+        "ad_name": "communication skills",
+        "category": "Soft"
+      },
+      {
+        "name": "Stakeholder management",
+        "ad_name": "interacting with customers and stakeholders",
+        "category": "Soft"
+      }
+    ],
+    "summary": "Valmet Inc. seeks a Technology Sales Manager for Boiler and Gasifier Solutions in Darmstadt to lead technical aspects of sales for advanced combustion and gasification technologies. The role combines technical expertise in thermal design and equipment sizing with customer-facing sales activities, requiring 7-10 years of industry experience and fluency in English and German. You will act as the primary technical contact, develop competitive solutions, and support project execution in the global energy and pulp sectors."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSwqU6jeiqA3eZqLLyo2",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Technology Sales Manager, Boiler and Gasifier Solutions\",\n  \"company\": \"Valmet Inc.\",\n  \"location\": \"Darmstadt, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Energy technology\",\n  \"requirements\": [\n    \"MSc in Technology on thermal, energy and environmental, chemical or process engineering\",\n    \"Approximately 7-10 years of relevant industry experience\",\n    \"Fluent English and German language skills, both written and spoken\",\n    \"Strong knowledge of boiler plant systems, thermal processes, combustion technologies, and associated auxiliary equipment\",\n    \"Experience in the energy, power generation, process, or industrial sectors\",\n    \"Experience in technical sales, proposal engineering, project engineering, consulting, or technical customer-facing roles\",\n    \"Ability to understand complex customer requirements and translate them into practical technical solutions\",\n    \"Strong presentation and communication skills and confidence interacting with customers and stakeholders at different levels\",\n    \"Willingness to travel occasionally\"\n  ],\n  \"responsibilities\": [\n    \"Act as the technical lead throughout the sales phase of boiler and gasifier projects and support service sales as technical expert\",\n    \"Work closely with customers to understand their needs and technical requirements\",\n    \"Define and develop the most competitive technical solutions together with the sales team\",\n    \"Lead and coordinate the preparation of technical proposals\",\n    \"Perform boiler thermal design and equipment sizing in collaboration with product teams\",\n    \"Present technical solutions to customers and participate in technical discussions, bid clarification meetings, and negotiations\",\n    \"Serve as the primary technical contact for customers during the sales process\",\n    \"Support the successful handover of awarded projects to the execution team\"\n  ],\n  \"nice_to_have\": [],\n  \"keywords\": [\n    \"Boiler technology\",\n    \"Gasifier solutions\",\n    \"Fluidized bed combustion\",\n    \"Gasification\",\n    \"Thermal design\",\n    \"Equipment sizing\",\n    \"Combustion technologies\",\n    \"Boiler plant systems\",\n    \"Thermal processes\",\n    \"Technical sales\",\n    \"Proposal engineering\",\n    \"Project engineering\",\n    \"Energy sector\",\n    \"Power generation\",\n    \"Process engineering\",\n    \"Industrial sector\",\n    \"Pulp industry\",\n    \"Bioenergy\",\n    \"Circular economy\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 7,\n      \"area\": \"relevant industry experience\"\n    }\n  ],\n  \"language_requirements\": [\n    {\n      \"language\": \"English\",\n      \"level\": \"fluent\"\n    },\n    {\n      \"language\": \"German\",\n      \"level\": \"fluent\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Boiler thermal design\",\n      \"ad_name\": \"boiler thermal design\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Equipment sizing\",\n      \"ad_name\": \"equipment sizing\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Combustion technologies\",\n      \"ad_name\": \"combustion technologies\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Thermal processes\",\n      \"ad_name\": \"thermal processes\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Boiler plant systems\",\n      \"ad_name\": \"boiler plant systems\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Technical sales\",\n      \"ad_name\": \"technical sales\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Proposal engineering\",\n      \"ad_name\": \"proposal engineering\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Project engineering\",\n      \"ad_name\": \"project engineering\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Fluidized bed combustion\",\n      \"ad_name\": \"fluidized bed combustion\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Gasification\",\n      \"ad_name\": \"gasification\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Customer requirements analysis\",\n      \"ad_name\": \"understand complex customer requirements\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Presentation skills\",\n      \"ad_name\": \"presentation skills\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Communication\",\n      \"ad_name\": \"communication skills\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Stakeholder management\",\n      \"ad_name\": \"interacting with customers and stakeholders\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"Valmet Inc. seeks a Technology Sales Manager for Boiler and Gasifier Solutions in Darmstadt to lead technical aspects of sales for advanced combustion and gasification technologies. The role combines technical expertise in thermal design and equipment sizing with customer-facing sales activities, requiring 7-10 years of industry experience and fluency in English and German. You will act as the primary technical contact, develop competitive solutions, and support project execution in the global energy and pulp sectors.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3231,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1295,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

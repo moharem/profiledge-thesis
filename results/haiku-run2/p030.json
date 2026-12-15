@@ -1,0 +1,186 @@
+{
+  "id": "p030",
+  "ms": 12882,
+  "error": "",
+  "normalized": {
+    "title": "Data Engineer",
+    "company": "GOLDBECK Produktions GmbH",
+    "location": "Bielefeld, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Real estate and construction services",
+    "requirements": [
+      "Completed degree in business information systems, computer science, data science, engineering, or a related discipline, or equivalent professional experience",
+      "Professional experience in data engineering, analytics engineering, or developing and owning data products",
+      "Strong SQL and Python skills, with practical experience in data modeling and ETL or ELT processes",
+      "Understanding of data governance, data quality, access controls, and lifecycle concepts for modern data platforms",
+      "Very good written and spoken German"
+    ],
+    "responsibilities": [
+      "Develop and manage Databricks data products from initial business requirements through modeling, pipeline implementation, and production support",
+      "Build semantic models and metric layers that promote consistent company-wide definitions of measures, terminology, and business context",
+      "Translate business needs into scalable data models and practical analytics solutions in collaboration with stakeholders",
+      "Maintain high standards for data quality and ensure data products meet governance, documentation, and access requirements",
+      "Enable business teams to use data independently and actively advance self-service analytics",
+      "Identify promising AI and agentic AI use cases, supporting their development from proof of concept through production deployment",
+      "Bring forward ideas to improve the data platform, engineering standards, and ways of working"
+    ],
+    "nice_to_have": [
+      "Experience with Databricks, Delta Lake, Unity Catalog, or comparable lakehouse technologies",
+      "Knowledge of semantic models, business glossaries, and metric layers, using tools such as Power BI Semantic Models, dbt, or similar technologies",
+      "Interest in emerging technologies and data-driven, AI-enabled solutions, including potential AI and agentic AI applications"
+    ],
+    "keywords": [
+      "Databricks",
+      "Delta Lake",
+      "Unity Catalog",
+      "SQL",
+      "Python",
+      "Data modeling",
+      "ETL",
+      "ELT",
+      "Semantic models",
+      "Metric layers",
+      "Power BI Semantic Models",
+      "dbt",
+      "Data governance",
+      "Data quality",
+      "Access controls",
+      "Self-service analytics",
+      "AI",
+      "Agentic AI",
+      "Lakehouse technologies"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [
+      {
+        "language": "German",
+        "level": "very good written and spoken"
+      }
+    ],
+    "skills": [
+      {
+        "name": "SQL",
+        "ad_name": "SQL",
+        "category": "Technical"
+      },
+      {
+        "name": "Python",
+        "ad_name": "Python",
+        "category": "Technical"
+      },
+      {
+        "name": "Data modeling",
+        "ad_name": "data modeling",
+        "category": "Technical"
+      },
+      {
+        "name": "ETL",
+        "ad_name": "ETL",
+        "category": "Technical"
+      },
+      {
+        "name": "ELT",
+        "ad_name": "ELT",
+        "category": "Technical"
+      },
+      {
+        "name": "Data governance",
+        "ad_name": "data governance",
+        "category": "Technical"
+      },
+      {
+        "name": "Data quality",
+        "ad_name": "data quality",
+        "category": "Technical"
+      },
+      {
+        "name": "Databricks",
+        "ad_name": "Databricks",
+        "category": "Tools"
+      },
+      {
+        "name": "Delta Lake",
+        "ad_name": "Delta Lake",
+        "category": "Tools"
+      },
+      {
+        "name": "Unity Catalog",
+        "ad_name": "Unity Catalog",
+        "category": "Tools"
+      },
+      {
+        "name": "Power BI Semantic Models",
+        "ad_name": "Power BI Semantic Models",
+        "category": "Tools"
+      },
+      {
+        "name": "dbt",
+        "ad_name": "dbt",
+        "category": "Tools"
+      },
+      {
+        "name": "Semantic models",
+        "ad_name": "semantic models",
+        "category": "Technical"
+      },
+      {
+        "name": "Metric layers",
+        "ad_name": "metric layers",
+        "category": "Technical"
+      },
+      {
+        "name": "Business glossaries",
+        "ad_name": "business glossaries",
+        "category": "Technical"
+      },
+      {
+        "name": "Self-service analytics",
+        "ad_name": "self-service analytics",
+        "category": "Technical"
+      },
+      {
+        "name": "Cross-functional collaboration",
+        "ad_name": "cross-functional collaboration",
+        "category": "Soft"
+      },
+      {
+        "name": "Communication",
+        "ad_name": "communication skills",
+        "category": "Soft"
+      }
+    ],
+    "summary": "GOLDBECK Produktions GmbH seeks a Data Engineer to develop and manage Databricks data products from business requirements through production operations. The role involves building semantic models, metric layers, and scalable analytics solutions while maintaining data governance and quality standards. You will enable self-service analytics and explore AI and agentic AI applications to support data-driven decision-making across the organization."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr1YsUV2oCjomtWs6L2j",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Data Engineer\",\n  \"company\": \"GOLDBECK Produktions GmbH\",\n  \"location\": \"Bielefeld, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Real estate and construction services\",\n  \"requirements\": [\n    \"Completed degree in business information systems, computer science, data science, engineering, or a related discipline, or equivalent professional experience\",\n    \"Professional experience in data engineering, analytics engineering, or developing and owning data products\",\n    \"Strong SQL and Python skills, with practical experience in data modeling and ETL or ELT processes\",\n    \"Understanding of data governance, data quality, access controls, and lifecycle concepts for modern data platforms\",\n    \"Very good written and spoken German\"\n  ],\n  \"responsibilities\": [\n    \"Develop and manage Databricks data products from initial business requirements through modeling, pipeline implementation, and production support\",\n    \"Build semantic models and metric layers that promote consistent company-wide definitions of measures, terminology, and business context\",\n    \"Translate business needs into scalable data models and practical analytics solutions in collaboration with stakeholders\",\n    \"Maintain high standards for data quality and ensure data products meet governance, documentation, and access requirements\",\n    \"Enable business teams to use data independently and actively advance self-service analytics\",\n    \"Identify promising AI and agentic AI use cases, supporting their development from proof of concept through production deployment\",\n    \"Bring forward ideas to improve the data platform, engineering standards, and ways of working\"\n  ],\n  \"nice_to_have\": [\n    \"Experience with Databricks, Delta Lake, Unity Catalog, or comparable lakehouse technologies\",\n    \"Knowledge of semantic models, business glossaries, and metric layers, using tools such as Power BI Semantic Models, dbt, or similar technologies\",\n    \"Interest in emerging technologies and data-driven, AI-enabled solutions, including potential AI and agentic AI applications\"\n  ],\n  \"keywords\": [\n    \"Databricks\",\n    \"Delta Lake\",\n    \"Unity Catalog\",\n    \"SQL\",\n    \"Python\",\n    \"Data modeling\",\n    \"ETL\",\n    \"ELT\",\n    \"Semantic models\",\n    \"Metric layers\",\n    \"Power BI Semantic Models\",\n    \"dbt\",\n    \"Data governance\",\n    \"Data quality\",\n    \"Access controls\",\n    \"Self-service analytics\",\n    \"AI\",\n    \"Agentic AI\",\n    \"Lakehouse technologies\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [],\n  \"language_requirements\": [\n    {\n      \"language\": \"German\",\n      \"level\": \"very good written and spoken\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"SQL\",\n      \"ad_name\": \"SQL\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Python\",\n      \"ad_name\": \"Python\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data modeling\",\n      \"ad_name\": \"data modeling\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"ETL\",\n      \"ad_name\": \"ETL\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"ELT\",\n      \"ad_name\": \"ELT\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data governance\",\n      \"ad_name\": \"data governance\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data quality\",\n      \"ad_name\": \"data quality\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Databricks\",\n      \"ad_name\": \"Databricks\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Delta Lake\",\n      \"ad_name\": \"Delta Lake\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Unity Catalog\",\n      \"ad_name\": \"Unity Catalog\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Power BI Semantic Models\",\n      \"ad_name\": \"Power BI Semantic Models\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"dbt\",\n      \"ad_name\": \"dbt\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Semantic models\",\n      \"ad_name\": \"semantic models\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Metric layers\",\n      \"ad_name\": \"metric layers\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Business glossaries\",\n      \"ad_name\": \"business glossaries\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Self-service analytics\",\n      \"ad_name\": \"self-service analytics\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Cross-functional collaboration\",\n      \"ad_name\": \"cross-functional collaboration\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Communication\",\n      \"ad_name\": \"communication skills\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"GOLDBECK Produktions GmbH seeks a Data Engineer to develop and manage Databricks data products from business requirements through production operations. The role involves building semantic models, metric layers, and scalable analytics solutions while maintaining data governance and quality standards. You will enable self-service analytics and explore AI and agentic AI applications to support data-driven decision-making across the organization.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4480,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1381,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

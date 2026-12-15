@@ -1,0 +1,139 @@
+{
+  "id": "p118",
+  "ms": 9285,
+  "error": "",
+  "normalized": {
+    "title": "Softwaretester",
+    "company": "Rheinmetall Electronics GmbH",
+    "location": "Bremen, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Defense electronics",
+    "requirements": [
+      "Completed vocational training in IT such as Fachinformatiker für Anwendungsentwicklung or successfully completed technical degree",
+      "Several years of professional experience in software testing including certified ISTQB Foundation Level",
+      "Good knowledge of common scripting languages such as Python and modeling tools like LabView",
+      "Very good German and English language skills in speaking and writing with secure technical English proficiency",
+      "Pronounced communication and teamwork skills for targeted collaboration in project teams",
+      "Worldwide travel readiness"
+    ],
+    "responsibilities": [
+      "Conduct software tests and create test specifications and test concepts",
+      "Monitor test progress including evaluation and reporting of test results",
+      "Design and implement automated software tests and select appropriate test methods",
+      "Close collaboration with software development to implement quality assurance measures",
+      "Support in offer creation and initial analysis of customer error reports",
+      "Document processes and ensure required test coverage"
+    ],
+    "nice_to_have": [],
+    "keywords": [
+      "Software testing",
+      "Test automation",
+      "ISTQB Foundation Level",
+      "Python",
+      "LabView",
+      "Test specifications",
+      "Test concepts",
+      "Quality assurance",
+      "Test reporting",
+      "Technical English"
+    ],
+    "licences": [
+      "ISTQB Foundation Level"
+    ],
+    "experience_years": [],
+    "language_requirements": [
+      {
+        "language": "German",
+        "level": "sehr gute Kenntnisse in Wort und Schrift"
+      },
+      {
+        "language": "English",
+        "level": "sehr gute Kenntnisse in Wort und Schrift"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Software testing",
+        "ad_name": "Softwaretesten",
+        "category": "Technical"
+      },
+      {
+        "name": "Test automation",
+        "ad_name": "automatisierte Softwaretests",
+        "category": "Technical"
+      },
+      {
+        "name": "Test specification",
+        "ad_name": "Prüfspezifikationen",
+        "category": "Technical"
+      },
+      {
+        "name": "Test concepts",
+        "ad_name": "Testkonzepte",
+        "category": "Technical"
+      },
+      {
+        "name": "Quality assurance",
+        "ad_name": "qualitätssichernde Maßnahmen",
+        "category": "Technical"
+      },
+      {
+        "name": "Python",
+        "ad_name": "Python",
+        "category": "Technical"
+      },
+      {
+        "name": "LabView",
+        "ad_name": "LabView",
+        "category": "Tools"
+      },
+      {
+        "name": "Test reporting",
+        "ad_name": "Reporting der Testergebnisse",
+        "category": "Technical"
+      },
+      {
+        "name": "Communication",
+        "ad_name": "Kommunikationsfähigkeit",
+        "category": "Soft"
+      },
+      {
+        "name": "Teamwork",
+        "ad_name": "Teamfähigkeit",
+        "category": "Soft"
+      }
+    ],
+    "summary": "Rheinmetall Electronics GmbH seeks an experienced Software Tester to join their Bremen team and ensure the quality of innovative software solutions through comprehensive testing, automation, and quality assurance measures. The role involves designing test concepts, implementing automated tests, collaborating with development teams, and supporting international projects with strong communication and technical expertise."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSxG4h1xsFhRk2dyPQMf",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Softwaretester (m/w/d)\",\n  \"company\": \"Rheinmetall Electronics GmbH\",\n  \"location\": \"Bremen, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Defense electronics\",\n  \"requirements\": [\n    \"Completed vocational training in IT such as Fachinformatiker für Anwendungsentwicklung or successfully completed technical degree\",\n    \"Several years of professional experience in software testing including certified ISTQB Foundation Level\",\n    \"Good knowledge of common scripting languages such as Python and modeling tools like LabView\",\n    \"Very good German and English language skills in speaking and writing with secure technical English proficiency\",\n    \"Pronounced communication and teamwork skills for targeted collaboration in project teams\",\n    \"Worldwide travel readiness\"\n  ],\n  \"responsibilities\": [\n    \"Conduct software tests and create test specifications and test concepts\",\n    \"Monitor test progress including evaluation and reporting of test results\",\n    \"Design and implement automated software tests and select appropriate test methods\",\n    \"Close collaboration with software development to implement quality assurance measures\",\n    \"Support in offer creation and initial analysis of customer error reports\",\n    \"Document processes and ensure required test coverage\"\n  ],\n  \"nice_to_have\": [],\n  \"keywords\": [\n    \"Software testing\",\n    \"Test automation\",\n    \"ISTQB Foundation Level\",\n    \"Python\",\n    \"LabView\",\n    \"Test specifications\",\n    \"Test concepts\",\n    \"Quality assurance\",\n    \"Test reporting\",\n    \"Technical English\"\n  ],\n  \"licences\": [\n    \"ISTQB Foundation Level\"\n  ],\n  \"experience_years\": [\n    {\n      \"years\": 0,\n      \"area\": \"Softwaretesten\"\n    }\n  ],\n  \"language_requirements\": [\n    {\n      \"language\": \"German\",\n      \"level\": \"sehr gute Kenntnisse in Wort und Schrift\"\n    },\n    {\n      \"language\": \"English\",\n      \"level\": \"sehr gute Kenntnisse in Wort und Schrift\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Software testing\",\n      \"ad_name\": \"Softwaretesten\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Test automation\",\n      \"ad_name\": \"automatisierte Softwaretests\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Test specification\",\n      \"ad_name\": \"Prüfspezifikationen\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Test concepts\",\n      \"ad_name\": \"Testkonzepte\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Quality assurance\",\n      \"ad_name\": \"qualitätssichernde Maßnahmen\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Python\",\n      \"ad_name\": \"Python\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"LabView\",\n      \"ad_name\": \"LabView\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Test reporting\",\n      \"ad_name\": \"Reporting der Testergebnisse\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Communication\",\n      \"ad_name\": \"Kommunikationsfähigkeit\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Teamwork\",\n      \"ad_name\": \"Teamfähigkeit\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"Rheinmetall Electronics GmbH seeks an experienced Software Tester to join their Bremen team and ensure the quality of innovative software solutions through comprehensive testing, automation, and quality assurance measures. The role involves designing test concepts, implementing automated tests, collaborating with development teams, and supporting international projects with strong communication and technical expertise.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3691,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1002,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

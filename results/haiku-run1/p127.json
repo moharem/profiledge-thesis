@@ -1,0 +1,235 @@
+{
+  "id": "p127",
+  "ms": 18222,
+  "error": "",
+  "normalized": {
+    "title": "Executive Assistant",
+    "company": "ServiceNow",
+    "location": "Los Angeles, Remote",
+    "employment_type": "Full-time",
+    "salary_range": "$94,000 - $155,100 base pay, plus equity, variable/incentive compensation and benefits",
+    "industry": "Enterprise software",
+    "requirements": [
+      "5+ years as an Executive Assistant",
+      "Social media skills, including creating and managing content across platforms",
+      "Strong organizational and project management skills; ability to manage multiple priorities",
+      "Excellent written and verbal communication; professional correspondence ability",
+      "Ability to work independently and follow Sr. EA direction without constant oversight",
+      "Strong attention to detail and accuracy in documentation and logistics",
+      "Ability to remain calm and problem-solve in high-pressure environments",
+      "Proficiency with Outlook, Teams, Office 365, and calendar management software",
+      "Demonstrated ability to follow processes and escalate appropriately",
+      "Flexible, adaptable, and willing to adjust priorities as needed",
+      "Discretion and professionalism in handling confidential information",
+      "Willingness to travel to the Bay Area"
+    ],
+    "responsibilities": [
+      "Execute event planning and logistics including departmental meetings, executive office events, and organization-wide initiatives (holiday parties, town halls, all-hands meetings)",
+      "Manage vendor coordination, catering, transportation, and on-site setup",
+      "Track RSVPs, attendee confirmations, and special accommodations",
+      "Ensure all prep materials for upcoming meetings are available and accounted for; track meeting attendees and flag status to Sr. EA",
+      "Ensure materials and run-of-show documents are available to President and CFO",
+      "Handle post-event follow-up and execute event troubleshooting and real-time problem-solving",
+      "Manage routine email processing, routing, and responses under Sr. EA guidance",
+      "Coordinate scheduling emails, meeting confirmations, and calendar updates",
+      "Maintain communication logs and prepare executive communication summaries",
+      "Maintain calendar accuracy and update logistics for confirmed meetings",
+      "Monitor the calendar for conflicts and flag to Sr. EA immediately",
+      "Prepare weekly calendar reviews and highlight key activities for Sr. EA",
+      "Coordinate with external participants on scheduling logistics",
+      "Support scheduling calls and meeting coordination under Sr. EA direction",
+      "Maintain OCFO filing systems, databases, and operational documentation",
+      "Prepare executive materials: reports, presentations, briefing documents",
+      "Handle office management and supply ordering",
+      "Process expenses, reimbursements, and financial documentation",
+      "Manage shared calendars, scheduling tools, and software administration",
+      "Execute multi-executive scheduling logistics under Sr. EA strategy",
+      "Set up meetings and coordinate follow-up on Sr. EA direction",
+      "Manage operational details with internal stakeholders",
+      "Document meetings, action items, and deliverables",
+      "Serve as escalation point for operational issues",
+      "Assist with EA team scheduling and coordination",
+      "Update and maintain EA playbooks and operational documentation",
+      "Support onboarding and knowledge transfer procedures",
+      "Maintain shared team resources and calendars",
+      "Document processes and operational best practices",
+      "Handle urgent after-hours requests and escalate appropriately",
+      "Maintain communication during business-critical situations"
+    ],
+    "nice_to_have": [
+      "Experience supporting C-suite or senior executive team",
+      "Event planning and coordination experience",
+      "Experience with vendor management and contract coordination",
+      "Knowledge of financial operations or compliance requirements",
+      "Experience working as part of a larger administrative team"
+    ],
+    "keywords": [
+      "Executive Assistant",
+      "Event coordination",
+      "Event planning",
+      "Vendor management",
+      "Calendar management",
+      "Outlook",
+      "Teams",
+      "Office 365",
+      "Email management",
+      "Administrative operations",
+      "Project management",
+      "Scheduling",
+      "Communications",
+      "Social media management",
+      "Financial documentation",
+      "Expense processing",
+      "Meeting coordination",
+      "Documentation",
+      "Stakeholder management",
+      "After-hours support"
+    ],
+    "licences": [],
+    "experience_years": [
+      {
+        "years": 5,
+        "area": "Executive Assistant"
+      }
+    ],
+    "language_requirements": [],
+    "skills": [
+      {
+        "name": "Event planning",
+        "ad_name": "Event planning and coordination",
+        "category": "Technical"
+      },
+      {
+        "name": "Event coordination",
+        "ad_name": "Event Coordination & Logistics",
+        "category": "Technical"
+      },
+      {
+        "name": "Vendor management",
+        "ad_name": "vendor coordination",
+        "category": "Technical"
+      },
+      {
+        "name": "Calendar management",
+        "ad_name": "calendar management software",
+        "category": "Technical"
+      },
+      {
+        "name": "Project management",
+        "ad_name": "project management skills",
+        "category": "Technical"
+      },
+      {
+        "name": "Outlook",
+        "ad_name": "Outlook",
+        "category": "Tools"
+      },
+      {
+        "name": "Microsoft Teams",
+        "ad_name": "Teams",
+        "category": "Tools"
+      },
+      {
+        "name": "Office 365",
+        "ad_name": "Office 365",
+        "category": "Tools"
+      },
+      {
+        "name": "Social media management",
+        "ad_name": "Social media skills",
+        "category": "Technical"
+      },
+      {
+        "name": "Email management",
+        "ad_name": "email processing",
+        "category": "Technical"
+      },
+      {
+        "name": "Administrative operations",
+        "ad_name": "Administrative Operations",
+        "category": "Technical"
+      },
+      {
+        "name": "Documentation",
+        "ad_name": "documentation",
+        "category": "Technical"
+      },
+      {
+        "name": "Written communication",
+        "ad_name": "written communication",
+        "category": "Soft"
+      },
+      {
+        "name": "Verbal communication",
+        "ad_name": "verbal communication",
+        "category": "Soft"
+      },
+      {
+        "name": "Problem-solving",
+        "ad_name": "problem-solve",
+        "category": "Soft"
+      },
+      {
+        "name": "Attention to detail",
+        "ad_name": "attention to detail",
+        "category": "Soft"
+      },
+      {
+        "name": "Stakeholder management",
+        "ad_name": "stakeholder",
+        "category": "Soft"
+      },
+      {
+        "name": "Scheduling",
+        "ad_name": "scheduling",
+        "category": "Technical"
+      },
+      {
+        "name": "Meeting coordination",
+        "ad_name": "meeting coordination",
+        "category": "Technical"
+      },
+      {
+        "name": "Financial documentation",
+        "ad_name": "financial documentation",
+        "category": "Technical"
+      },
+      {
+        "name": "Expense processing",
+        "ad_name": "Process expenses, reimbursements",
+        "category": "Technical"
+      }
+    ],
+    "summary": "ServiceNow seeks an Executive Assistant to support the President and Chief Financial Officer's executive office. The role focuses on event execution, communications support, administrative operations, and after-hours backup, working under the strategic direction of a Senior Executive Assistant. This is a fast-paced position requiring 5+ years of executive assistant experience, strong organizational skills, and proficiency with Microsoft Office 365 tools."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSxHpbF5HB1Jz9sJL8sh",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Executive Assistant\",\n  \"company\": \"ServiceNow\",\n  \"location\": \"Los Angeles, Remote\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"$94,000 - $155,100 base pay, plus equity, variable/incentive compensation and benefits\",\n  \"industry\": \"Enterprise software\",\n  \"requirements\": [\n    \"5+ years as an Executive Assistant\",\n    \"Social media skills, including creating and managing content across platforms\",\n    \"Strong organizational and project management skills; ability to manage multiple priorities\",\n    \"Excellent written and verbal communication; professional correspondence ability\",\n    \"Ability to work independently and follow Sr. EA direction without constant oversight\",\n    \"Strong attention to detail and accuracy in documentation and logistics\",\n    \"Ability to remain calm and problem-solve in high-pressure environments\",\n    \"Proficiency with Outlook, Teams, Office 365, and calendar management software\",\n    \"Demonstrated ability to follow processes and escalate appropriately\",\n    \"Flexible, adaptable, and willing to adjust priorities as needed\",\n    \"Discretion and professionalism in handling confidential information\",\n    \"Willingness to travel to the Bay Area\"\n  ],\n  \"responsibilities\": [\n    \"Execute event planning and logistics including departmental meetings, executive office events, and organization-wide initiatives (holiday parties, town halls, all-hands meetings)\",\n    \"Manage vendor coordination, catering, transportation, and on-site setup\",\n    \"Track RSVPs, attendee confirmations, and special accommodations\",\n    \"Ensure all prep materials for upcoming meetings are available and accounted for; track meeting attendees and flag status to Sr. EA\",\n    \"Ensure materials and run-of-show documents are available to President and CFO\",\n    \"Handle post-event follow-up and execute event troubleshooting and real-time problem-solving\",\n    \"Manage routine email processing, routing, and responses under Sr. EA guidance\",\n    \"Coordinate scheduling emails, meeting confirmations, and calendar updates\",\n    \"Maintain communication logs and prepare executive communication summaries\",\n    \"Maintain calendar accuracy and update logistics for confirmed meetings\",\n    \"Monitor the calendar for conflicts and flag to Sr. EA immediately\",\n    \"Prepare weekly calendar reviews and highlight key activities for Sr. EA\",\n    \"Coordinate with external participants on scheduling logistics\",\n    \"Support scheduling calls and meeting coordination under Sr. EA direction\",\n    \"Maintain OCFO filing systems, databases, and operational documentation\",\n    \"Prepare executive materials: reports, presentations, briefing documents\",\n    \"Handle office management and supply ordering\",\n    \"Process expenses, reimbursements, and financial documentation\",\n    \"Manage shared calendars, scheduling tools, and software administration\",\n    \"Execute multi-executive scheduling logistics under Sr. EA strategy\",\n    \"Set up meetings and coordinate follow-up on Sr. EA direction\",\n    \"Manage operational details with internal stakeholders\",\n    \"Document meetings, action items, and deliverables\",\n    \"Serve as escalation point for operational issues\",\n    \"Assist with EA team scheduling and coordination\",\n    \"Update and maintain EA playbooks and operational documentation\",\n    \"Support onboarding and knowledge transfer procedures\",\n    \"Maintain shared team resources and calendars\",\n    \"Document processes and operational best practices\",\n    \"Handle urgent after-hours requests and escalate appropriately\",\n    \"Maintain communication during business-critical situations\"\n  ],\n  \"nice_to_have\": [\n    \"Experience supporting C-suite or senior executive team\",\n    \"Event planning and coordination experience\",\n    \"Experience with vendor management and contract coordination\",\n    \"Knowledge of financial operations or compliance requirements\",\n    \"Experience working as part of a larger administrative team\"\n  ],\n  \"keywords\": [\n    \"Executive Assistant\",\n    \"Event coordination\",\n    \"Event planning\",\n    \"Vendor management\",\n    \"Calendar management\",\n    \"Outlook\",\n    \"Teams\",\n    \"Office 365\",\n    \"Email management\",\n    \"Administrative operations\",\n    \"Project management\",\n    \"Scheduling\",\n    \"Communications\",\n    \"Social media management\",\n    \"Financial documentation\",\n    \"Expense processing\",\n    \"Meeting coordination\",\n    \"Documentation\",\n    \"Stakeholder management\",\n    \"After-hours support\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 5,\n      \"area\": \"Executive Assistant\"\n    }\n  ],\n  \"language_requirements\": [],\n  \"skills\": [\n    {\n      \"name\": \"Event planning\",\n      \"ad_name\": \"Event planning and coordination\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Event coordination\",\n      \"ad_name\": \"Event Coordination & Logistics\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Vendor management\",\n      \"ad_name\": \"vendor coordination\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Calendar management\",\n      \"ad_name\": \"calendar management software\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Project management\",\n      \"ad_name\": \"project management skills\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Outlook\",\n      \"ad_name\": \"Outlook\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Microsoft Teams\",\n      \"ad_name\": \"Teams\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Office 365\",\n      \"ad_name\": \"Office 365\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Social media management\",\n      \"ad_name\": \"Social media skills\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Email management\",\n      \"ad_name\": \"email processing\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Administrative operations\",\n      \"ad_name\": \"Administrative Operations\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Documentation\",\n      \"ad_name\": \"documentation\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Written communication\",\n      \"ad_name\": \"written communication\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Verbal communication\",\n      \"ad_name\": \"verbal communication\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Problem-solving\",\n      \"ad_name\": \"problem-solve\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Attention to detail\",\n      \"ad_name\": \"attention to detail\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Stakeholder management\",\n      \"ad_name\": \"stakeholder\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Scheduling\",\n      \"ad_name\": \"scheduling\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Meeting coordination\",\n      \"ad_name\": \"meeting coordination\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Financial documentation\",\n      \"ad_name\": \"financial documentation\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Expense processing\",\n      \"ad_name\": \"Process expenses, reimbursements\",\n      \"category\": \"Technical\"\n    }\n  ],\n  \"summary\": \"ServiceNow seeks an Executive Assistant to support the President and Chief Financial Officer's executive office. The role focuses on event execution, communications support, administrative operations, and after-hours backup, working under the strategic direction of a Senior Executive Assistant. This is a fast-paced position requiring 5+ years of executive assistant experience, strong organizational skills, and proficiency with Microsoft Office 365 tools.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4396,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1893,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

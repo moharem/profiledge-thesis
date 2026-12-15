@@ -1,0 +1,123 @@
+{
+  "id": "p125",
+  "ms": 5703,
+  "error": "",
+  "normalized": {
+    "title": "Warehouse Assistant",
+    "company": "Finitra",
+    "location": "Berlin, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "E-commerce",
+    "requirements": [
+      "Good physical condition and ability to lift moderate weights",
+      "Strong attention to detail and ability to follow procedures",
+      "Dependable and punctual with a proactive attitude",
+      "Proficiency in English or German"
+    ],
+    "responsibilities": [
+      "Receive, inspect, and store incoming goods",
+      "Prepare, package, and dispatch customer orders",
+      "Maintain accurate stock records and inventory reports",
+      "Ensure the warehouse remains organized, safe, and clean",
+      "Support coordination with logistics partners for local and international shipments"
+    ],
+    "nice_to_have": [
+      "Previous warehouse or logistics experience"
+    ],
+    "keywords": [
+      "Warehouse operations",
+      "Inventory management",
+      "Stock records",
+      "Order fulfillment",
+      "Goods receiving",
+      "Packaging",
+      "Shipment preparation",
+      "Logistics coordination"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [
+      {
+        "any_of": [
+          {
+            "language": "English",
+            "level": ""
+          },
+          {
+            "language": "German",
+            "level": ""
+          }
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "name": "Inventory management",
+        "ad_name": "inventory",
+        "category": "Technical"
+      },
+      {
+        "name": "Order fulfillment",
+        "ad_name": "fulfillment",
+        "category": "Technical"
+      },
+      {
+        "name": "Goods receiving",
+        "ad_name": "Receive, inspect, and store incoming goods",
+        "category": "Technical"
+      },
+      {
+        "name": "Packaging",
+        "ad_name": "package",
+        "category": "Technical"
+      },
+      {
+        "name": "Warehouse operations",
+        "ad_name": "warehouse operations",
+        "category": "Technical"
+      },
+      {
+        "name": "Attention to detail",
+        "ad_name": "attention to detail",
+        "category": "Soft"
+      },
+      {
+        "name": "Reliability",
+        "ad_name": "Dependable",
+        "category": "Soft"
+      }
+    ],
+    "summary": "Finitra seeks a Warehouse Assistant to support daily logistics operations in Berlin, including receiving goods, preparing shipments, and maintaining inventory records. The role requires physical capability, attention to detail, and proficiency in English or German, with prior warehouse experience preferred."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr2Bp7789svBEKceDoyQ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Warehouse Assistant\",\n  \"company\": \"Finitra\",\n  \"location\": \"Berlin, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"E-commerce\",\n  \"requirements\": [\n    \"Good physical condition and ability to lift moderate weights\",\n    \"Strong attention to detail and ability to follow procedures\",\n    \"Dependable and punctual with a proactive attitude\",\n    \"Proficiency in English or German\"\n  ],\n  \"responsibilities\": [\n    \"Receive, inspect, and store incoming goods\",\n    \"Prepare, package, and dispatch customer orders\",\n    \"Maintain accurate stock records and inventory reports\",\n    \"Ensure the warehouse remains organized, safe, and clean\",\n    \"Support coordination with logistics partners for local and international shipments\"\n  ],\n  \"nice_to_have\": [\n    \"Previous warehouse or logistics experience\"\n  ],\n  \"keywords\": [\n    \"Warehouse operations\",\n    \"Inventory management\",\n    \"Stock records\",\n    \"Order fulfillment\",\n    \"Goods receiving\",\n    \"Packaging\",\n    \"Shipment preparation\",\n    \"Logistics coordination\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [],\n  \"language_requirements\": [\n    {\n      \"any_of\": [\n        {\n          \"language\": \"English\",\n          \"level\": \"\"\n        },\n        {\n          \"language\": \"German\",\n          \"level\": \"\"\n        }\n      ]\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Inventory management\",\n      \"ad_name\": \"inventory\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Order fulfillment\",\n      \"ad_name\": \"fulfillment\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Goods receiving\",\n      \"ad_name\": \"Receive, inspect, and store incoming goods\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Packaging\",\n      \"ad_name\": \"package\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Warehouse operations\",\n      \"ad_name\": \"warehouse operations\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Attention to detail\",\n      \"ad_name\": \"attention to detail\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Reliability\",\n      \"ad_name\": \"Dependable\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"Finitra seeks a Warehouse Assistant to support daily logistics operations in Berlin, including receiving goods, preparing shipments, and maintaining inventory records. The role requires physical capability, attention to detail, and proficiency in English or German, with prior warehouse experience preferred.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 2574,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 702,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

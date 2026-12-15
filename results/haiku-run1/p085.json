@@ -1,0 +1,182 @@
+{
+  "id": "p085",
+  "ms": 11287,
+  "error": "",
+  "normalized": {
+    "title": "Frontend / Web Entwickler",
+    "company": "zollsoft GmbH",
+    "location": "Thüringen, Baden-Württemberg, Bayern, Berlin, Hamburg, Hessen, Niedersachsen, Remote",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Medical software",
+    "requirements": [
+      "Very good general mathematics knowledge and theoretical knowledge in algorithms and data structures",
+      "Good knowledge of HTML and CSS",
+      "Knowledge of JavaScript and ideally TypeScript in theory and optionally in practice",
+      "First practical experience in responsive web and cross-browser development",
+      "Willingness to learn new technologies",
+      "Ability to work in a team and independently tackle challenges",
+      "German language proficiency at C1 level (mandatory)"
+    ],
+    "responsibilities": [
+      "Develop and improve web applications for the team",
+      "Communicate directly with customers (mostly doctors) to enhance software usability",
+      "Contribute to web app development using modern frameworks",
+      "Participate in team-based development with mentoring from experienced web developers"
+    ],
+    "nice_to_have": [
+      "Experience with web app frameworks such as Angular and React",
+      "Knowledge of client-server communication (e.g., via REST-API)",
+      "Database or Unix knowledge",
+      "First experience with agentic software development (e.g., CLI-based AI programming via Claude Code / Codex) or vibecoding"
+    ],
+    "keywords": [
+      "Angular",
+      "React",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "Responsive web development",
+      "Cross-browser development",
+      "REST-API",
+      "Client-server communication",
+      "Algorithms",
+      "Data structures",
+      "Agentic software development",
+      "Claude Code",
+      "Vibecoding"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [
+      {
+        "language": "German",
+        "level": "C1"
+      }
+    ],
+    "skills": [
+      {
+        "name": "HTML",
+        "ad_name": "HTML",
+        "category": "Technical"
+      },
+      {
+        "name": "CSS",
+        "ad_name": "CSS",
+        "category": "Technical"
+      },
+      {
+        "name": "JavaScript",
+        "ad_name": "JavaScript",
+        "category": "Technical"
+      },
+      {
+        "name": "TypeScript",
+        "ad_name": "TypeScript",
+        "category": "Technical"
+      },
+      {
+        "name": "Angular",
+        "ad_name": "Angular",
+        "category": "Tools"
+      },
+      {
+        "name": "React",
+        "ad_name": "React",
+        "category": "Tools"
+      },
+      {
+        "name": "Responsive web development",
+        "ad_name": "Responsive-Web-Development",
+        "category": "Technical"
+      },
+      {
+        "name": "Cross-browser development",
+        "ad_name": "Cross-Browser-Development",
+        "category": "Technical"
+      },
+      {
+        "name": "REST-API",
+        "ad_name": "REST-API",
+        "category": "Technical"
+      },
+      {
+        "name": "Client-server communication",
+        "ad_name": "Client-Server-Kommunikation",
+        "category": "Technical"
+      },
+      {
+        "name": "Algorithms",
+        "ad_name": "Algorithmen",
+        "category": "Technical"
+      },
+      {
+        "name": "Data structures",
+        "ad_name": "Datenstrukturen",
+        "category": "Technical"
+      },
+      {
+        "name": "Database knowledge",
+        "ad_name": "Datenbank-Kenntnisse",
+        "category": "Technical"
+      },
+      {
+        "name": "Unix",
+        "ad_name": "Unix",
+        "category": "Technical"
+      },
+      {
+        "name": "Agentic software development",
+        "ad_name": "agentischer Softwareentwicklung",
+        "category": "Technical"
+      },
+      {
+        "name": "Claude Code",
+        "ad_name": "Claude Code",
+        "category": "Tools"
+      },
+      {
+        "name": "Vibecoding",
+        "ad_name": "Vibecoding",
+        "category": "Technical"
+      },
+      {
+        "name": "Teamwork",
+        "ad_name": "Teamfähigkeit",
+        "category": "Soft"
+      }
+    ],
+    "summary": "zollsoft GmbH, a medical software company, is seeking a Frontend/Web Developer with Angular expertise to develop and enhance web applications for their tomedo® practice management software. The role offers 100% remote work flexibility, mentoring from experienced developers, and the opportunity to work directly with healthcare customers to improve software usability."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSwzVDx6NoyS7nA36Rj9",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Frontend / Web Entwickler (Angular)\",\n  \"company\": \"zollsoft GmbH\",\n  \"location\": \"Thüringen, Baden-Württemberg, Bayern, Berlin, Hamburg, Hessen, Niedersachsen, Remote\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Medical software\",\n  \"requirements\": [\n    \"Very good general mathematics knowledge and theoretical knowledge in algorithms and data structures\",\n    \"Good knowledge of HTML and CSS\",\n    \"Knowledge of JavaScript and ideally TypeScript in theory and optionally in practice\",\n    \"First practical experience in responsive web and cross-browser development\",\n    \"Willingness to learn new technologies\",\n    \"Ability to work in a team and independently tackle challenges\",\n    \"German language proficiency at C1 level (mandatory)\"\n  ],\n  \"responsibilities\": [\n    \"Develop and improve web applications for the team\",\n    \"Communicate directly with customers (mostly doctors) to enhance software usability\",\n    \"Contribute to web app development using modern frameworks\",\n    \"Participate in team-based development with mentoring from experienced web developers\"\n  ],\n  \"nice_to_have\": [\n    \"Experience with web app frameworks such as Angular and React\",\n    \"Knowledge of client-server communication (e.g., via REST-API)\",\n    \"Database or Unix knowledge\",\n    \"First experience with agentic software development (e.g., CLI-based AI programming via Claude Code / Codex) or vibecoding\"\n  ],\n  \"keywords\": [\n    \"Angular\",\n    \"React\",\n    \"HTML\",\n    \"CSS\",\n    \"JavaScript\",\n    \"TypeScript\",\n    \"Responsive web development\",\n    \"Cross-browser development\",\n    \"REST-API\",\n    \"Client-server communication\",\n    \"Algorithms\",\n    \"Data structures\",\n    \"Agentic software development\",\n    \"Claude Code\",\n    \"Vibecoding\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [],\n  \"language_requirements\": [\n    {\n      \"language\": \"German\",\n      \"level\": \"C1\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"HTML\",\n      \"ad_name\": \"HTML\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"CSS\",\n      \"ad_name\": \"CSS\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"JavaScript\",\n      \"ad_name\": \"JavaScript\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"TypeScript\",\n      \"ad_name\": \"TypeScript\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Angular\",\n      \"ad_name\": \"Angular\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"React\",\n      \"ad_name\": \"React\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Responsive web development\",\n      \"ad_name\": \"Responsive-Web-Development\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Cross-browser development\",\n      \"ad_name\": \"Cross-Browser-Development\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"REST-API\",\n      \"ad_name\": \"REST-API\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Client-server communication\",\n      \"ad_name\": \"Client-Server-Kommunikation\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Algorithms\",\n      \"ad_name\": \"Algorithmen\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data structures\",\n      \"ad_name\": \"Datenstrukturen\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Database knowledge\",\n      \"ad_name\": \"Datenbank-Kenntnisse\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Unix\",\n      \"ad_name\": \"Unix\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Agentic software development\",\n      \"ad_name\": \"agentischer Softwareentwicklung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Claude Code\",\n      \"ad_name\": \"Claude Code\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Vibecoding\",\n      \"ad_name\": \"Vibecoding\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Teamwork\",\n      \"ad_name\": \"Teamfähigkeit\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"zollsoft GmbH, a medical software company, is seeking a Frontend/Web Developer with Angular expertise to develop and enhance web applications for their tomedo® practice management software. The role offers 100% remote work flexibility, mentoring from experienced developers, and the opportunity to work directly with healthcare customers to improve software usability.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4049,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1265,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

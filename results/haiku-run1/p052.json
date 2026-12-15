@@ -1,0 +1,342 @@
+{
+  "id": "p052",
+  "ms": 14639,
+  "error": "",
+  "normalized": {
+    "title": "Staff Site Reliability Engineer",
+    "company": "Onebrief",
+    "location": "Wiesbaden, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "205.000 € – 250.000 € pro Jahr",
+    "industry": "Military planning software",
+    "requirements": [
+      "Active Top Secret clearance with ability to obtain SCI eligibility",
+      "Active Security+ certification or another DoD 8570.01-approved credential, or ability to obtain one within 30 days of hire",
+      "5+ years of experience in Linux systems administration, SRE, infrastructure engineering, or related role",
+      "Strong Linux administration and troubleshooting skills, including networking, storage, system performance, and security configuration",
+      "Hands-on experience maintaining physical servers and troubleshooting hardware failures",
+      "Experience supporting production applications on Linux servers, virtual machines, or containers",
+      "Familiarity with Docker and Kubernetes, including application deployments and basic troubleshooting",
+      "Understanding of networking fundamentals, including TCP/IP, DNS, routing, and firewalls",
+      "Experience with monitoring, incident response, and root cause analysis",
+      "Ability to automate routine administration tasks using Bash or Python",
+      "Regular on-site work at customer locations in and around Wiesbaden, Germany"
+    ],
+    "responsibilities": [
+      "Install, configure, patch, and troubleshoot Linux servers, NVIDIA DGX Spark or similar GPU systems, rack-mounted equipment, and virtual machines",
+      "Handle hardware diagnostics, firmware updates, and routine maintenance",
+      "Deploy, monitor, upgrade, and troubleshoot applications running on Linux, virtual machines, Kubernetes, and cloud infrastructure",
+      "Work with software engineers to resolve application issues and improve deployment processes",
+      "Maintain 99.5% uptime target across assigned environments",
+      "Monitor application and system health, respond to alerts, investigate performance issues",
+      "Diagnose hardware, operating system, network, and application failures",
+      "Restore service, coordinate escalations, and document root causes through After Action Reviews (AARs)",
+      "Use scripting and configuration management tools to simplify deployments, patching, monitoring, and recovery",
+      "Support secure operations in cloud, on-premises, and air-gapped environments"
+    ],
+    "nice_to_have": [
+      "Working knowledge of at least one cloud platform, preferably AWS or Oracle Cloud Infrastructure (OCI)",
+      "Experience with NVIDIA DGX Spark, GPU servers, or similar AI computing hardware",
+      "Experience with virtualization platforms such as VMware, Proxmox, or Nutanix",
+      "Familiarity with infrastructure automation tools such as Terraform or Ansible",
+      "Experience with Prometheus, Grafana, Loki, or similar monitoring tools",
+      "Experience supporting systems in DoD, classified, or air-gapped environments",
+      "Familiarity with DoD security requirements, including STIGs and RMF",
+      "Experience with CI/CD pipelines, GitOps, or Kubernetes administration",
+      "Relevant certifications such as RHCSA, RHCE, CKA, or AWS certifications"
+    ],
+    "keywords": [
+      "Linux systems administration",
+      "SRE",
+      "Infrastructure engineering",
+      "NVIDIA DGX Spark",
+      "GPU systems",
+      "Docker",
+      "Kubernetes",
+      "Bash",
+      "Python",
+      "TCP/IP",
+      "DNS",
+      "Routing",
+      "Firewalls",
+      "Monitoring",
+      "Incident response",
+      "Root cause analysis",
+      "AWS",
+      "Oracle Cloud Infrastructure",
+      "OCI",
+      "VMware",
+      "Proxmox",
+      "Nutanix",
+      "Terraform",
+      "Ansible",
+      "Prometheus",
+      "Grafana",
+      "Loki",
+      "DoD security",
+      "STIGs",
+      "RMF",
+      "CI/CD",
+      "GitOps",
+      "RHCSA",
+      "RHCE",
+      "CKA",
+      "Hardware diagnostics",
+      "Firmware updates",
+      "Virtual machines",
+      "Air-gapped networks",
+      "Application availability",
+      "System performance",
+      "Security configuration"
+    ],
+    "licences": [
+      "Top Secret clearance with SCI eligibility",
+      "Security+ or DoD 8570.01-approved credential"
+    ],
+    "experience_years": [
+      {
+        "years": 5,
+        "area": "Linux systems administration, SRE, or infrastructure engineering"
+      }
+    ],
+    "language_requirements": [],
+    "skills": [
+      {
+        "name": "Linux systems administration",
+        "ad_name": "Linux systems administration",
+        "category": "Technical"
+      },
+      {
+        "name": "Hardware troubleshooting",
+        "ad_name": "troubleshooting hardware failures",
+        "category": "Technical"
+      },
+      {
+        "name": "Server maintenance",
+        "ad_name": "maintaining physical servers",
+        "category": "Technical"
+      },
+      {
+        "name": "Networking",
+        "ad_name": "networking",
+        "category": "Technical"
+      },
+      {
+        "name": "Storage administration",
+        "ad_name": "storage",
+        "category": "Technical"
+      },
+      {
+        "name": "System performance tuning",
+        "ad_name": "system performance",
+        "category": "Technical"
+      },
+      {
+        "name": "Security configuration",
+        "ad_name": "security configuration",
+        "category": "Technical"
+      },
+      {
+        "name": "Docker",
+        "ad_name": "Docker",
+        "category": "Tools"
+      },
+      {
+        "name": "Kubernetes",
+        "ad_name": "Kubernetes",
+        "category": "Tools"
+      },
+      {
+        "name": "Bash",
+        "ad_name": "Bash",
+        "category": "Technical"
+      },
+      {
+        "name": "Python",
+        "ad_name": "Python",
+        "category": "Technical"
+      },
+      {
+        "name": "TCP/IP",
+        "ad_name": "TCP/IP",
+        "category": "Technical"
+      },
+      {
+        "name": "DNS",
+        "ad_name": "DNS",
+        "category": "Technical"
+      },
+      {
+        "name": "Routing",
+        "ad_name": "routing",
+        "category": "Technical"
+      },
+      {
+        "name": "Firewalls",
+        "ad_name": "firewalls",
+        "category": "Technical"
+      },
+      {
+        "name": "Monitoring",
+        "ad_name": "monitoring",
+        "category": "Technical"
+      },
+      {
+        "name": "Incident response",
+        "ad_name": "incident response",
+        "category": "Technical"
+      },
+      {
+        "name": "Root cause analysis",
+        "ad_name": "root cause analysis",
+        "category": "Technical"
+      },
+      {
+        "name": "AWS",
+        "ad_name": "AWS",
+        "category": "Tools"
+      },
+      {
+        "name": "Oracle Cloud Infrastructure",
+        "ad_name": "Oracle Cloud Infrastructure",
+        "category": "Tools"
+      },
+      {
+        "name": "VMware",
+        "ad_name": "VMware",
+        "category": "Tools"
+      },
+      {
+        "name": "Proxmox",
+        "ad_name": "Proxmox",
+        "category": "Tools"
+      },
+      {
+        "name": "Nutanix",
+        "ad_name": "Nutanix",
+        "category": "Tools"
+      },
+      {
+        "name": "Terraform",
+        "ad_name": "Terraform",
+        "category": "Tools"
+      },
+      {
+        "name": "Ansible",
+        "ad_name": "Ansible",
+        "category": "Tools"
+      },
+      {
+        "name": "Prometheus",
+        "ad_name": "Prometheus",
+        "category": "Tools"
+      },
+      {
+        "name": "Grafana",
+        "ad_name": "Grafana",
+        "category": "Tools"
+      },
+      {
+        "name": "Loki",
+        "ad_name": "Loki",
+        "category": "Tools"
+      },
+      {
+        "name": "NVIDIA DGX Spark",
+        "ad_name": "NVIDIA DGX Spark",
+        "category": "Tools"
+      },
+      {
+        "name": "GPU systems",
+        "ad_name": "GPU servers",
+        "category": "Technical"
+      },
+      {
+        "name": "Virtualization",
+        "ad_name": "virtualization platforms",
+        "category": "Technical"
+      },
+      {
+        "name": "Infrastructure automation",
+        "ad_name": "infrastructure automation",
+        "category": "Technical"
+      },
+      {
+        "name": "CI/CD pipelines",
+        "ad_name": "CI/CD pipelines",
+        "category": "Technical"
+      },
+      {
+        "name": "GitOps",
+        "ad_name": "GitOps",
+        "category": "Technical"
+      },
+      {
+        "name": "DoD security requirements",
+        "ad_name": "DoD security requirements",
+        "category": "Technical"
+      },
+      {
+        "name": "STIGs",
+        "ad_name": "STIGs",
+        "category": "Other"
+      },
+      {
+        "name": "RMF",
+        "ad_name": "RMF",
+        "category": "Other"
+      },
+      {
+        "name": "Application deployment",
+        "ad_name": "application deployments",
+        "category": "Technical"
+      },
+      {
+        "name": "Patch management",
+        "ad_name": "patch",
+        "category": "Technical"
+      },
+      {
+        "name": "Firmware updates",
+        "ad_name": "firmware updates",
+        "category": "Technical"
+      },
+      {
+        "name": "Configuration management",
+        "ad_name": "configuration management",
+        "category": "Technical"
+      }
+    ],
+    "summary": "Onebrief seeks a Staff Site Reliability Engineer to maintain Linux infrastructure, NVIDIA GPU systems, and applications across on-premises, virtualized, and cloud environments in Wiesbaden, Germany. The role requires hands-on server administration, hardware maintenance, and troubleshooting to achieve 99.5% application availability while supporting military customers in secure, sometimes air-gapped networks. Candidates must hold an active Top Secret clearance and Security+ certification, with 5+ years of Linux SRE or infrastructure engineering experience."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSwpPJUWUdzopNM4EqnH",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Staff Site Reliability Engineer\",\n  \"company\": \"Onebrief\",\n  \"location\": \"Wiesbaden, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"205.000 € – 250.000 € pro Jahr\",\n  \"industry\": \"Military planning software\",\n  \"requirements\": [\n    \"Active Top Secret clearance with ability to obtain SCI eligibility\",\n    \"Active Security+ certification or another DoD 8570.01-approved credential, or ability to obtain one within 30 days of hire\",\n    \"5+ years of experience in Linux systems administration, SRE, infrastructure engineering, or related role\",\n    \"Strong Linux administration and troubleshooting skills, including networking, storage, system performance, and security configuration\",\n    \"Hands-on experience maintaining physical servers and troubleshooting hardware failures\",\n    \"Experience supporting production applications on Linux servers, virtual machines, or containers\",\n    \"Familiarity with Docker and Kubernetes, including application deployments and basic troubleshooting\",\n    \"Understanding of networking fundamentals, including TCP/IP, DNS, routing, and firewalls\",\n    \"Experience with monitoring, incident response, and root cause analysis\",\n    \"Ability to automate routine administration tasks using Bash or Python\",\n    \"Regular on-site work at customer locations in and around Wiesbaden, Germany\"\n  ],\n  \"responsibilities\": [\n    \"Install, configure, patch, and troubleshoot Linux servers, NVIDIA DGX Spark or similar GPU systems, rack-mounted equipment, and virtual machines\",\n    \"Handle hardware diagnostics, firmware updates, and routine maintenance\",\n    \"Deploy, monitor, upgrade, and troubleshoot applications running on Linux, virtual machines, Kubernetes, and cloud infrastructure\",\n    \"Work with software engineers to resolve application issues and improve deployment processes\",\n    \"Maintain 99.5% uptime target across assigned environments\",\n    \"Monitor application and system health, respond to alerts, investigate performance issues\",\n    \"Diagnose hardware, operating system, network, and application failures\",\n    \"Restore service, coordinate escalations, and document root causes through After Action Reviews (AARs)\",\n    \"Use scripting and configuration management tools to simplify deployments, patching, monitoring, and recovery\",\n    \"Support secure operations in cloud, on-premises, and air-gapped environments\"\n  ],\n  \"nice_to_have\": [\n    \"Working knowledge of at least one cloud platform, preferably AWS or Oracle Cloud Infrastructure (OCI)\",\n    \"Experience with NVIDIA DGX Spark, GPU servers, or similar AI computing hardware\",\n    \"Experience with virtualization platforms such as VMware, Proxmox, or Nutanix\",\n    \"Familiarity with infrastructure automation tools such as Terraform or Ansible\",\n    \"Experience with Prometheus, Grafana, Loki, or similar monitoring tools\",\n    \"Experience supporting systems in DoD, classified, or air-gapped environments\",\n    \"Familiarity with DoD security requirements, including STIGs and RMF\",\n    \"Experience with CI/CD pipelines, GitOps, or Kubernetes administration\",\n    \"Relevant certifications such as RHCSA, RHCE, CKA, or AWS certifications\"\n  ],\n  \"keywords\": [\n    \"Linux systems administration\",\n    \"SRE\",\n    \"Infrastructure engineering\",\n    \"NVIDIA DGX Spark\",\n    \"GPU systems\",\n    \"Docker\",\n    \"Kubernetes\",\n    \"Bash\",\n    \"Python\",\n    \"TCP/IP\",\n    \"DNS\",\n    \"Routing\",\n    \"Firewalls\",\n    \"Monitoring\",\n    \"Incident response\",\n    \"Root cause analysis\",\n    \"AWS\",\n    \"Oracle Cloud Infrastructure\",\n    \"OCI\",\n    \"VMware\",\n    \"Proxmox\",\n    \"Nutanix\",\n    \"Terraform\",\n    \"Ansible\",\n    \"Prometheus\",\n    \"Grafana\",\n    \"Loki\",\n    \"DoD security\",\n    \"STIGs\",\n    \"RMF\",\n    \"CI/CD\",\n    \"GitOps\",\n    \"RHCSA\",\n    \"RHCE\",\n    \"CKA\",\n    \"Hardware diagnostics\",\n    \"Firmware updates\",\n    \"Virtual machines\",\n    \"Air-gapped networks\",\n    \"Application availability\",\n    \"System performance\",\n    \"Security configuration\"\n  ],\n  \"licences\": [\n    \"Top Secret clearance with SCI eligibility\",\n    \"Security+ or DoD 8570.01-approved credential\"\n  ],\n  \"experience_years\": [\n    {\n      \"years\": 5,\n      \"area\": \"Linux systems administration, SRE, or infrastructure engineering\"\n    }\n  ],\n  \"language_requirements\": [],\n  \"skills\": [\n    {\n      \"name\": \"Linux systems administration\",\n      \"ad_name\": \"Linux systems administration\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Hardware troubleshooting\",\n      \"ad_name\": \"troubleshooting hardware failures\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Server maintenance\",\n      \"ad_name\": \"maintaining physical servers\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Networking\",\n      \"ad_name\": \"networking\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Storage administration\",\n      \"ad_name\": \"storage\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"System performance tuning\",\n      \"ad_name\": \"system performance\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Security configuration\",\n      \"ad_name\": \"security configuration\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Docker\",\n      \"ad_name\": \"Docker\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Kubernetes\",\n      \"ad_name\": \"Kubernetes\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Bash\",\n      \"ad_name\": \"Bash\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Python\",\n      \"ad_name\": \"Python\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"TCP/IP\",\n      \"ad_name\": \"TCP/IP\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"DNS\",\n      \"ad_name\": \"DNS\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Routing\",\n      \"ad_name\": \"routing\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Firewalls\",\n      \"ad_name\": \"firewalls\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Monitoring\",\n      \"ad_name\": \"monitoring\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Incident response\",\n      \"ad_name\": \"incident response\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Root cause analysis\",\n      \"ad_name\": \"root cause analysis\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"AWS\",\n      \"ad_name\": \"AWS\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Oracle Cloud Infrastructure\",\n      \"ad_name\": \"Oracle Cloud Infrastructure\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"VMware\",\n      \"ad_name\": \"VMware\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Proxmox\",\n      \"ad_name\": \"Proxmox\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Nutanix\",\n      \"ad_name\": \"Nutanix\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Terraform\",\n      \"ad_name\": \"Terraform\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Ansible\",\n      \"ad_name\": \"Ansible\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Prometheus\",\n      \"ad_name\": \"Prometheus\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Grafana\",\n      \"ad_name\": \"Grafana\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Loki\",\n      \"ad_name\": \"Loki\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"NVIDIA DGX Spark\",\n      \"ad_name\": \"NVIDIA DGX Spark\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"GPU systems\",\n      \"ad_name\": \"GPU servers\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Virtualization\",\n      \"ad_name\": \"virtualization platforms\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Infrastructure automation\",\n      \"ad_name\": \"infrastructure automation\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"CI/CD pipelines\",\n      \"ad_name\": \"CI/CD pipelines\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"GitOps\",\n      \"ad_name\": \"GitOps\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"DoD security requirements\",\n      \"ad_name\": \"DoD security requirements\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"STIGs\",\n      \"ad_name\": \"STIGs\",\n      \"category\": \"Other\"\n    },\n    {\n      \"name\": \"RMF\",\n      \"ad_name\": \"RMF\",\n      \"category\": \"Other\"\n    },\n    {\n      \"name\": \"Application deployment\",\n      \"ad_name\": \"application deployments\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Patch management\",\n      \"ad_name\": \"patch\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Firmware updates\",\n      \"ad_name\": \"firmware updates\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Configuration management\",\n      \"ad_name\": \"configuration management\",\n      \"category\": \"Technical\"\n    }\n  ],\n  \"summary\": \"Onebrief seeks a Staff Site Reliability Engineer to maintain Linux infrastructure, NVIDIA GPU systems, and applications across on-premises, virtualized, and cloud environments in Wiesbaden, Germany. The role requires hands-on server administration, hardware maintenance, and troubleshooting to achieve 99.5% application availability while supporting military customers in secure, sometimes air-gapped networks. Candidates must hold an active Top Secret clearance and Security+ certification, with 5+ years of Linux SRE or infrastructure engineering experience.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4117,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 2727,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

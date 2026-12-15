@@ -1,0 +1,186 @@
+{
+  "id": "p111",
+  "ms": 11321,
+  "error": "",
+  "normalized": {
+    "title": "Senior Talent Acquisition Partner",
+    "company": "Eye Security",
+    "location": "Berlin, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Cybersecurity",
+    "requirements": [
+      "Substantial talent acquisition experience in dynamic, fast-growing environments, ideally in scale-ups",
+      "Comfortable recruiting for technical roles (engineers, product, data) and go-to-market positions",
+      "Strong business partnership skills with clear communication and ability to build trust with Hiring Managers",
+      "Sourcing-oriented with ability to map talent markets and engage passive candidates",
+      "Metrics and data-driven approach to track, report, and act on recruiting performance",
+      "Experience designing or improving recruitment processes, including structured interviews and competency-based assessments",
+      "Ability to take ownership of Talent Acquisition initiatives beyond day-to-day hiring",
+      "Excellent communication skills in English",
+      "Ability to engage across levels in a global context"
+    ],
+    "responsibilities": [
+      "Partner with Hiring Managers and business leaders to understand hiring needs, shape hiring strategies, and act as a trusted advisor throughout the recruitment process",
+      "Own end-to-end recruitment across technical and business roles, from sourcing through offer acceptance, with focus on quality and candidate experience",
+      "Design and continuously improve recruitment processes, including structured interviews, competency-based assessments, scorecards, and feedback loops",
+      "Develop proactive sourcing strategies and build strong talent pipelines by engaging passive candidates and exploring new channels",
+      "Use data and market insights to guide hiring decisions, identify opportunities for improvement, and continuously optimize recruitment performance",
+      "Take ownership of Talent Acquisition initiatives such as employer branding, recruitment operations, hiring manager enablement, recruiting events, and process improvements"
+    ],
+    "nice_to_have": [
+      "Previous experience in a SaaS or Cybersecurity business",
+      "Learning agility and resilience",
+      "Interest in latest trends in talent acquisition and innovative approaches"
+    ],
+    "keywords": [
+      "Talent Acquisition",
+      "Recruitment",
+      "Sourcing",
+      "Hiring strategy",
+      "Competency-based assessment",
+      "Structured interviews",
+      "Employer branding",
+      "Recruitment operations",
+      "Hiring manager enablement",
+      "Talent pipeline",
+      "Passive candidate engagement",
+      "Recruitment metrics",
+      "Process improvement",
+      "Cybersecurity recruitment",
+      "Technical recruitment",
+      "SaaS recruitment"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [
+      {
+        "language": "English",
+        "level": "Excellent"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Talent Acquisition",
+        "ad_name": "Talent Acquisition",
+        "category": "Technical"
+      },
+      {
+        "name": "Recruitment",
+        "ad_name": "Recruitment",
+        "category": "Technical"
+      },
+      {
+        "name": "Sourcing",
+        "ad_name": "Sourcing",
+        "category": "Technical"
+      },
+      {
+        "name": "Hiring strategy",
+        "ad_name": "Hiring strategy",
+        "category": "Technical"
+      },
+      {
+        "name": "Structured interviews",
+        "ad_name": "Structured interviews",
+        "category": "Technical"
+      },
+      {
+        "name": "Competency-based assessment",
+        "ad_name": "Competency-based assessment",
+        "category": "Technical"
+      },
+      {
+        "name": "Employer branding",
+        "ad_name": "Employer branding",
+        "category": "Technical"
+      },
+      {
+        "name": "Recruitment operations",
+        "ad_name": "Recruitment operations",
+        "category": "Technical"
+      },
+      {
+        "name": "Hiring manager enablement",
+        "ad_name": "Hiring manager enablement",
+        "category": "Technical"
+      },
+      {
+        "name": "Talent pipeline development",
+        "ad_name": "Talent pipeline",
+        "category": "Technical"
+      },
+      {
+        "name": "Passive candidate engagement",
+        "ad_name": "Passive candidate engagement",
+        "category": "Technical"
+      },
+      {
+        "name": "Recruitment metrics",
+        "ad_name": "Recruitment metrics",
+        "category": "Technical"
+      },
+      {
+        "name": "Data-driven decision making",
+        "ad_name": "Data-driven approach",
+        "category": "Soft"
+      },
+      {
+        "name": "Business partnership",
+        "ad_name": "Business partner",
+        "category": "Soft"
+      },
+      {
+        "name": "Stakeholder management",
+        "ad_name": "Stakeholder management",
+        "category": "Soft"
+      },
+      {
+        "name": "Communication",
+        "ad_name": "Communication",
+        "category": "Soft"
+      },
+      {
+        "name": "Process improvement",
+        "ad_name": "Process improvement",
+        "category": "Soft"
+      },
+      {
+        "name": "Change management",
+        "ad_name": "Change management",
+        "category": "Soft"
+      }
+    ],
+    "summary": "Eye Security seeks a Senior Talent Acquisition Partner to lead and scale their recruitment function across Europe. You'll own end-to-end hiring for technical and business roles while driving strategic TA initiatives like employer branding and process improvement, partnering closely with business leaders to solve hiring challenges in this high-growth cybersecurity scale-up."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr273oyZ38ogHzRTbZvq",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Senior Talent Acquisition Partner\",\n  \"company\": \"Eye Security\",\n  \"location\": \"Berlin, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Cybersecurity\",\n  \"requirements\": [\n    \"Substantial talent acquisition experience in dynamic, fast-growing environments, ideally in scale-ups\",\n    \"Comfortable recruiting for technical roles (engineers, product, data) and go-to-market positions\",\n    \"Strong business partnership skills with clear communication and ability to build trust with Hiring Managers\",\n    \"Sourcing-oriented with ability to map talent markets and engage passive candidates\",\n    \"Metrics and data-driven approach to track, report, and act on recruiting performance\",\n    \"Experience designing or improving recruitment processes, including structured interviews and competency-based assessments\",\n    \"Ability to take ownership of Talent Acquisition initiatives beyond day-to-day hiring\",\n    \"Excellent communication skills in English\",\n    \"Ability to engage across levels in a global context\"\n  ],\n  \"responsibilities\": [\n    \"Partner with Hiring Managers and business leaders to understand hiring needs, shape hiring strategies, and act as a trusted advisor throughout the recruitment process\",\n    \"Own end-to-end recruitment across technical and business roles, from sourcing through offer acceptance, with focus on quality and candidate experience\",\n    \"Design and continuously improve recruitment processes, including structured interviews, competency-based assessments, scorecards, and feedback loops\",\n    \"Develop proactive sourcing strategies and build strong talent pipelines by engaging passive candidates and exploring new channels\",\n    \"Use data and market insights to guide hiring decisions, identify opportunities for improvement, and continuously optimize recruitment performance\",\n    \"Take ownership of Talent Acquisition initiatives such as employer branding, recruitment operations, hiring manager enablement, recruiting events, and process improvements\"\n  ],\n  \"nice_to_have\": [\n    \"Previous experience in a SaaS or Cybersecurity business\",\n    \"Learning agility and resilience\",\n    \"Interest in latest trends in talent acquisition and innovative approaches\"\n  ],\n  \"keywords\": [\n    \"Talent Acquisition\",\n    \"Recruitment\",\n    \"Sourcing\",\n    \"Hiring strategy\",\n    \"Competency-based assessment\",\n    \"Structured interviews\",\n    \"Employer branding\",\n    \"Recruitment operations\",\n    \"Hiring manager enablement\",\n    \"Talent pipeline\",\n    \"Passive candidate engagement\",\n    \"Recruitment metrics\",\n    \"Process improvement\",\n    \"Cybersecurity recruitment\",\n    \"Technical recruitment\",\n    \"SaaS recruitment\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 0,\n      \"area\": \"Talent Acquisition in fast-growing environments\"\n    }\n  ],\n  \"language_requirements\": [\n    {\n      \"language\": \"English\",\n      \"level\": \"Excellent\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Talent Acquisition\",\n      \"ad_name\": \"Talent Acquisition\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Recruitment\",\n      \"ad_name\": \"Recruitment\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Sourcing\",\n      \"ad_name\": \"Sourcing\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Hiring strategy\",\n      \"ad_name\": \"Hiring strategy\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Structured interviews\",\n      \"ad_name\": \"Structured interviews\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Competency-based assessment\",\n      \"ad_name\": \"Competency-based assessment\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Employer branding\",\n      \"ad_name\": \"Employer branding\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Recruitment operations\",\n      \"ad_name\": \"Recruitment operations\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Hiring manager enablement\",\n      \"ad_name\": \"Hiring manager enablement\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Talent pipeline development\",\n      \"ad_name\": \"Talent pipeline\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Passive candidate engagement\",\n      \"ad_name\": \"Passive candidate engagement\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Recruitment metrics\",\n      \"ad_name\": \"Recruitment metrics\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data-driven decision making\",\n      \"ad_name\": \"Data-driven approach\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Business partnership\",\n      \"ad_name\": \"Business partner\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Stakeholder management\",\n      \"ad_name\": \"Stakeholder management\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Communication\",\n      \"ad_name\": \"Communication\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Process improvement\",\n      \"ad_name\": \"Process improvement\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Change management\",\n      \"ad_name\": \"Change management\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"Eye Security seeks a Senior Talent Acquisition Partner to lead and scale their recruitment function across Europe. You'll own end-to-end hiring for technical and business roles while driving strategic TA initiatives like employer branding and process improvement, partnering closely with business leaders to solve hiring challenges in this high-growth cybersecurity scale-up.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3313,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1454,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

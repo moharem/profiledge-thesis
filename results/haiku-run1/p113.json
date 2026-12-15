@@ -1,0 +1,187 @@
+{
+  "id": "p113",
+  "ms": 8832,
+  "error": "",
+  "normalized": {
+    "title": "Senior Backend Developer",
+    "company": "Synmatch AI's client",
+    "location": "Remote, Romania, Serbia",
+    "employment_type": "Full-time",
+    "salary_range": "EUR 35,000-55,000 gross per year",
+    "industry": "Restaurant technology",
+    "requirements": [
+      "Several years at senior level in a data-driven product, ideally e-commerce, marketplace, or food delivery",
+      "PHP as core craft with real Symfony and Doctrine depth, not just familiarity",
+      "Solid Docker experience and confident daily Git work",
+      "Proven track record shipping features independently end-to-end without hand-holding",
+      "Ability to diagnose before building, with ability to show where this changed outcomes",
+      "Ability to shape features technically with a PM through feasibility, options, and effort estimates",
+      "Comfortable with data-intensive backend work",
+      "Fluent English",
+      "A few hours of daily overlap with the Bremen team around Central European Time"
+    ],
+    "responsibilities": [
+      "Build the messaging service with send and send-timing logic, data pipelines transforming analytics into audiences, and offer optimization in restaurant-facing admin tools",
+      "Build features independently in PHP with Symfony and Doctrine, on Docker with Git, without senior engineer support",
+      "Establish interfaces between the core platform team and BOSS team together with fellow developer, aligned with a senior architecture anchor",
+      "Work with the Product Manager early on feasibility, architecture options, and effort estimates",
+      "Complete 60-day structured onboarding into existing architecture, supported by ~6 hours weekly knowledge transfer from a senior core team engineer",
+      "Introduce concrete measures that durably improve process or code quality",
+      "Work hands-on in the code every single day"
+    ],
+    "nice_to_have": [
+      "Experience with ClickHouse, dbt, or comparable analytical data tooling",
+      "Experience with recommendation and personalization systems",
+      "German language skills"
+    ],
+    "keywords": [
+      "PHP",
+      "Symfony",
+      "Doctrine",
+      "Docker",
+      "Git",
+      "Backend development",
+      "Data pipelines",
+      "Messaging service",
+      "Analytics",
+      "E-commerce",
+      "Marketplace",
+      "Food delivery",
+      "ClickHouse",
+      "dbt",
+      "Personalization systems",
+      "Recommendation systems"
+    ],
+    "licences": [],
+    "experience_years": [
+      {
+        "years": 3,
+        "area": "Senior backend development in data-driven products"
+      }
+    ],
+    "language_requirements": [
+      {
+        "language": "English",
+        "level": "Fluent"
+      }
+    ],
+    "skills": [
+      {
+        "name": "PHP",
+        "ad_name": "PHP",
+        "category": "Technical"
+      },
+      {
+        "name": "Symfony",
+        "ad_name": "Symfony",
+        "category": "Tools"
+      },
+      {
+        "name": "Doctrine",
+        "ad_name": "Doctrine",
+        "category": "Tools"
+      },
+      {
+        "name": "Docker",
+        "ad_name": "Docker",
+        "category": "Tools"
+      },
+      {
+        "name": "Git",
+        "ad_name": "Git",
+        "category": "Tools"
+      },
+      {
+        "name": "Backend development",
+        "ad_name": "Backend development",
+        "category": "Technical"
+      },
+      {
+        "name": "Data pipeline development",
+        "ad_name": "data pipelines",
+        "category": "Technical"
+      },
+      {
+        "name": "Messaging systems",
+        "ad_name": "messaging service",
+        "category": "Technical"
+      },
+      {
+        "name": "Analytics",
+        "ad_name": "analytics",
+        "category": "Technical"
+      },
+      {
+        "name": "Offer optimization",
+        "ad_name": "offer optimization",
+        "category": "Technical"
+      },
+      {
+        "name": "ClickHouse",
+        "ad_name": "ClickHouse",
+        "category": "Tools"
+      },
+      {
+        "name": "dbt",
+        "ad_name": "dbt",
+        "category": "Tools"
+      },
+      {
+        "name": "Personalization systems",
+        "ad_name": "personalization systems",
+        "category": "Technical"
+      },
+      {
+        "name": "Recommendation systems",
+        "ad_name": "recommendation systems",
+        "category": "Technical"
+      },
+      {
+        "name": "End-to-end feature delivery",
+        "ad_name": "Ship End-to-End",
+        "category": "Soft"
+      },
+      {
+        "name": "Technical collaboration",
+        "ad_name": "Product Collaboration",
+        "category": "Soft"
+      },
+      {
+        "name": "Hypothesis-driven development",
+        "ad_name": "Hypothesis-Driven Approach",
+        "category": "Soft"
+      }
+    ],
+    "summary": "Join Synmatch AI's client as a Senior Backend Developer to build BOSS, a retention engine for independent restaurants. You'll work independently with PHP, Symfony, and Doctrine to develop messaging services, data pipelines, and offer optimization features in a small, high-ownership team. This role requires several years of senior backend experience in data-driven products, strong technical collaboration skills, and genuine independence in shipping features end-to-end."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSxDccZqmAF9bEm6ZNRh",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Senior Backend Developer (PHP/Symfony)\",\n  \"company\": \"Synmatch AI's client\",\n  \"location\": \"Remote, Romania, Serbia\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"EUR 35,000-55,000 gross per year\",\n  \"industry\": \"Restaurant technology\",\n  \"requirements\": [\n    \"Several years at senior level in a data-driven product, ideally e-commerce, marketplace, or food delivery\",\n    \"PHP as core craft with real Symfony and Doctrine depth, not just familiarity\",\n    \"Solid Docker experience and confident daily Git work\",\n    \"Proven track record shipping features independently end-to-end without hand-holding\",\n    \"Ability to diagnose before building, with ability to show where this changed outcomes\",\n    \"Ability to shape features technically with a PM through feasibility, options, and effort estimates\",\n    \"Comfortable with data-intensive backend work\",\n    \"Fluent English\",\n    \"A few hours of daily overlap with the Bremen team around Central European Time\"\n  ],\n  \"responsibilities\": [\n    \"Build the messaging service with send and send-timing logic, data pipelines transforming analytics into audiences, and offer optimization in restaurant-facing admin tools\",\n    \"Build features independently in PHP with Symfony and Doctrine, on Docker with Git, without senior engineer support\",\n    \"Establish interfaces between the core platform team and BOSS team together with fellow developer, aligned with a senior architecture anchor\",\n    \"Work with the Product Manager early on feasibility, architecture options, and effort estimates\",\n    \"Complete 60-day structured onboarding into existing architecture, supported by ~6 hours weekly knowledge transfer from a senior core team engineer\",\n    \"Introduce concrete measures that durably improve process or code quality\",\n    \"Work hands-on in the code every single day\"\n  ],\n  \"nice_to_have\": [\n    \"Experience with ClickHouse, dbt, or comparable analytical data tooling\",\n    \"Experience with recommendation and personalization systems\",\n    \"German language skills\"\n  ],\n  \"keywords\": [\n    \"PHP\",\n    \"Symfony\",\n    \"Doctrine\",\n    \"Docker\",\n    \"Git\",\n    \"Backend development\",\n    \"Data pipelines\",\n    \"Messaging service\",\n    \"Analytics\",\n    \"E-commerce\",\n    \"Marketplace\",\n    \"Food delivery\",\n    \"ClickHouse\",\n    \"dbt\",\n    \"Personalization systems\",\n    \"Recommendation systems\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 3,\n      \"area\": \"Senior backend development in data-driven products\"\n    }\n  ],\n  \"language_requirements\": [\n    {\n      \"language\": \"English\",\n      \"level\": \"Fluent\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"PHP\",\n      \"ad_name\": \"PHP\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Symfony\",\n      \"ad_name\": \"Symfony\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Doctrine\",\n      \"ad_name\": \"Doctrine\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Docker\",\n      \"ad_name\": \"Docker\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Git\",\n      \"ad_name\": \"Git\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Backend development\",\n      \"ad_name\": \"Backend development\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data pipeline development\",\n      \"ad_name\": \"data pipelines\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Messaging systems\",\n      \"ad_name\": \"messaging service\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Analytics\",\n      \"ad_name\": \"analytics\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Offer optimization\",\n      \"ad_name\": \"offer optimization\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"ClickHouse\",\n      \"ad_name\": \"ClickHouse\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"dbt\",\n      \"ad_name\": \"dbt\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Personalization systems\",\n      \"ad_name\": \"personalization systems\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Recommendation systems\",\n      \"ad_name\": \"recommendation systems\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"End-to-end feature delivery\",\n      \"ad_name\": \"Ship End-to-End\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Technical collaboration\",\n      \"ad_name\": \"Product Collaboration\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Hypothesis-driven development\",\n      \"ad_name\": \"Hypothesis-Driven Approach\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"Join Synmatch AI's client as a Senior Backend Developer to build BOSS, a retention engine for independent restaurants. You'll work independently with PHP, Symfony, and Doctrine to develop messaging services, data pipelines, and offer optimization features in a small, high-ownership team. This role requires several years of senior backend experience in data-driven products, strong technical collaboration skills, and genuine independence in shipping features end-to-end.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3590,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1395,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

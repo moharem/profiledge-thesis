@@ -1,0 +1,164 @@
+{
+  "id": "p048",
+  "ms": 10572,
+  "error": "",
+  "normalized": {
+    "title": "Elektroniker Betriebstechnik / Instandhaltung",
+    "company": "Trio Personalmanagement GmbH",
+    "location": "Pforzheim, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "Bis zu 25,00 € pro Stunde",
+    "industry": "Staffing and recruitment",
+    "requirements": [
+      "Abgeschlossene Ausbildung als Elektroniker (m/w/d) für Betriebstechnik, Elektroniker (m/w/d) für Geräte und Systeme oder eine vergleichbare Qualifikation",
+      "Kenntnisse in der Installation und Wartung von elektronischen und mechatronischen Systemen",
+      "Erfahrung in der Fehlerdiagnose und -behebung",
+      "Gute Kenntnisse in der Programmierung von Steuerungssoftware",
+      "Teamfähigkeit und Kommunikationsstärke",
+      "Selbstständige und zuverlässige Arbeitsweise",
+      "Belastbarkeit und Flexibilität"
+    ],
+    "responsibilities": [
+      "Installation, Wartung und Reparatur von elektronischen und mechatronischen Systemen",
+      "Fehlerdiagnose und Fehlerbehebung an elektronischen Bauteilen und Steuerungssystemen",
+      "Montage und Inbetriebnahme von Maschinen und Anlagen",
+      "Programmierung und Konfiguration von Steuerungssoftware",
+      "Konfiguration und Einrichtung von Anlagen und Prozessen",
+      "Einhaltung der Sicherheitsrichtlinien und Qualitätssicherungsstandards"
+    ],
+    "nice_to_have": [],
+    "keywords": [
+      "Elektroniker Betriebstechnik",
+      "Installation",
+      "Wartung",
+      "Reparatur",
+      "Mechatronische Systeme",
+      "Fehlerdiagnose",
+      "Steuerungssoftware",
+      "Programmierung",
+      "Montage",
+      "Inbetriebnahme",
+      "Maschinen",
+      "Anlagen",
+      "Qualitätssicherung"
+    ],
+    "licences": [
+      "Abgeschlossene Ausbildung als Elektroniker für Betriebstechnik oder Elektroniker für Geräte und Systeme"
+    ],
+    "experience_years": [],
+    "language_requirements": [
+      {
+        "language": "German",
+        "level": "Wünschenswert"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Installation",
+        "ad_name": "Installation",
+        "category": "Technical"
+      },
+      {
+        "name": "Maintenance",
+        "ad_name": "Wartung",
+        "category": "Technical"
+      },
+      {
+        "name": "Repair",
+        "ad_name": "Reparatur",
+        "category": "Technical"
+      },
+      {
+        "name": "Fault diagnosis",
+        "ad_name": "Fehlerdiagnose",
+        "category": "Technical"
+      },
+      {
+        "name": "Troubleshooting",
+        "ad_name": "Fehlerbehebung",
+        "category": "Technical"
+      },
+      {
+        "name": "Mechatronic systems",
+        "ad_name": "Mechatronische Systeme",
+        "category": "Technical"
+      },
+      {
+        "name": "Control software programming",
+        "ad_name": "Programmierung von Steuerungssoftware",
+        "category": "Technical"
+      },
+      {
+        "name": "Assembly",
+        "ad_name": "Montage",
+        "category": "Technical"
+      },
+      {
+        "name": "Commissioning",
+        "ad_name": "Inbetriebnahme",
+        "category": "Technical"
+      },
+      {
+        "name": "Configuration",
+        "ad_name": "Konfiguration",
+        "category": "Technical"
+      },
+      {
+        "name": "Quality assurance",
+        "ad_name": "Qualitätssicherung",
+        "category": "Technical"
+      },
+      {
+        "name": "Teamwork",
+        "ad_name": "Teamfähigkeit",
+        "category": "Soft"
+      },
+      {
+        "name": "Communication",
+        "ad_name": "Kommunikationsstärke",
+        "category": "Soft"
+      },
+      {
+        "name": "Reliability",
+        "ad_name": "Zuverlässigkeit",
+        "category": "Soft"
+      },
+      {
+        "name": "Flexibility",
+        "ad_name": "Flexibilität",
+        "category": "Soft"
+      }
+    ],
+    "summary": "Trio Personalmanagement sucht einen Elektroniker (m/w/d) für Betriebstechnik und Instandhaltung zur Unterstützung eines Kunden in Pforzheim. Die Rolle umfasst Installation, Wartung, Reparatur und Programmierung von elektronischen und mechatronischen Systemen sowie Fehlerdiagnose und Qualitätssicherung. Der Kandidat sollte eine abgeschlossene Ausbildung als Elektroniker mitbringen und Erfahrung in Steuerungssoftware-Programmierung sowie Teamfähigkeit demonstrieren."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr1gEFqvCYJ4ZqP3e3ub",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Elektroniker (m/w/d) Betriebstechnik / Instandhaltung\",\n  \"company\": \"Trio Personalmanagement GmbH\",\n  \"location\": \"Pforzheim, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"Bis zu 25,00 € pro Stunde\",\n  \"industry\": \"Staffing and recruitment\",\n  \"requirements\": [\n    \"Abgeschlossene Ausbildung als Elektroniker (m/w/d) für Betriebstechnik, Elektroniker (m/w/d) für Geräte und Systeme oder eine vergleichbare Qualifikation\",\n    \"Kenntnisse in der Installation und Wartung von elektronischen und mechatronischen Systemen\",\n    \"Erfahrung in der Fehlerdiagnose und -behebung\",\n    \"Gute Kenntnisse in der Programmierung von Steuerungssoftware\",\n    \"Teamfähigkeit und Kommunikationsstärke\",\n    \"Selbstständige und zuverlässige Arbeitsweise\",\n    \"Belastbarkeit und Flexibilität\"\n  ],\n  \"responsibilities\": [\n    \"Installation, Wartung und Reparatur von elektronischen und mechatronischen Systemen\",\n    \"Fehlerdiagnose und Fehlerbehebung an elektronischen Bauteilen und Steuerungssystemen\",\n    \"Montage und Inbetriebnahme von Maschinen und Anlagen\",\n    \"Programmierung und Konfiguration von Steuerungssoftware\",\n    \"Konfiguration und Einrichtung von Anlagen und Prozessen\",\n    \"Einhaltung der Sicherheitsrichtlinien und Qualitätssicherungsstandards\"\n  ],\n  \"nice_to_have\": [],\n  \"keywords\": [\n    \"Elektroniker Betriebstechnik\",\n    \"Installation\",\n    \"Wartung\",\n    \"Reparatur\",\n    \"Mechatronische Systeme\",\n    \"Fehlerdiagnose\",\n    \"Steuerungssoftware\",\n    \"Programmierung\",\n    \"Montage\",\n    \"Inbetriebnahme\",\n    \"Maschinen\",\n    \"Anlagen\",\n    \"Qualitätssicherung\"\n  ],\n  \"licences\": [\n    \"Abgeschlossene Ausbildung als Elektroniker für Betriebstechnik oder Elektroniker für Geräte und Systeme\"\n  ],\n  \"experience_years\": [],\n  \"language_requirements\": [\n    {\n      \"language\": \"German\",\n      \"level\": \"Wünschenswert\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Installation\",\n      \"ad_name\": \"Installation\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Maintenance\",\n      \"ad_name\": \"Wartung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Repair\",\n      \"ad_name\": \"Reparatur\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Fault diagnosis\",\n      \"ad_name\": \"Fehlerdiagnose\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Troubleshooting\",\n      \"ad_name\": \"Fehlerbehebung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Mechatronic systems\",\n      \"ad_name\": \"Mechatronische Systeme\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Control software programming\",\n      \"ad_name\": \"Programmierung von Steuerungssoftware\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Assembly\",\n      \"ad_name\": \"Montage\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Commissioning\",\n      \"ad_name\": \"Inbetriebnahme\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Configuration\",\n      \"ad_name\": \"Konfiguration\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Quality assurance\",\n      \"ad_name\": \"Qualitätssicherung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Teamwork\",\n      \"ad_name\": \"Teamfähigkeit\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Communication\",\n      \"ad_name\": \"Kommunikationsstärke\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Reliability\",\n      \"ad_name\": \"Zuverlässigkeit\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Flexibility\",\n      \"ad_name\": \"Flexibilität\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"Trio Personalmanagement sucht einen Elektroniker (m/w/d) für Betriebstechnik und Instandhaltung zur Unterstützung eines Kunden in Pforzheim. Die Rolle umfasst Installation, Wartung, Reparatur und Programmierung von elektronischen und mechatronischen Systemen sowie Fehlerdiagnose und Qualitätssicherung. Der Kandidat sollte eine abgeschlossene Ausbildung als Elektroniker mitbringen und Erfahrung in Steuerungssoftware-Programmierung sowie Teamfähigkeit demonstrieren.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3594,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1446,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

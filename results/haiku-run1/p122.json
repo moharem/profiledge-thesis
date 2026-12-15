@@ -1,0 +1,123 @@
+{
+  "id": "p122",
+  "ms": 8860,
+  "error": "",
+  "normalized": {
+    "title": "Fachkraft für Lagerlogistik",
+    "company": "Brunel",
+    "location": "Mönchengladbach, Deutschland",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Recruitment and staffing",
+    "requirements": [
+      "Abgeschlossene Ausbildung im Bereich Lagerlogistik, Fachlagerist oder vergleichbare Qualifikation",
+      "Grundkenntnisse in der Warenannahme, Lagerung und Wareneingangskontrolle",
+      "Sicherer Umgang mit Warenbegleitpapieren und Lieferscheinen",
+      "Körperliche Belastbarkeit",
+      "Gute Deutschkenntnisse und Englischkenntnisse in Wort und Schrift"
+    ],
+    "responsibilities": [
+      "Annahme und Kontrolle eingehender Waren",
+      "Prüfung von Menge, Qualität und Beschädigungen",
+      "Erfassung und Verbuchung der Wareneingänge",
+      "Ordnungsgemäße Einlagerung und Kennzeichnung der Ware",
+      "Zusammenarbeit mit Lager, Einkauf und anderen Abteilungen"
+    ],
+    "nice_to_have": [
+      "Erste Berufserfahrung im Lager- oder Logistikbereich",
+      "Staplerschein"
+    ],
+    "keywords": [
+      "Warenannahme",
+      "Wareneingangskontrolle",
+      "Lagerung",
+      "Warenbegleitpapiere",
+      "Lieferscheine",
+      "Einlagerung",
+      "Warenkennzeichnung",
+      "Stapler"
+    ],
+    "licences": [
+      "Staplerschein"
+    ],
+    "experience_years": [],
+    "language_requirements": [
+      {
+        "language": "German",
+        "level": "gute Kenntnisse"
+      },
+      {
+        "language": "English",
+        "level": "gute Kenntnisse"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Goods receipt",
+        "ad_name": "Warenannahme",
+        "category": "Technical"
+      },
+      {
+        "name": "Goods receipt inspection",
+        "ad_name": "Wareneingangskontrolle",
+        "category": "Technical"
+      },
+      {
+        "name": "Warehouse storage",
+        "ad_name": "Lagerung",
+        "category": "Technical"
+      },
+      {
+        "name": "Goods labeling",
+        "ad_name": "Warenkennzeichnung",
+        "category": "Technical"
+      },
+      {
+        "name": "Forklift operation",
+        "ad_name": "Stapler",
+        "category": "Technical"
+      },
+      {
+        "name": "Delivery notes",
+        "ad_name": "Lieferscheine",
+        "category": "Other"
+      },
+      {
+        "name": "Goods documentation",
+        "ad_name": "Warenbegleitpapiere",
+        "category": "Other"
+      }
+    ],
+    "summary": "Brunel sucht eine Fachkraft für Lagerlogistik (w/m/d) für den Bereich Wareneingang in Mönchengladbach. Die Rolle umfasst Warenannahme, Qualitätskontrolle, Erfassung und Einlagerung von Waren sowie Zusammenarbeit mit verschiedenen Abteilungen. Der Kandidat sollte eine abgeschlossene Ausbildung in Lagerlogistik oder Fachlagerung mitbringen und gute Deutsch- und Englischkenntnisse haben."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSxGkWuEEkLqohhyVfdT",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Fachkraft für Lagerlogistik\",\n  \"company\": \"Brunel\",\n  \"location\": \"Mönchengladbach, Deutschland\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Recruitment and staffing\",\n  \"requirements\": [\n    \"Abgeschlossene Ausbildung im Bereich Lagerlogistik, Fachlagerist oder vergleichbare Qualifikation\",\n    \"Grundkenntnisse in der Warenannahme, Lagerung und Wareneingangskontrolle\",\n    \"Sicherer Umgang mit Warenbegleitpapieren und Lieferscheinen\",\n    \"Körperliche Belastbarkeit\",\n    \"Gute Deutschkenntnisse und Englischkenntnisse in Wort und Schrift\"\n  ],\n  \"responsibilities\": [\n    \"Annahme und Kontrolle eingehender Waren\",\n    \"Prüfung von Menge, Qualität und Beschädigungen\",\n    \"Erfassung und Verbuchung der Wareneingänge\",\n    \"Ordnungsgemäße Einlagerung und Kennzeichnung der Ware\",\n    \"Zusammenarbeit mit Lager, Einkauf und anderen Abteilungen\"\n  ],\n  \"nice_to_have\": [\n    \"Erste Berufserfahrung im Lager- oder Logistikbereich\",\n    \"Staplerschein\"\n  ],\n  \"keywords\": [\n    \"Warenannahme\",\n    \"Wareneingangskontrolle\",\n    \"Lagerung\",\n    \"Warenbegleitpapiere\",\n    \"Lieferscheine\",\n    \"Einlagerung\",\n    \"Warenkennzeichnung\",\n    \"Stapler\"\n  ],\n  \"licences\": [\n    \"Staplerschein\"\n  ],\n  \"experience_years\": [\n    {\n      \"years\": 0,\n      \"area\": \"Lager- oder Logistikbereich\"\n    }\n  ],\n  \"language_requirements\": [\n    {\n      \"language\": \"German\",\n      \"level\": \"gute Kenntnisse\"\n    },\n    {\n      \"language\": \"English\",\n      \"level\": \"gute Kenntnisse\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Goods receipt\",\n      \"ad_name\": \"Warenannahme\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Goods receipt inspection\",\n      \"ad_name\": \"Wareneingangskontrolle\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Warehouse storage\",\n      \"ad_name\": \"Lagerung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Goods labeling\",\n      \"ad_name\": \"Warenkennzeichnung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Forklift operation\",\n      \"ad_name\": \"Stapler\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Delivery notes\",\n      \"ad_name\": \"Lieferscheine\",\n      \"category\": \"Other\"\n    },\n    {\n      \"name\": \"Goods documentation\",\n      \"ad_name\": \"Warenbegleitpapiere\",\n      \"category\": \"Other\"\n    }\n  ],\n  \"summary\": \"Brunel sucht eine Fachkraft für Lagerlogistik (w/m/d) für den Bereich Wareneingang in Mönchengladbach. Die Rolle umfasst Warenannahme, Qualitätskontrolle, Erfassung und Einlagerung von Waren sowie Zusammenarbeit mit verschiedenen Abteilungen. Der Kandidat sollte eine abgeschlossene Ausbildung in Lagerlogistik oder Fachlagerung mitbringen und gute Deutsch- und Englischkenntnisse haben.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4044,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1051,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

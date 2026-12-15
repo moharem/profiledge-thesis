@@ -1,0 +1,214 @@
+{
+  "id": "p040",
+  "ms": 13710,
+  "error": "",
+  "normalized": {
+    "title": "IT-Support Mitarbeiter / Fachinformatiker 1st Level",
+    "company": "YourNetwork",
+    "location": "Hamburg, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "IT Service",
+    "requirements": [
+      "Abgeschlossene Ausbildung als Fachinformatiker für Systemintegration oder vergleichbare Qualifikation im IT-Bereich",
+      "Praktische Erfahrung im IT-Support oder Helpdesk",
+      "Sicherer Umgang mit gängigen Betriebssystemen und Netzwerkgrundlagen",
+      "Ausgeprägte Kundenorientierung und Freude am Lösen technischer Problemstellungen",
+      "Sehr gute Deutschkenntnisse in Wort und Schrift"
+    ],
+    "responsibilities": [
+      "Annahme und Bearbeitung von Supportanfragen",
+      "Analyse und Lösung typischer Störungen an Windows-Arbeitsplätzen",
+      "Unterstützung rund um Microsoft 365, Outlook, Teams und OneDrive",
+      "Benutzer-, Passwort- und Berechtigungsmanagement",
+      "Unterstützung bei Drucker-, Netzwerk- und VPN-Problemen",
+      "Einrichtung und Betreuung von PCs, Notebooks und mobilen Geräten",
+      "Arbeiten mit RMM- und Monitoring-System",
+      "Remote-Support für Geschäftskunden",
+      "Strukturierte Dokumentation der durchgeführten Arbeiten",
+      "Übergabe komplexerer Fälle an den 2nd Level mit sauberer Fehlerbeschreibung"
+    ],
+    "nice_to_have": [
+      "Wenn Sie nicht alle Anforderungen zu hundert Prozent erfüllen, aber technisches Verständnis und Motivation mitbringen, freuen wir uns trotzdem auf Ihre Bewerbung"
+    ],
+    "keywords": [
+      "Windows",
+      "Microsoft 365",
+      "Outlook",
+      "Teams",
+      "OneDrive",
+      "Benutzermanagement",
+      "Passwortmanagement",
+      "Berechtigungsmanagement",
+      "Drucker-Support",
+      "Netzwerk-Support",
+      "VPN",
+      "PC-Einrichtung",
+      "Notebook-Einrichtung",
+      "Mobile Geräte",
+      "RMM-System",
+      "Monitoring-System",
+      "Remote-Support",
+      "Helpdesk",
+      "IT-Support",
+      "Betriebssysteme",
+      "Netzwerkgrundlagen"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [
+      {
+        "language": "German",
+        "level": "sehr gute Kenntnisse in Wort und Schrift"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Windows",
+        "ad_name": "Windows",
+        "category": "Technical"
+      },
+      {
+        "name": "Microsoft 365",
+        "ad_name": "Microsoft 365",
+        "category": "Tools"
+      },
+      {
+        "name": "Outlook",
+        "ad_name": "Outlook",
+        "category": "Tools"
+      },
+      {
+        "name": "Teams",
+        "ad_name": "Teams",
+        "category": "Tools"
+      },
+      {
+        "name": "OneDrive",
+        "ad_name": "OneDrive",
+        "category": "Tools"
+      },
+      {
+        "name": "User management",
+        "ad_name": "Benutzermanagement",
+        "category": "Technical"
+      },
+      {
+        "name": "Password management",
+        "ad_name": "Passwortmanagement",
+        "category": "Technical"
+      },
+      {
+        "name": "Permissions management",
+        "ad_name": "Berechtigungsmanagement",
+        "category": "Technical"
+      },
+      {
+        "name": "Printer support",
+        "ad_name": "Drucker-Support",
+        "category": "Technical"
+      },
+      {
+        "name": "Network support",
+        "ad_name": "Netzwerk-Support",
+        "category": "Technical"
+      },
+      {
+        "name": "VPN",
+        "ad_name": "VPN",
+        "category": "Technical"
+      },
+      {
+        "name": "PC setup",
+        "ad_name": "PC-Einrichtung",
+        "category": "Technical"
+      },
+      {
+        "name": "Mobile device management",
+        "ad_name": "Betreuung mobiler Geräte",
+        "category": "Technical"
+      },
+      {
+        "name": "RMM systems",
+        "ad_name": "RMM-System",
+        "category": "Tools"
+      },
+      {
+        "name": "Monitoring systems",
+        "ad_name": "Monitoring-System",
+        "category": "Tools"
+      },
+      {
+        "name": "Remote support",
+        "ad_name": "Remote-Support",
+        "category": "Technical"
+      },
+      {
+        "name": "Helpdesk support",
+        "ad_name": "Helpdesk",
+        "category": "Technical"
+      },
+      {
+        "name": "IT troubleshooting",
+        "ad_name": "IT-Problemlösung",
+        "category": "Technical"
+      },
+      {
+        "name": "Operating systems",
+        "ad_name": "Betriebssysteme",
+        "category": "Technical"
+      },
+      {
+        "name": "Network fundamentals",
+        "ad_name": "Netzwerkgrundlagen",
+        "category": "Technical"
+      },
+      {
+        "name": "Customer orientation",
+        "ad_name": "Kundenorientierung",
+        "category": "Soft"
+      },
+      {
+        "name": "Problem-solving",
+        "ad_name": "Problemlösung",
+        "category": "Soft"
+      },
+      {
+        "name": "Documentation",
+        "ad_name": "Dokumentation",
+        "category": "Technical"
+      }
+    ],
+    "summary": "YourNetwork sucht einen IT-Support Mitarbeiter / Fachinformatiker für 1st-Level-Support in Hamburg im Hybridmodus. Sie werden die erste technische Anlaufstelle für Kunden, bearbeiten Supportanfragen zu Windows-Systemen, Microsoft 365 und Netzwerkproblemen und können Ihr technisches Wissen kontinuierlich erweitern. Die Position bietet flexible Arbeitszeiten, Weiterbildungsprogramme und moderne Ausstattung."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSwju3kXjfBScN7inVWS",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"IT-Support Mitarbeiter / Fachinformatiker 1st Level\",\n  \"company\": \"YourNetwork\",\n  \"location\": \"Hamburg, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"IT Service\",\n  \"requirements\": [\n    \"Abgeschlossene Ausbildung als Fachinformatiker für Systemintegration oder vergleichbare Qualifikation im IT-Bereich\",\n    \"Praktische Erfahrung im IT-Support oder Helpdesk\",\n    \"Sicherer Umgang mit gängigen Betriebssystemen und Netzwerkgrundlagen\",\n    \"Ausgeprägte Kundenorientierung und Freude am Lösen technischer Problemstellungen\",\n    \"Sehr gute Deutschkenntnisse in Wort und Schrift\"\n  ],\n  \"responsibilities\": [\n    \"Annahme und Bearbeitung von Supportanfragen\",\n    \"Analyse und Lösung typischer Störungen an Windows-Arbeitsplätzen\",\n    \"Unterstützung rund um Microsoft 365, Outlook, Teams und OneDrive\",\n    \"Benutzer-, Passwort- und Berechtigungsmanagement\",\n    \"Unterstützung bei Drucker-, Netzwerk- und VPN-Problemen\",\n    \"Einrichtung und Betreuung von PCs, Notebooks und mobilen Geräten\",\n    \"Arbeiten mit RMM- und Monitoring-System\",\n    \"Remote-Support für Geschäftskunden\",\n    \"Strukturierte Dokumentation der durchgeführten Arbeiten\",\n    \"Übergabe komplexerer Fälle an den 2nd Level mit sauberer Fehlerbeschreibung\"\n  ],\n  \"nice_to_have\": [\n    \"Wenn Sie nicht alle Anforderungen zu hundert Prozent erfüllen, aber technisches Verständnis und Motivation mitbringen, freuen wir uns trotzdem auf Ihre Bewerbung\"\n  ],\n  \"keywords\": [\n    \"Windows\",\n    \"Microsoft 365\",\n    \"Outlook\",\n    \"Teams\",\n    \"OneDrive\",\n    \"Benutzermanagement\",\n    \"Passwortmanagement\",\n    \"Berechtigungsmanagement\",\n    \"Drucker-Support\",\n    \"Netzwerk-Support\",\n    \"VPN\",\n    \"PC-Einrichtung\",\n    \"Notebook-Einrichtung\",\n    \"Mobile Geräte\",\n    \"RMM-System\",\n    \"Monitoring-System\",\n    \"Remote-Support\",\n    \"Helpdesk\",\n    \"IT-Support\",\n    \"Betriebssysteme\",\n    \"Netzwerkgrundlagen\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 0,\n      \"area\": \"IT-Support oder Helpdesk\"\n    }\n  ],\n  \"language_requirements\": [\n    {\n      \"language\": \"German\",\n      \"level\": \"sehr gute Kenntnisse in Wort und Schrift\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Windows\",\n      \"ad_name\": \"Windows\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Microsoft 365\",\n      \"ad_name\": \"Microsoft 365\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Outlook\",\n      \"ad_name\": \"Outlook\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Teams\",\n      \"ad_name\": \"Teams\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"OneDrive\",\n      \"ad_name\": \"OneDrive\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"User management\",\n      \"ad_name\": \"Benutzermanagement\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Password management\",\n      \"ad_name\": \"Passwortmanagement\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Permissions management\",\n      \"ad_name\": \"Berechtigungsmanagement\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Printer support\",\n      \"ad_name\": \"Drucker-Support\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Network support\",\n      \"ad_name\": \"Netzwerk-Support\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"VPN\",\n      \"ad_name\": \"VPN\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"PC setup\",\n      \"ad_name\": \"PC-Einrichtung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Mobile device management\",\n      \"ad_name\": \"Betreuung mobiler Geräte\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"RMM systems\",\n      \"ad_name\": \"RMM-System\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Monitoring systems\",\n      \"ad_name\": \"Monitoring-System\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Remote support\",\n      \"ad_name\": \"Remote-Support\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Helpdesk support\",\n      \"ad_name\": \"Helpdesk\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"IT troubleshooting\",\n      \"ad_name\": \"IT-Problemlösung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Operating systems\",\n      \"ad_name\": \"Betriebssysteme\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Network fundamentals\",\n      \"ad_name\": \"Netzwerkgrundlagen\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Customer orientation\",\n      \"ad_name\": \"Kundenorientierung\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Problem-solving\",\n      \"ad_name\": \"Problemlösung\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Documentation\",\n      \"ad_name\": \"Dokumentation\",\n      \"category\": \"Technical\"\n    }\n  ],\n  \"summary\": \"YourNetwork sucht einen IT-Support Mitarbeiter / Fachinformatiker für 1st-Level-Support in Hamburg im Hybridmodus. Sie werden die erste technische Anlaufstelle für Kunden, bearbeiten Supportanfragen zu Windows-Systemen, Microsoft 365 und Netzwerkproblemen und können Ihr technisches Wissen kontinuierlich erweitern. Die Position bietet flexible Arbeitszeiten, Weiterbildungsprogramme und moderne Ausstattung.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3343,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1818,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

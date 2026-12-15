@@ -1,0 +1,125 @@
+{
+  "id": "p089",
+  "ms": 8696,
+  "error": "",
+  "normalized": {
+    "title": "Lagermitarbeiter",
+    "company": "blue freight service",
+    "location": "Blankenfelde-Mahlow, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Customs and logistics services",
+    "requirements": [
+      "Completed training as Fachkraft für Lagerlogistik or comparable qualification",
+      "Professional experience in warehouse operations",
+      "German language skills at least B2 level",
+      "Execution of all physical material flow processes including goods receipt, inspection of parcel and freight shipments",
+      "Loading and unloading of trucks/containers and storage/retrieval using forklift trucks",
+      "Storage and picking using hand scanners",
+      "Packing, shipping preparation and shipping handling"
+    ],
+    "responsibilities": [
+      "Durchführung aller Prozesse des physischen Materialflusses (Warenannahme, Kontrolle von Paket- und Speditionssendungen)",
+      "Be- und Entladen von LKW / Container sowie Ein- und Auslagern mittels Flurförderfahrzeugen (Gabelstapler)",
+      "Einlagerung und Kommissionierung mittels Handscanner",
+      "Verpacken, Versandvorbereitung & Versandabwicklung"
+    ],
+    "nice_to_have": [
+      "Fahrerlaubnis für Flurförderzeuge (forklift licence)"
+    ],
+    "keywords": [
+      "Warenannahme",
+      "Gabelstapler",
+      "Flurförderfahrzeuge",
+      "Kommissionierung",
+      "Handscanner",
+      "Materialfluss",
+      "Versandabwicklung",
+      "Lagerlogistik",
+      "Be- und Entladen"
+    ],
+    "licences": [
+      "Fahrerlaubnis für Flurförderzeuge"
+    ],
+    "experience_years": [],
+    "language_requirements": [
+      {
+        "language": "German",
+        "level": "B2"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Goods receipt",
+        "ad_name": "Warenannahme",
+        "category": "Technical"
+      },
+      {
+        "name": "Forklift operation",
+        "ad_name": "Gabelstapler",
+        "category": "Technical"
+      },
+      {
+        "name": "Storage and retrieval",
+        "ad_name": "Ein- und Auslagern",
+        "category": "Technical"
+      },
+      {
+        "name": "Picking",
+        "ad_name": "Kommissionierung",
+        "category": "Technical"
+      },
+      {
+        "name": "Hand scanner operation",
+        "ad_name": "Handscanner",
+        "category": "Tools"
+      },
+      {
+        "name": "Loading and unloading",
+        "ad_name": "Be- und Entladen",
+        "category": "Technical"
+      },
+      {
+        "name": "Packing",
+        "ad_name": "Verpacken",
+        "category": "Technical"
+      },
+      {
+        "name": "Shipping preparation",
+        "ad_name": "Versandvorbereitung",
+        "category": "Technical"
+      }
+    ],
+    "summary": "blue freight service, a global customs and logistics service provider, is seeking a warehouse worker (m/w/d) in Blankenfelde-Mahlow for full-time permanent employment. The role involves managing all physical material flow processes including goods receipt, loading/unloading, storage, picking, and shipping preparation using forklifts and hand scanners. A completed training in warehouse logistics and professional warehouse experience are required, with German language skills at B2 level and a forklift licence preferred."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr1uyfeEZVPgd4Titxk6",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Lagermitarbeiter (m/w/d)\",\n  \"company\": \"blue freight service\",\n  \"location\": \"Blankenfelde-Mahlow, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Customs and logistics services\",\n  \"requirements\": [\n    \"Completed training as Fachkraft für Lagerlogistik or comparable qualification\",\n    \"Professional experience in warehouse operations\",\n    \"German language skills at least B2 level\",\n    \"Execution of all physical material flow processes including goods receipt, inspection of parcel and freight shipments\",\n    \"Loading and unloading of trucks/containers and storage/retrieval using forklift trucks\",\n    \"Storage and picking using hand scanners\",\n    \"Packing, shipping preparation and shipping handling\"\n  ],\n  \"responsibilities\": [\n    \"Durchführung aller Prozesse des physischen Materialflusses (Warenannahme, Kontrolle von Paket- und Speditionssendungen)\",\n    \"Be- und Entladen von LKW / Container sowie Ein- und Auslagern mittels Flurförderfahrzeugen (Gabelstapler)\",\n    \"Einlagerung und Kommissionierung mittels Handscanner\",\n    \"Verpacken, Versandvorbereitung & Versandabwicklung\"\n  ],\n  \"nice_to_have\": [\n    \"Fahrerlaubnis für Flurförderzeuge (forklift licence)\"\n  ],\n  \"keywords\": [\n    \"Warenannahme\",\n    \"Gabelstapler\",\n    \"Flurförderfahrzeuge\",\n    \"Kommissionierung\",\n    \"Handscanner\",\n    \"Materialfluss\",\n    \"Versandabwicklung\",\n    \"Lagerlogistik\",\n    \"Be- und Entladen\"\n  ],\n  \"licences\": [\n    \"Fahrerlaubnis für Flurförderzeuge\"\n  ],\n  \"experience_years\": [\n    {\n      \"years\": 0,\n      \"area\": \"Lagerbereich\"\n    }\n  ],\n  \"language_requirements\": [\n    {\n      \"language\": \"German\",\n      \"level\": \"B2\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Goods receipt\",\n      \"ad_name\": \"Warenannahme\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Forklift operation\",\n      \"ad_name\": \"Gabelstapler\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Storage and retrieval\",\n      \"ad_name\": \"Ein- und Auslagern\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Picking\",\n      \"ad_name\": \"Kommissionierung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Hand scanner operation\",\n      \"ad_name\": \"Handscanner\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Loading and unloading\",\n      \"ad_name\": \"Be- und Entladen\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Packing\",\n      \"ad_name\": \"Verpacken\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Shipping preparation\",\n      \"ad_name\": \"Versandvorbereitung\",\n      \"category\": \"Technical\"\n    }\n  ],\n  \"summary\": \"blue freight service, a global customs and logistics service provider, is seeking a warehouse worker (m/w/d) in Blankenfelde-Mahlow for full-time permanent employment. The role involves managing all physical material flow processes including goods receipt, loading/unloading, storage, picking, and shipping preparation using forklifts and hand scanners. A completed training in warehouse logistics and professional warehouse experience are required, with German language skills at B2 level and a forklift licence preferred.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3317,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1015,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

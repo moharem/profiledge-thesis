@@ -1,0 +1,13 @@
+item_no,list,item,sentence_nos,adds_fact
+1,requirements,"Completed training as Fachkraft für Lagerlogistik or comparable qualification",19,
+2,requirements,"Professional experience in warehouse operations",20,
+3,requirements,"German language skills at least B2 level",22,
+4,requirements,"Execution of all physical material flow processes including goods receipt, inspection of parcel and freight shipments",13 14,
+5,requirements,"Loading and unloading of trucks/containers and storage/retrieval using forklift trucks",15,
+6,requirements,"Storage and picking using hand scanners",16,
+7,requirements,"Packing, shipping preparation and shipping handling",17,
+8,responsibilities,"Durchführung aller Prozesse des physischen Materialflusses (Warenannahme, Kontrolle von Paket- und Speditionssendungen)",13 14,
+9,responsibilities,"Be- und Entladen von LKW / Container sowie Ein- und Auslagern mittels Flurförderfahrzeugen (Gabelstapler)",15,
+10,responsibilities,"Einlagerung und Kommissionierung mittels Handscanner",16,
+11,responsibilities,"Verpacken, Versandvorbereitung & Versandabwicklung",17,
+12,nice_to_have,"Fahrerlaubnis für Flurförderzeuge (forklift truck operator licence)",21,

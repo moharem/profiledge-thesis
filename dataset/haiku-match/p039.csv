@@ -1,0 +1,12 @@
+item_no,list,item,sentence_nos,adds_fact
+1,requirements,"Successfully completed vocational training as Fachinformatiker with specialization in Anwendungsentwicklung or comparable technical qualification",30,
+2,requirements,"Programming knowledge in C++, C# or another object-oriented programming language",31,
+3,requirements,"Very good German language skills (minimum C1 level)",36,
+4,requirements,"Pronounced teamwork ability and communication strength",35,
+5,requirements,"Affinity for formalism",33,
+6,responsibilities,"Further development of internally used software and processes in and with Microsoft D365, Azure DevOps, Microsoft SQL Server, e.g. for automatic monitoring of vulnerabilities in software components or creation of bill of materials for hardware and software components",25,
+7,responsibilities,"Advising and supporting specialist departments in implementing cybersecure development processes",26,
+8,responsibilities,"User training on developed and further-developed software",27,
+9,responsibilities,"Support in internal assessment and remediation of security vulnerabilities in software components",28,
+10,nice_to_have,"Development experience with Microsoft D365, Azure DevOps, Microsoft SQL Server, Visual Studio and version control system Git",32,
+11,nice_to_have,"Interest in and joy in practical application of artificial intelligence",34,

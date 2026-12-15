@@ -1,0 +1,185 @@
+{
+  "id": "p068",
+  "ms": 12584,
+  "error": "",
+  "normalized": {
+    "title": "Software Engineer – R&D Orthopedic Surgery",
+    "company": "Brainlab",
+    "location": "Munich, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "54.000€ - 76.000€/Jahr",
+    "industry": "Medical device software",
+    "requirements": [
+      "Degree in Computer Science, Mathematics, Physics, Engineering, or a related field, or equivalent practical experience",
+      "Strong proficiency in C++ as primary programming language",
+      "Experience with or strong interest in system-level development (C++, C#, Rust) and modern frontend technologies (TypeScript, HTML5, React)",
+      "Experience working with continuous integration and delivery (e.g. Git, Ansible, Jenkins, or similar)",
+      "Structured, quality-focused approach to software development",
+      "Fluent English and German",
+      "Familiarity with medical device standards (IEC 62304, ISO 14971, IEC 62366)"
+    ],
+    "responsibilities": [
+      "Develop surgical applications for orthopedic use cases as part of the R&D Orthopedic Surgery team",
+      "Contribute to the full software development lifecycle, from concept to product release",
+      "Design and implement software components and services across system layers using C++, C#, Rust, and modern web technologies",
+      "Develop software for systems that support accurate and reliable surgical procedures",
+      "Contribute to robust, scalable, and maintainable system architecture in collaboration with other R&D teams",
+      "Ensure high software quality through code reviews, automated testing, and continuous integration and delivery (CI/CD)",
+      "Create and maintain documentation and verification artifacts in accordance with medical device standards",
+      "Work across multiple layers of the system, from user interfaces to core system design",
+      "Deliver software in compliance with applicable medical regulations and standards for international markets (EU, US)"
+    ],
+    "nice_to_have": [
+      "Familiarity with AI models for daily work and agents for more complex tasks"
+    ],
+    "keywords": [
+      "C++",
+      "C#",
+      "Rust",
+      "TypeScript",
+      "HTML5",
+      "React",
+      "Git",
+      "Ansible",
+      "Jenkins",
+      "CI/CD",
+      "IEC 62304",
+      "ISO 14971",
+      "IEC 62366",
+      "Medical device software",
+      "Surgical applications",
+      "Object-oriented programming",
+      "System-level development",
+      "Frontend technologies",
+      "Code reviews",
+      "Automated testing",
+      "Continuous integration",
+      "Continuous delivery"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [
+      {
+        "language": "English",
+        "level": "fluent"
+      },
+      {
+        "language": "German",
+        "level": "fluent"
+      }
+    ],
+    "skills": [
+      {
+        "name": "C++",
+        "ad_name": "C++",
+        "category": "Technical"
+      },
+      {
+        "name": "C#",
+        "ad_name": "C#",
+        "category": "Technical"
+      },
+      {
+        "name": "Rust",
+        "ad_name": "Rust",
+        "category": "Technical"
+      },
+      {
+        "name": "TypeScript",
+        "ad_name": "TypeScript",
+        "category": "Technical"
+      },
+      {
+        "name": "HTML5",
+        "ad_name": "HTML5",
+        "category": "Technical"
+      },
+      {
+        "name": "React",
+        "ad_name": "React",
+        "category": "Tools"
+      },
+      {
+        "name": "Object-oriented programming",
+        "ad_name": "object oriented programming",
+        "category": "Technical"
+      },
+      {
+        "name": "System-level development",
+        "ad_name": "system-level development",
+        "category": "Technical"
+      },
+      {
+        "name": "Git",
+        "ad_name": "Git",
+        "category": "Tools"
+      },
+      {
+        "name": "Ansible",
+        "ad_name": "Ansible",
+        "category": "Tools"
+      },
+      {
+        "name": "Jenkins",
+        "ad_name": "Jenkins",
+        "category": "Tools"
+      },
+      {
+        "name": "Continuous integration and delivery",
+        "ad_name": "continuous integration and delivery",
+        "category": "Technical"
+      },
+      {
+        "name": "Code reviews",
+        "ad_name": "code reviews",
+        "category": "Technical"
+      },
+      {
+        "name": "Automated testing",
+        "ad_name": "automated testing",
+        "category": "Technical"
+      },
+      {
+        "name": "Medical device standards",
+        "ad_name": "medical device standards",
+        "category": "Other"
+      },
+      {
+        "name": "AI models",
+        "ad_name": "AI models",
+        "category": "Technical"
+      }
+    ],
+    "summary": "Brainlab seeks a Full-Stack Software Engineer to join their R&D Orthopedic Surgery team in Munich, developing surgical applications used in hospitals worldwide. The role involves the complete software development lifecycle for medical devices, using C++, C#, Rust, and modern web technologies, with a focus on quality, compliance with medical device standards, and collaboration with multi-disciplinary teams."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr1obNmvicusD9ks9reE",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Software Engineer – R&D Orthopedic Surgery\",\n  \"company\": \"Brainlab\",\n  \"location\": \"Munich, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"54.000€ - 76.000€/Jahr\",\n  \"industry\": \"Medical device software\",\n  \"requirements\": [\n    \"Degree in Computer Science, Mathematics, Physics, Engineering, or a related field, or equivalent practical experience\",\n    \"Strong proficiency in C++ as primary programming language\",\n    \"Experience with or strong interest in system-level development (C++, C#, Rust) and modern frontend technologies (TypeScript, HTML5, React)\",\n    \"Experience working with continuous integration and delivery (e.g. Git, Ansible, Jenkins, or similar)\",\n    \"Structured, quality-focused approach to software development\",\n    \"Fluent English and German\",\n    \"Familiarity with medical device standards (IEC 62304, ISO 14971, IEC 62366)\"\n  ],\n  \"responsibilities\": [\n    \"Develop surgical applications for orthopedic use cases as part of the R&D Orthopedic Surgery team\",\n    \"Contribute to the full software development lifecycle, from concept to product release\",\n    \"Design and implement software components and services across system layers using C++, C#, Rust, and modern web technologies\",\n    \"Develop software for systems that support accurate and reliable surgical procedures\",\n    \"Contribute to robust, scalable, and maintainable system architecture in collaboration with other R&D teams\",\n    \"Ensure high software quality through code reviews, automated testing, and continuous integration and delivery (CI/CD)\",\n    \"Create and maintain documentation and verification artifacts in accordance with medical device standards\",\n    \"Work across multiple layers of the system, from user interfaces to core system design\",\n    \"Deliver software in compliance with applicable medical regulations and standards for international markets (EU, US)\"\n  ],\n  \"nice_to_have\": [\n    \"Familiarity with AI models for daily work and agents for more complex tasks\"\n  ],\n  \"keywords\": [\n    \"C++\",\n    \"C#\",\n    \"Rust\",\n    \"TypeScript\",\n    \"HTML5\",\n    \"React\",\n    \"Git\",\n    \"Ansible\",\n    \"Jenkins\",\n    \"CI/CD\",\n    \"IEC 62304\",\n    \"ISO 14971\",\n    \"IEC 62366\",\n    \"Medical device software\",\n    \"Surgical applications\",\n    \"Object-oriented programming\",\n    \"System-level development\",\n    \"Frontend technologies\",\n    \"Code reviews\",\n    \"Automated testing\",\n    \"Continuous integration\",\n    \"Continuous delivery\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [],\n  \"language_requirements\": [\n    {\n      \"language\": \"English\",\n      \"level\": \"fluent\"\n    },\n    {\n      \"language\": \"German\",\n      \"level\": \"fluent\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"C++\",\n      \"ad_name\": \"C++\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"C#\",\n      \"ad_name\": \"C#\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Rust\",\n      \"ad_name\": \"Rust\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"TypeScript\",\n      \"ad_name\": \"TypeScript\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"HTML5\",\n      \"ad_name\": \"HTML5\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"React\",\n      \"ad_name\": \"React\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Object-oriented programming\",\n      \"ad_name\": \"object oriented programming\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"System-level development\",\n      \"ad_name\": \"system-level development\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Git\",\n      \"ad_name\": \"Git\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Ansible\",\n      \"ad_name\": \"Ansible\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Jenkins\",\n      \"ad_name\": \"Jenkins\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Continuous integration and delivery\",\n      \"ad_name\": \"continuous integration and delivery\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Code reviews\",\n      \"ad_name\": \"code reviews\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Automated testing\",\n      \"ad_name\": \"automated testing\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Medical device standards\",\n      \"ad_name\": \"medical device standards\",\n      \"category\": \"Other\"\n    },\n    {\n      \"name\": \"AI models\",\n      \"ad_name\": \"AI models\",\n      \"category\": \"Technical\"\n    }\n  ],\n  \"summary\": \"Brainlab seeks a Full-Stack Software Engineer to join their R&D Orthopedic Surgery team in Munich, developing surgical applications used in hospitals worldwide. The role involves the complete software development lifecycle for medical devices, using C++, C#, Rust, and modern web technologies, with a focus on quality, compliance with medical device standards, and collaboration with multi-disciplinary teams.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4784,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1378,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

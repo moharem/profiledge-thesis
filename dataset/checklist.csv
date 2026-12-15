@@ -1,0 +1,111 @@
+row,site,language,field,search_term
+1,linkedin,de,it,Softwareentwickler Java
+2,linkedin,de,it,Systemadministrator Linux
+3,linkedin,de,it,Frontend Entwickler React
+4,linkedin,de,it,IT-Projektleiter
+5,linkedin,de,it,Datenbankadministrator
+6,linkedin,de,sales,Vertriebsmitarbeiter Außendienst
+7,linkedin,de,hr,Personalreferent
+8,linkedin,de,finance,Steuerfachangestellter
+9,linkedin,de,purchasing,Einkäufer
+10,linkedin,en,it,Backend Engineer Python
+11,linkedin,en,it,DevOps Engineer
+12,linkedin,en,it,Data Engineer
+13,linkedin,en,it,Mobile Developer iOS
+14,linkedin,en,it,QA Engineer
+15,linkedin,en,sales,Account Executive
+16,linkedin,en,marketing,Product Marketing Manager
+17,linkedin,en,logistics,Supply Chain Analyst
+18,linkedin,en,hr,HR Business Partner
+19,linkedin,en,finance,Financial Controller
+20,linkedin,en,customer-service,Customer Success Manager
+21,indeed,de,it,Fachinformatiker Anwendungsentwicklung
+22,indeed,de,it,IT-Support Mitarbeiter
+23,indeed,de,it,PHP Entwickler
+24,indeed,de,it,Netzwerkadministrator
+25,indeed,de,it,SAP Berater
+26,indeed,de,nursing,Altenpfleger
+27,indeed,de,logistics,Lagerist
+28,indeed,de,office,Kaufmann für Büromanagement
+29,indeed,de,logistics,Berufskraftfahrer
+30,indeed,de,trades,Elektroniker
+31,indeed,de,sales,Verkäufer Einzelhandel
+32,indeed,en,it,Full Stack Developer
+33,indeed,en,it,IT Support Specialist
+34,indeed,en,it,Site Reliability Engineer
+35,indeed,en,it,Machine Learning Engineer
+36,indeed,en,sales,Sales Manager
+37,indeed,en,customer-service,Back Office Specialist
+38,indeed,en,logistics,Logistics Coordinator
+39,stepstone,de,nursing,Pflegefachkraft
+40,stepstone,de,it,Backend Entwickler
+41,stepstone,de,it,IT-Sicherheitsberater
+42,stepstone,de,it,Data Analyst
+43,stepstone,de,it,Embedded Softwareentwickler
+44,stepstone,de,it,Scrum Master
+45,stepstone,de,it,Wirtschaftsinformatiker
+46,stepstone,de,logistics,Disponent Logistik
+47,stepstone,de,finance,Buchhalter
+48,stepstone,de,office,Teamassistenz
+49,stepstone,de,sales,Key Account Manager
+50,stepstone,en,it,Software Engineer
+51,stepstone,en,it,Data Scientist
+52,stepstone,en,marketing,Marketing Manager
+53,stepstone,en,construction,Project Manager Construction
+54,xing,de,it,Java Entwickler
+55,xing,de,it,IT-Administrator
+56,xing,de,it,Cloud Engineer
+57,xing,de,it,Testmanager Software
+58,xing,de,it,Business Intelligence Entwickler
+59,xing,de,sales,Vertriebsleiter
+60,xing,de,office,Assistenz der Geschäftsführung
+61,xing,de,finance,Lohnbuchhalter
+62,xing,de,sales,Marketing Referent
+63,xing,en,it,Frontend Developer
+64,xing,en,sales,Business Development Manager
+65,personio,de,it,Werkstudent Softwareentwicklung
+66,personio,de,it,IT-Systemadministrator
+67,personio,de,it,Webentwickler
+68,personio,de,healthcare,Medizinische Fachangestellte
+69,personio,de,customer-service,Kundenberater
+70,personio,de,office,Bürokaufmann
+71,personio,de,logistics,Lagermitarbeiter
+72,greenhouse,en,it,Senior Backend Engineer
+73,greenhouse,en,it,Platform Engineer
+74,greenhouse,en,it,Frontend Engineer TypeScript
+75,greenhouse,en,it,Security Engineer
+76,greenhouse,en,it,Analytics Engineer
+77,greenhouse,en,sales,Sales Development Representative
+78,greenhouse,en,hr,Recruiter
+79,greenhouse,en,sales,Operations Manager
+80,greenhouse,en,marketing,Content Marketing Manager
+81,lever,en,it,Software Engineer Go
+82,lever,en,it,Infrastructure Engineer
+83,lever,en,it,Android Developer
+84,lever,en,sales,Account Manager
+85,lever,en,hr,People Operations Specialist
+86,lever,en,customer-service,Customer Support Specialist
+87,lever,en,finance,Finance Manager
+88,ashby,en,it,Product Engineer
+89,ashby,en,it,AI Engineer
+90,ashby,en,it,Staff Software Engineer
+91,ashby,en,it,Data Platform Engineer
+92,ashby,en,sales,Head of Sales
+93,ashby,en,hr,Talent Acquisition Partner
+94,ashby,en,design,Product Designer
+95,synmatch,en,it,Backend Developer
+96,synmatch,en,sales,Business Development Representative
+97,company-site,de,it,IT-Koordinator
+98,company-site,de,it,Anwendungsbetreuer
+99,company-site,de,it,Informatiker
+100,company-site,de,it,Softwaretester
+101,company-site,de,nursing,Gesundheits- und Krankenpfleger
+102,company-site,de,office,Industriekaufmann
+103,company-site,de,office,Sachbearbeiter Verwaltung
+104,company-site,de,logistics,Fachkraft für Lagerlogistik
+105,company-site,en,it,Software Developer
+106,company-site,en,it,IT Service Desk Analyst
+107,company-site,en,logistics,Warehouse Associate
+108,company-site,en,nursing,Registered Nurse
+109,company-site,en,office,Executive Assistant
+110,company-site,en,sales,Sales Representative

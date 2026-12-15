@@ -1,0 +1,12 @@
+item_no,list,item,sentence_nos,adds_fact
+1,requirements,"Completed degree in computer science or equivalent",46,
+2,requirements,"Professional experience in software development, ideally in embedded systems",47,
+3,requirements,"Programming and design knowledge in an object-oriented programming language such as C++",48,
+4,requirements,"Good English language skills in speaking and writing",49,
+5,requirements,"Team capability and structured, solution-oriented working approach",50,
+6,requirements,"Willingness to travel",51,
+7,responsibilities,"Development and implementation of control logic for remote-controlled effectors and modern turret systems",40,
+8,responsibilities,"Programming of software components for embedded systems - from development to system testing",41,
+9,responsibilities,"Documentation of developed software solutions according to current standards",42,
+10,responsibilities,"Integration of software into complex subsystems and support for overall system integration",43,
+11,responsibilities,"Accompaniment of system-level verification and commissioning on real target hardware",44,

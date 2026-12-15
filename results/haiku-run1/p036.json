@@ -1,0 +1,220 @@
+{
+  "id": "p036",
+  "ms": 18398,
+  "error": "",
+  "normalized": {
+    "title": "HR Business Partner",
+    "company": "TDCX",
+    "location": "Lisbon, Portugal",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Business process outsourcing",
+    "requirements": [
+      "Diploma, Advanced/Higher/Graduate Diploma, Bachelor's Degree, Post Graduate Diploma, Professional Degree, or Master's Degree in Human Resources or Social Sciences",
+      "5 years of working experience in the related field",
+      "Solid understanding of Portuguese Labor Law (Código do Trabalho), social security regulations, ACT (Autoridade para as Condições do Trabalho) inspection requirements, and statutory settlement calculations",
+      "Proven track record in managing disciplinary proceedings (processos disciplinares) and contract termination negotiations",
+      "Experience managing sick leave compliance (CIT), probation management, and telework regulations",
+      "Strong organization and planning skills with ability to manage multiple priorities simultaneously",
+      "Robust sense of accountability, sound judgment, and dependability",
+      "Excellent computer skills with proficiency in Microsoft Suite (Word, Outlook, PowerPoint, Excel)",
+      "English and Portuguese required at professional business level",
+      "Oversee lifecycle of all Portuguese employment contracts and employee changes in strict adherence to Portuguese Labor Code",
+      "Ensure compliant administration of mandatory Portuguese statutory benefit structures including 14th-month pay, meal allowances, and annual leave tracking",
+      "Manage probation period tracking, notifications, and terminations according to Article 114 CT timelines",
+      "Participate in employee relations matters, workplace grievances, and performance management",
+      "Contribute to legally compliant disciplinary procedures including drafting Notes of Charges and managing defense periods",
+      "Manage contract terminations across all legal grounds minimizing legal exposure",
+      "Oversee absence tracking and compliance with accurate classification of justified vs. unjustified absences",
+      "Enforce internal attendance, punctuality, and absence notification policies",
+      "Develop, update, and implement internal company regulations in compliance with local labor legislation and occupational health and safety standards",
+      "Support onboarding to offboarding processes including benefits administration, contracts, addendums, leaves and administrative documents"
+    ],
+    "responsibilities": [
+      "Serve as subject-matter expert on Portuguese Labor Law (Código do Trabalho) and align business objectives with employees and management in designated business units",
+      "Oversee lifecycle of all Portuguese employment contracts and employee changes in strict adherence to Portuguese Labor Code",
+      "Ensure compliant administration of mandatory Portuguese statutory benefit structures, including 14th-month pay, meal allowances, and annual leave tracking",
+      "Manage probation period tracking, notifications, and terminations according to Article 114 CT timelines and requirements",
+      "Participate in employee relations matters, workplace grievances, and performance management",
+      "Contribute to legally compliant disciplinary procedures, including drafting Notes of Charges, managing defense periods, and executing final decisions",
+      "Manage contract terminations across all legal grounds (mutual agreements, redundancies, just cause dismissals) minimizing legal exposure and ensuring proper settlement calculations",
+      "Oversee absence tracking and compliance, ensuring accurate classification of justified vs. unjustified absences, medical leave certificates, and statutory leave entitlements",
+      "Enforce internal attendance, punctuality, and absence notification policies in alignment with Portuguese statutory reporting standards",
+      "Develop, update, and implement internal company regulations in full compliance with local labor legislation and occupational health and safety standards",
+      "Support onboarding up to offboarding processes, including benefits administration, contracts, addendums, all types of leaves and administrative documents, keeping accurate HRIS records"
+    ],
+    "nice_to_have": [],
+    "keywords": [
+      "Portuguese Labor Law",
+      "Código do Trabalho",
+      "Employment contracts",
+      "Statutory benefits",
+      "14th-month pay",
+      "Meal allowances",
+      "Probation management",
+      "Disciplinary procedures",
+      "Contract termination",
+      "Absence management",
+      "Medical leave certificates",
+      "CIT",
+      "Telework regulations",
+      "Internal company regulations",
+      "Occupational health and safety",
+      "SST",
+      "HRIS",
+      "Employee relations",
+      "Performance management",
+      "Settlement calculations",
+      "ACT inspection requirements",
+      "Microsoft Word",
+      "Microsoft Outlook",
+      "Microsoft PowerPoint",
+      "Microsoft Excel"
+    ],
+    "licences": [],
+    "experience_years": [
+      {
+        "years": 5,
+        "area": "Human Resources"
+      }
+    ],
+    "language_requirements": [
+      {
+        "language": "Portuguese",
+        "level": "professional business level"
+      },
+      {
+        "language": "English",
+        "level": "professional business level"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Portuguese Labor Law",
+        "ad_name": "Portuguese Labor Law",
+        "category": "Technical"
+      },
+      {
+        "name": "Employment contract management",
+        "ad_name": "Oversee the lifecycle of all Portuguese employment contracts",
+        "category": "Technical"
+      },
+      {
+        "name": "Statutory benefits administration",
+        "ad_name": "Compliant administration of mandatory Portuguese statutory benefit structures",
+        "category": "Technical"
+      },
+      {
+        "name": "Probation management",
+        "ad_name": "Probation period tracking",
+        "category": "Technical"
+      },
+      {
+        "name": "Disciplinary procedures",
+        "ad_name": "Disciplinary procedures",
+        "category": "Technical"
+      },
+      {
+        "name": "Contract termination",
+        "ad_name": "Contract terminations",
+        "category": "Technical"
+      },
+      {
+        "name": "Absence management",
+        "ad_name": "Absence tracking and compliance",
+        "category": "Technical"
+      },
+      {
+        "name": "Employee relations",
+        "ad_name": "Employee relations matters",
+        "category": "Technical"
+      },
+      {
+        "name": "Performance management",
+        "ad_name": "Performance management",
+        "category": "Technical"
+      },
+      {
+        "name": "Internal regulations development",
+        "ad_name": "Internal company regulations",
+        "category": "Technical"
+      },
+      {
+        "name": "HRIS",
+        "ad_name": "HRIS records",
+        "category": "Tools"
+      },
+      {
+        "name": "Microsoft Word",
+        "ad_name": "Word",
+        "category": "Tools"
+      },
+      {
+        "name": "Microsoft Outlook",
+        "ad_name": "Outlook",
+        "category": "Tools"
+      },
+      {
+        "name": "Microsoft PowerPoint",
+        "ad_name": "PowerPoint",
+        "category": "Tools"
+      },
+      {
+        "name": "Microsoft Excel",
+        "ad_name": "Excel",
+        "category": "Tools"
+      },
+      {
+        "name": "Organization and planning",
+        "ad_name": "Strong organization and planning skills",
+        "category": "Soft"
+      },
+      {
+        "name": "Multi-priority management",
+        "ad_name": "Ability to manage multiple priorities simultaneously",
+        "category": "Soft"
+      },
+      {
+        "name": "Judgment and decision-making",
+        "ad_name": "Sound judgment",
+        "category": "Soft"
+      },
+      {
+        "name": "Accountability",
+        "ad_name": "Sense of accountability",
+        "category": "Soft"
+      }
+    ],
+    "summary": "TDCX is seeking an HR Business Partner for their Lisbon office to serve as a subject-matter expert on Portuguese Labor Law and manage all aspects of employment compliance, including contract lifecycle, statutory benefits, disciplinary procedures, and absence management. The role requires 5 years of HR experience and deep knowledge of Portuguese labor regulations, with responsibility for ensuring all talent management and employee relations initiatives comply with local statutory requirements."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSwh67AkfiVDP6cRa3cT",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"HR Business Partner\",\n  \"company\": \"TDCX\",\n  \"location\": \"Lisbon, Portugal\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Business process outsourcing\",\n  \"requirements\": [\n    \"Diploma, Advanced/Higher/Graduate Diploma, Bachelor's Degree, Post Graduate Diploma, Professional Degree, or Master's Degree in Human Resources or Social Sciences\",\n    \"5 years of working experience in the related field\",\n    \"Solid understanding of Portuguese Labor Law (Código do Trabalho), social security regulations, ACT (Autoridade para as Condições do Trabalho) inspection requirements, and statutory settlement calculations\",\n    \"Proven track record in managing disciplinary proceedings (processos disciplinares) and contract termination negotiations\",\n    \"Experience managing sick leave compliance (CIT), probation management, and telework regulations\",\n    \"Strong organization and planning skills with ability to manage multiple priorities simultaneously\",\n    \"Robust sense of accountability, sound judgment, and dependability\",\n    \"Excellent computer skills with proficiency in Microsoft Suite (Word, Outlook, PowerPoint, Excel)\",\n    \"English and Portuguese required at professional business level\",\n    \"Oversee lifecycle of all Portuguese employment contracts and employee changes in strict adherence to Portuguese Labor Code\",\n    \"Ensure compliant administration of mandatory Portuguese statutory benefit structures including 14th-month pay, meal allowances, and annual leave tracking\",\n    \"Manage probation period tracking, notifications, and terminations according to Article 114 CT timelines\",\n    \"Participate in employee relations matters, workplace grievances, and performance management\",\n    \"Contribute to legally compliant disciplinary procedures including drafting Notes of Charges and managing defense periods\",\n    \"Manage contract terminations across all legal grounds minimizing legal exposure\",\n    \"Oversee absence tracking and compliance with accurate classification of justified vs. unjustified absences\",\n    \"Enforce internal attendance, punctuality, and absence notification policies\",\n    \"Develop, update, and implement internal company regulations in compliance with local labor legislation and occupational health and safety standards\",\n    \"Support onboarding to offboarding processes including benefits administration, contracts, addendums, leaves and administrative documents\"\n  ],\n  \"responsibilities\": [\n    \"Serve as subject-matter expert on Portuguese Labor Law (Código do Trabalho) and align business objectives with employees and management in designated business units\",\n    \"Oversee lifecycle of all Portuguese employment contracts and employee changes in strict adherence to Portuguese Labor Code\",\n    \"Ensure compliant administration of mandatory Portuguese statutory benefit structures, including 14th-month pay, meal allowances, and annual leave tracking\",\n    \"Manage probation period tracking, notifications, and terminations according to Article 114 CT timelines and requirements\",\n    \"Participate in employee relations matters, workplace grievances, and performance management\",\n    \"Contribute to legally compliant disciplinary procedures, including drafting Notes of Charges, managing defense periods, and executing final decisions\",\n    \"Manage contract terminations across all legal grounds (mutual agreements, redundancies, just cause dismissals) minimizing legal exposure and ensuring proper settlement calculations\",\n    \"Oversee absence tracking and compliance, ensuring accurate classification of justified vs. unjustified absences, medical leave certificates, and statutory leave entitlements\",\n    \"Enforce internal attendance, punctuality, and absence notification policies in alignment with Portuguese statutory reporting standards\",\n    \"Develop, update, and implement internal company regulations in full compliance with local labor legislation and occupational health and safety standards\",\n    \"Support onboarding up to offboarding processes, including benefits administration, contracts, addendums, all types of leaves and administrative documents, keeping accurate HRIS records\"\n  ],\n  \"nice_to_have\": [],\n  \"keywords\": [\n    \"Portuguese Labor Law\",\n    \"Código do Trabalho\",\n    \"Employment contracts\",\n    \"Statutory benefits\",\n    \"14th-month pay\",\n    \"Meal allowances\",\n    \"Probation management\",\n    \"Disciplinary procedures\",\n    \"Contract termination\",\n    \"Absence management\",\n    \"Medical leave certificates\",\n    \"CIT\",\n    \"Telework regulations\",\n    \"Internal company regulations\",\n    \"Occupational health and safety\",\n    \"SST\",\n    \"HRIS\",\n    \"Employee relations\",\n    \"Performance management\",\n    \"Settlement calculations\",\n    \"ACT inspection requirements\",\n    \"Microsoft Word\",\n    \"Microsoft Outlook\",\n    \"Microsoft PowerPoint\",\n    \"Microsoft Excel\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 5,\n      \"area\": \"Human Resources\"\n    }\n  ],\n  \"language_requirements\": [\n    {\n      \"language\": \"Portuguese\",\n      \"level\": \"professional business level\"\n    },\n    {\n      \"language\": \"English\",\n      \"level\": \"professional business level\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Portuguese Labor Law\",\n      \"ad_name\": \"Portuguese Labor Law\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Employment contract management\",\n      \"ad_name\": \"Oversee the lifecycle of all Portuguese employment contracts\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Statutory benefits administration\",\n      \"ad_name\": \"Compliant administration of mandatory Portuguese statutory benefit structures\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Probation management\",\n      \"ad_name\": \"Probation period tracking\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Disciplinary procedures\",\n      \"ad_name\": \"Disciplinary procedures\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Contract termination\",\n      \"ad_name\": \"Contract terminations\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Absence management\",\n      \"ad_name\": \"Absence tracking and compliance\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Employee relations\",\n      \"ad_name\": \"Employee relations matters\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Performance management\",\n      \"ad_name\": \"Performance management\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Internal regulations development\",\n      \"ad_name\": \"Internal company regulations\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"HRIS\",\n      \"ad_name\": \"HRIS records\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Microsoft Word\",\n      \"ad_name\": \"Word\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Microsoft Outlook\",\n      \"ad_name\": \"Outlook\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Microsoft PowerPoint\",\n      \"ad_name\": \"PowerPoint\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Microsoft Excel\",\n      \"ad_name\": \"Excel\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Organization and planning\",\n      \"ad_name\": \"Strong organization and planning skills\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Multi-priority management\",\n      \"ad_name\": \"Ability to manage multiple priorities simultaneously\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Judgment and decision-making\",\n      \"ad_name\": \"Sound judgment\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Accountability\",\n      \"ad_name\": \"Sense of accountability\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"TDCX is seeking an HR Business Partner for their Lisbon office to serve as a subject-matter expert on Portuguese Labor Law and manage all aspects of employment compliance, including contract lifecycle, statutory benefits, disciplinary procedures, and absence management. The role requires 5 years of HR experience and deep knowledge of Portuguese labor regulations, with responsibility for ensuring all talent management and employee relations initiatives comply with local statutory requirements.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 10407,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1976,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

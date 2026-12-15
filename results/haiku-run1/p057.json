@@ -1,0 +1,107 @@
+{
+  "id": "p057",
+  "ms": 8264,
+  "error": "",
+  "normalized": {
+    "title": "Pflegefachkraft in Vollzeit",
+    "company": "newcare Holding GmbH",
+    "location": "Bedburg-Hau, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Healthcare",
+    "requirements": [
+      "Completed three-year vocational training in geriatric care or health and nursing care, or comparable nursing qualification",
+      "Experience in inpatient elderly care",
+      "Ability to fulfill resident wishes and provide compassionate care",
+      "Commitment to resident wellbeing",
+      "Basic computer skills (ability to turn a PC on and off)",
+      "Good interpersonal fit with the team"
+    ],
+    "responsibilities": [
+      "Provide care for residents in an inpatient elderly care setting",
+      "Fulfill resident wishes and create positive moments (newcare Glücksmomenten)",
+      "Maintain professional standards while prioritizing resident wellbeing",
+      "Contribute to a positive and empathetic work environment"
+    ],
+    "nice_to_have": [
+      "Openness to innovative and bold ideas in care delivery"
+    ],
+    "keywords": [
+      "Altenpflege",
+      "Gesundheits- und Krankenpflege",
+      "stationäre Pflege",
+      "Bewohnerbetreuung",
+      "Pflegefachkraft",
+      "Empathie",
+      "Patientenpflege"
+    ],
+    "licences": [
+      "Abgeschlossene Berufsausbildung in Alten- oder Gesundheits- und Krankenpflege oder vergleichbare Pflegeausbildung"
+    ],
+    "experience_years": [],
+    "language_requirements": [],
+    "skills": [
+      {
+        "name": "Elderly care",
+        "ad_name": "Altenpflege",
+        "category": "Technical"
+      },
+      {
+        "name": "Health and nursing care",
+        "ad_name": "Gesundheits- und Krankenpflege",
+        "category": "Technical"
+      },
+      {
+        "name": "Inpatient care",
+        "ad_name": "stationäre Altenpflege",
+        "category": "Technical"
+      },
+      {
+        "name": "Patient care",
+        "ad_name": "Bewohnerbetreuung",
+        "category": "Technical"
+      },
+      {
+        "name": "Compassionate care",
+        "ad_name": "Empathie",
+        "category": "Soft"
+      },
+      {
+        "name": "Basic computer skills",
+        "ad_name": "PC-Kenntnisse",
+        "category": "Tools"
+      }
+    ],
+    "summary": "newcare Holding GmbH, a healthcare provider with 2,800 employees and 40 locations, seeks a full-time Pflegefachkraft (nursing professional) for inpatient elderly care in Bedburg-Hau. The role involves providing compassionate care to residents, fulfilling their wishes, and contributing to a positive, innovative work environment that prioritizes employee wellbeing and work-life balance."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSwrCsiJVYGkmUeLPzp4",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Pflegefachkraft in Vollzeit (m/w/d)\",\n  \"company\": \"newcare Holding GmbH\",\n  \"location\": \"Bedburg-Hau, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Healthcare\",\n  \"requirements\": [\n    \"Completed three-year vocational training in geriatric care or health and nursing care, or comparable nursing qualification\",\n    \"Experience in inpatient elderly care\",\n    \"Ability to fulfill resident wishes and provide compassionate care\",\n    \"Commitment to resident wellbeing\",\n    \"Basic computer skills (ability to turn a PC on and off)\",\n    \"Good interpersonal fit with the team\"\n  ],\n  \"responsibilities\": [\n    \"Provide care for residents in an inpatient elderly care setting\",\n    \"Fulfill resident wishes and create positive moments (newcare Glücksmomenten)\",\n    \"Maintain professional standards while prioritizing resident wellbeing\",\n    \"Contribute to a positive and empathetic work environment\"\n  ],\n  \"nice_to_have\": [\n    \"Openness to innovative and bold ideas in care delivery\"\n  ],\n  \"keywords\": [\n    \"Altenpflege\",\n    \"Gesundheits- und Krankenpflege\",\n    \"stationäre Pflege\",\n    \"Bewohnerbetreuung\",\n    \"Pflegefachkraft\",\n    \"Empathie\",\n    \"Patientenpflege\"\n  ],\n  \"licences\": [\n    \"Abgeschlossene Berufsausbildung in Alten- oder Gesundheits- und Krankenpflege oder vergleichbare Pflegeausbildung\"\n  ],\n  \"experience_years\": [\n    {\n      \"years\": 0,\n      \"area\": \"stationäre Altenpflege\"\n    }\n  ],\n  \"language_requirements\": [],\n  \"skills\": [\n    {\n      \"name\": \"Elderly care\",\n      \"ad_name\": \"Altenpflege\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Health and nursing care\",\n      \"ad_name\": \"Gesundheits- und Krankenpflege\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Inpatient care\",\n      \"ad_name\": \"stationäre Altenpflege\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Patient care\",\n      \"ad_name\": \"Bewohnerbetreuung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Compassionate care\",\n      \"ad_name\": \"Empathie\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Basic computer skills\",\n      \"ad_name\": \"PC-Kenntnisse\",\n      \"category\": \"Tools\"\n    }\n  ],\n  \"summary\": \"newcare Holding GmbH, a healthcare provider with 2,800 employees and 40 locations, seeks a full-time Pflegefachkraft (nursing professional) for inpatient elderly care in Bedburg-Hau. The role involves providing compassionate care to residents, fulfilling their wishes, and contributing to a positive, innovative work environment that prioritizes employee wellbeing and work-life balance.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4637,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 847,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

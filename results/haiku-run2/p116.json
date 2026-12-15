@@ -1,0 +1,153 @@
+{
+  "id": "p116",
+  "ms": 8717,
+  "error": "",
+  "normalized": {
+    "title": "Anwendungsbetreuer – Schwerpunkt Systemintegration",
+    "company": "valantic",
+    "location": "Magdeburg, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Capital markets software",
+    "requirements": [
+      "Degree in Computer Science, Business Informatics, or comparable technical training such as Fachinformatiker/in or equivalent experience",
+      "Good general IT knowledge",
+      "Knowledge of Java applications, C++, or Linux",
+      "Experience with databases such as MySQL or Oracle",
+      "Analytical and solution-oriented thinking and engagement",
+      "Customer-oriented communication behavior, sense of responsibility, and high team orientation",
+      "Good German and English language skills in speaking and writing, minimum B2 level",
+      "Participation in shift model to cover internationally active customers (especially North America)",
+      "On-call duty and weekend/holiday work with appropriate compensation"
+    ],
+    "responsibilities": [
+      "Participation in integration, commissioning, and support of software systems",
+      "Support in projects and contribution to ensuring applicable quality and security standards",
+      "Recording customer requests and offering efficient solution options",
+      "Technical support during acquisition and planning phases",
+      "Work in shift model to cover internationally active customers, especially North America",
+      "On-call duty and weekend/holiday work availability"
+    ],
+    "nice_to_have": [
+      "Assertiveness, resilience, and self-confidence",
+      "Pronounced communication skills, performance readiness, and initiative",
+      "MS SQL database knowledge",
+      "Ideally first practical experience"
+    ],
+    "keywords": [
+      "Java",
+      "C++",
+      "Linux",
+      "MySQL",
+      "Oracle",
+      "MS SQL",
+      "Databases",
+      "System integration",
+      "Second Level Support",
+      "Capital markets software",
+      "Customer support",
+      "Shift work",
+      "On-call duty"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [
+      {
+        "language": "German",
+        "level": "B2"
+      },
+      {
+        "language": "English",
+        "level": "B2"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Java",
+        "ad_name": "Java-Applikationen",
+        "category": "Technical"
+      },
+      {
+        "name": "C++",
+        "ad_name": "C++",
+        "category": "Technical"
+      },
+      {
+        "name": "Linux",
+        "ad_name": "Linux",
+        "category": "Technical"
+      },
+      {
+        "name": "MySQL",
+        "ad_name": "MySQL",
+        "category": "Tools"
+      },
+      {
+        "name": "Oracle",
+        "ad_name": "Oracle",
+        "category": "Tools"
+      },
+      {
+        "name": "MS SQL",
+        "ad_name": "MS SQL",
+        "category": "Tools"
+      },
+      {
+        "name": "Database administration",
+        "ad_name": "Datenbanken",
+        "category": "Technical"
+      },
+      {
+        "name": "System integration",
+        "ad_name": "Systemintegration",
+        "category": "Technical"
+      },
+      {
+        "name": "Customer support",
+        "ad_name": "Kundensupport",
+        "category": "Soft"
+      },
+      {
+        "name": "Problem solving",
+        "ad_name": "lösungsorientiertes Denken",
+        "category": "Soft"
+      },
+      {
+        "name": "Communication",
+        "ad_name": "Kommunikationsfähigkeit",
+        "category": "Soft"
+      }
+    ],
+    "summary": "As an Application Support Engineer specializing in System Integration, you will be part of the Second Level Helpdesk ensuring reliable operation of capital markets software for international customers. The role involves system integration, customer support, technical troubleshooting, and shift-based work covering North American time zones."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr29rBpfnSDhPjtYyuzm",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Anwendungsbetreuer – Schwerpunkt Systemintegration\",\n  \"company\": \"valantic\",\n  \"location\": \"Magdeburg, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Capital markets software\",\n  \"requirements\": [\n    \"Degree in Computer Science, Business Informatics, or comparable technical training such as Fachinformatiker/in or equivalent experience\",\n    \"Good general IT knowledge\",\n    \"Knowledge of Java applications, C++, or Linux\",\n    \"Experience with databases such as MySQL or Oracle\",\n    \"Analytical and solution-oriented thinking and engagement\",\n    \"Customer-oriented communication behavior, sense of responsibility, and high team orientation\",\n    \"Good German and English language skills in speaking and writing, minimum B2 level\",\n    \"Participation in shift model to cover internationally active customers (especially North America)\",\n    \"On-call duty and weekend/holiday work with appropriate compensation\"\n  ],\n  \"responsibilities\": [\n    \"Participation in integration, commissioning, and support of software systems\",\n    \"Support in projects and contribution to ensuring applicable quality and security standards\",\n    \"Recording customer requests and offering efficient solution options\",\n    \"Technical support during acquisition and planning phases\",\n    \"Work in shift model to cover internationally active customers, especially North America\",\n    \"On-call duty and weekend/holiday work availability\"\n  ],\n  \"nice_to_have\": [\n    \"Assertiveness, resilience, and self-confidence\",\n    \"Pronounced communication skills, performance readiness, and initiative\",\n    \"MS SQL database knowledge\",\n    \"Ideally first practical experience\"\n  ],\n  \"keywords\": [\n    \"Java\",\n    \"C++\",\n    \"Linux\",\n    \"MySQL\",\n    \"Oracle\",\n    \"MS SQL\",\n    \"Databases\",\n    \"System integration\",\n    \"Second Level Support\",\n    \"Capital markets software\",\n    \"Customer support\",\n    \"Shift work\",\n    \"On-call duty\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [],\n  \"language_requirements\": [\n    {\n      \"language\": \"German\",\n      \"level\": \"B2\"\n    },\n    {\n      \"language\": \"English\",\n      \"level\": \"B2\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Java\",\n      \"ad_name\": \"Java-Applikationen\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"C++\",\n      \"ad_name\": \"C++\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Linux\",\n      \"ad_name\": \"Linux\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"MySQL\",\n      \"ad_name\": \"MySQL\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Oracle\",\n      \"ad_name\": \"Oracle\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"MS SQL\",\n      \"ad_name\": \"MS SQL\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Database administration\",\n      \"ad_name\": \"Datenbanken\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"System integration\",\n      \"ad_name\": \"Systemintegration\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Customer support\",\n      \"ad_name\": \"Kundensupport\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Problem solving\",\n      \"ad_name\": \"lösungsorientiertes Denken\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Communication\",\n      \"ad_name\": \"Kommunikationsfähigkeit\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"As an Application Support Engineer specializing in System Integration, you will be part of the Second Level Helpdesk ensuring reliable operation of capital markets software for international customers. The role involves system integration, customer support, technical troubleshooting, and shift-based work covering North American time zones.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3446,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1034,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

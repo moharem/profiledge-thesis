@@ -1,0 +1,127 @@
+{
+  "id": "p033",
+  "ms": 8003,
+  "error": "",
+  "normalized": {
+    "title": "Account Executive",
+    "company": "Spott",
+    "location": "Leuven, Belgium",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Recruitment software",
+    "requirements": [
+      "3–10 years in sales or business development in SaaS or recruitment",
+      "Strong network or background in recruitment (tech)",
+      "Track record of exceeding quota and maintaining high close rates",
+      "High energy, strong ownership and relentless drive to win"
+    ],
+    "responsibilities": [
+      "Generate pipeline and close deals across remote and in-person channels",
+      "Represent Spott at industry events, hosting meetings, webinars and live sales conversations",
+      "Refine sales process, tooling and operating cadence with a founder to sell faster and execute better",
+      "Bring customer feedback to the product team to keep improving Spott"
+    ],
+    "nice_to_have": [],
+    "keywords": [
+      "SaaS sales",
+      "Business development",
+      "Recruitment industry",
+      "Sales pipeline",
+      "Deal closing",
+      "Quota management",
+      "ATS/CRM",
+      "Full-cycle sales"
+    ],
+    "licences": [],
+    "experience_years": [
+      {
+        "years": 3,
+        "area": "sales or business development in SaaS or recruitment"
+      }
+    ],
+    "language_requirements": [],
+    "skills": [
+      {
+        "name": "Sales",
+        "ad_name": "sales",
+        "category": "Technical"
+      },
+      {
+        "name": "Business development",
+        "ad_name": "business development",
+        "category": "Technical"
+      },
+      {
+        "name": "SaaS sales",
+        "ad_name": "SaaS",
+        "category": "Technical"
+      },
+      {
+        "name": "Recruitment knowledge",
+        "ad_name": "recruitment",
+        "category": "Other"
+      },
+      {
+        "name": "Pipeline generation",
+        "ad_name": "pipeline",
+        "category": "Technical"
+      },
+      {
+        "name": "Deal closing",
+        "ad_name": "closing",
+        "category": "Technical"
+      },
+      {
+        "name": "Needs discovery",
+        "ad_name": "uncovering needs",
+        "category": "Technical"
+      },
+      {
+        "name": "Objection handling",
+        "ad_name": "handling objections",
+        "category": "Technical"
+      },
+      {
+        "name": "Stakeholder management",
+        "ad_name": "stakeholder management",
+        "category": "Soft"
+      },
+      {
+        "name": "Networking",
+        "ad_name": "network",
+        "category": "Soft"
+      }
+    ],
+    "summary": "Spott, an AI-native recruitment platform, is seeking an Account Executive to own the full sales motion in their market. The role involves generating pipeline, closing deals, representing the company at industry events, and collaborating with founders to refine sales processes. The ideal candidate has 3–10 years of SaaS or recruitment sales experience with a strong track record of exceeding quotas."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr1ZpZeWFE3jtz11fj6M",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Account Executive\",\n  \"company\": \"Spott\",\n  \"location\": \"Leuven, Belgium\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Recruitment software\",\n  \"requirements\": [\n    \"3–10 years in sales or business development in SaaS or recruitment\",\n    \"Strong network or background in recruitment (tech)\",\n    \"Track record of exceeding quota and maintaining high close rates\",\n    \"High energy, strong ownership and relentless drive to win\"\n  ],\n  \"responsibilities\": [\n    \"Generate pipeline and close deals across remote and in-person channels\",\n    \"Represent Spott at industry events, hosting meetings, webinars and live sales conversations\",\n    \"Refine sales process, tooling and operating cadence with a founder to sell faster and execute better\",\n    \"Bring customer feedback to the product team to keep improving Spott\"\n  ],\n  \"nice_to_have\": [],\n  \"keywords\": [\n    \"SaaS sales\",\n    \"Business development\",\n    \"Recruitment industry\",\n    \"Sales pipeline\",\n    \"Deal closing\",\n    \"Quota management\",\n    \"ATS/CRM\",\n    \"Full-cycle sales\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 3,\n      \"area\": \"sales or business development in SaaS or recruitment\"\n    }\n  ],\n  \"language_requirements\": [],\n  \"skills\": [\n    {\n      \"name\": \"Sales\",\n      \"ad_name\": \"sales\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Business development\",\n      \"ad_name\": \"business development\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"SaaS sales\",\n      \"ad_name\": \"SaaS\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Recruitment knowledge\",\n      \"ad_name\": \"recruitment\",\n      \"category\": \"Other\"\n    },\n    {\n      \"name\": \"Pipeline generation\",\n      \"ad_name\": \"pipeline\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Deal closing\",\n      \"ad_name\": \"closing\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Needs discovery\",\n      \"ad_name\": \"uncovering needs\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Objection handling\",\n      \"ad_name\": \"handling objections\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Stakeholder management\",\n      \"ad_name\": \"stakeholder management\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Networking\",\n      \"ad_name\": \"network\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"Spott, an AI-native recruitment platform, is seeking an Account Executive to own the full sales motion in their market. The role involves generating pipeline, closing deals, representing the company at industry events, and collaborating with founders to refine sales processes. The ideal candidate has 3–10 years of SaaS or recruitment sales experience with a strong track record of exceeding quotas.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4336,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 815,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

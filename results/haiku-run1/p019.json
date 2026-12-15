@@ -1,0 +1,192 @@
+{
+  "id": "p019",
+  "ms": 11791,
+  "error": "",
+  "normalized": {
+    "title": "Java Fullstack Entwickler/in",
+    "company": "Gai Netconsult GmbH",
+    "location": "Berlin, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "IT consulting and software development",
+    "requirements": [
+      "Very good knowledge of Java EE / Jakarta EE",
+      "Experience with JSF",
+      "Practical experience in frontend development",
+      "Knowledge of ORM and relational databases",
+      "Secure working with Git",
+      "Minimum 3 years of professional experience in a comparable development environment",
+      "Completed degree in IT or comparable qualification"
+    ],
+    "responsibilities": [
+      "Further develop and maintain software products and specialized applications",
+      "Develop existing Java-EE-/Jakarta-EE applications",
+      "Work on both backend and web-based frontends",
+      "Translate technical requirements into technical solutions",
+      "Contribute experience and ideas to the technical development of applications",
+      "Work with your team on stable and long-term maintainable software solutions"
+    ],
+    "nice_to_have": [
+      "Experience with AI technologies in the software development environment"
+    ],
+    "keywords": [
+      "Java EE",
+      "Jakarta EE",
+      "JSF",
+      "PrimeFaces",
+      "Hibernate",
+      "ORM",
+      "Oracle",
+      "WildFly",
+      "JBoss",
+      "Maven",
+      "Liquibase",
+      "Docker",
+      "Kubernetes",
+      "Bitbucket",
+      "Jira",
+      "Confluence",
+      "Git",
+      "Relational databases",
+      "Frontend development",
+      "Business process optimization",
+      "Digital transformation"
+    ],
+    "licences": [],
+    "experience_years": [
+      {
+        "years": 3,
+        "area": "Softwareentwicklung"
+      }
+    ],
+    "language_requirements": [],
+    "skills": [
+      {
+        "name": "Java EE",
+        "ad_name": "Java EE / Jakarta EE",
+        "category": "Technical"
+      },
+      {
+        "name": "Jakarta EE",
+        "ad_name": "Java EE / Jakarta EE",
+        "category": "Technical"
+      },
+      {
+        "name": "JSF",
+        "ad_name": "JSF",
+        "category": "Technical"
+      },
+      {
+        "name": "Frontend development",
+        "ad_name": "Frontendentwicklung",
+        "category": "Technical"
+      },
+      {
+        "name": "ORM",
+        "ad_name": "ORM",
+        "category": "Technical"
+      },
+      {
+        "name": "Relational databases",
+        "ad_name": "relationalen Datenbanken",
+        "category": "Technical"
+      },
+      {
+        "name": "Git",
+        "ad_name": "Git",
+        "category": "Tools"
+      },
+      {
+        "name": "PrimeFaces",
+        "ad_name": "PrimeFaces",
+        "category": "Tools"
+      },
+      {
+        "name": "Hibernate",
+        "ad_name": "Hibernate",
+        "category": "Tools"
+      },
+      {
+        "name": "Oracle",
+        "ad_name": "Oracle",
+        "category": "Tools"
+      },
+      {
+        "name": "WildFly",
+        "ad_name": "WildFly",
+        "category": "Tools"
+      },
+      {
+        "name": "JBoss",
+        "ad_name": "JBoss",
+        "category": "Tools"
+      },
+      {
+        "name": "Maven",
+        "ad_name": "Maven",
+        "category": "Tools"
+      },
+      {
+        "name": "Liquibase",
+        "ad_name": "Liquibase",
+        "category": "Tools"
+      },
+      {
+        "name": "Docker",
+        "ad_name": "Docker",
+        "category": "Tools"
+      },
+      {
+        "name": "Kubernetes",
+        "ad_name": "Kubernetes",
+        "category": "Tools"
+      },
+      {
+        "name": "Bitbucket",
+        "ad_name": "Bitbucket",
+        "category": "Tools"
+      },
+      {
+        "name": "Jira",
+        "ad_name": "Jira",
+        "category": "Tools"
+      },
+      {
+        "name": "Confluence",
+        "ad_name": "Confluence",
+        "category": "Tools"
+      }
+    ],
+    "summary": "Gai Netconsult GmbH, a consulting and software development company specializing in business process optimization and digital transformation for statutory health insurance funds and the public sector, is seeking a Java Fullstack Developer to further develop and maintain their software products. The role involves working on both backend and web-based frontends using Java EE/Jakarta EE, JSF, and related technologies in a hybrid setup in Berlin."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSwadYLtfdSDdMwZwjTa",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Java Fullstack Entwickler/in (w/m/d)\",\n  \"company\": \"Gai Netconsult GmbH\",\n  \"location\": \"Berlin, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"IT consulting and software development\",\n  \"requirements\": [\n    \"Very good knowledge of Java EE / Jakarta EE\",\n    \"Experience with JSF\",\n    \"Practical experience in frontend development\",\n    \"Knowledge of ORM and relational databases\",\n    \"Secure working with Git\",\n    \"Minimum 3 years of professional experience in a comparable development environment\",\n    \"Completed degree in IT or comparable qualification\"\n  ],\n  \"responsibilities\": [\n    \"Further develop and maintain software products and specialized applications\",\n    \"Develop existing Java-EE-/Jakarta-EE applications\",\n    \"Work on both backend and web-based frontends\",\n    \"Translate technical requirements into technical solutions\",\n    \"Contribute experience and ideas to the technical development of applications\",\n    \"Work with your team on stable and long-term maintainable software solutions\"\n  ],\n  \"nice_to_have\": [\n    \"Experience with AI technologies in the software development environment\"\n  ],\n  \"keywords\": [\n    \"Java EE\",\n    \"Jakarta EE\",\n    \"JSF\",\n    \"PrimeFaces\",\n    \"Hibernate\",\n    \"ORM\",\n    \"Oracle\",\n    \"WildFly\",\n    \"JBoss\",\n    \"Maven\",\n    \"Liquibase\",\n    \"Docker\",\n    \"Kubernetes\",\n    \"Bitbucket\",\n    \"Jira\",\n    \"Confluence\",\n    \"Git\",\n    \"Relational databases\",\n    \"Frontend development\",\n    \"Business process optimization\",\n    \"Digital transformation\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 3,\n      \"area\": \"Softwareentwicklung\"\n    }\n  ],\n  \"language_requirements\": [],\n  \"skills\": [\n    {\n      \"name\": \"Java EE\",\n      \"ad_name\": \"Java EE / Jakarta EE\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Jakarta EE\",\n      \"ad_name\": \"Java EE / Jakarta EE\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"JSF\",\n      \"ad_name\": \"JSF\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Frontend development\",\n      \"ad_name\": \"Frontendentwicklung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"ORM\",\n      \"ad_name\": \"ORM\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Relational databases\",\n      \"ad_name\": \"relationalen Datenbanken\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Git\",\n      \"ad_name\": \"Git\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"PrimeFaces\",\n      \"ad_name\": \"PrimeFaces\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Hibernate\",\n      \"ad_name\": \"Hibernate\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Oracle\",\n      \"ad_name\": \"Oracle\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"WildFly\",\n      \"ad_name\": \"WildFly\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"JBoss\",\n      \"ad_name\": \"JBoss\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Maven\",\n      \"ad_name\": \"Maven\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Liquibase\",\n      \"ad_name\": \"Liquibase\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Docker\",\n      \"ad_name\": \"Docker\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Kubernetes\",\n      \"ad_name\": \"Kubernetes\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Bitbucket\",\n      \"ad_name\": \"Bitbucket\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Jira\",\n      \"ad_name\": \"Jira\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Confluence\",\n      \"ad_name\": \"Confluence\",\n      \"category\": \"Tools\"\n    }\n  ],\n  \"summary\": \"Gai Netconsult GmbH, a consulting and software development company specializing in business process optimization and digital transformation for statutory health insurance funds and the public sector, is seeking a Java Fullstack Developer to further develop and maintain their software products. The role involves working on both backend and web-based frontends using Java EE/Jakarta EE, JSF, and related technologies in a hybrid setup in Berlin.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 5225,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1295,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "id": "p042",
+  "ms": 15891,
+  "error": "",
+  "normalized": {
+    "title": "Informatiker/-in als Netzwerkadministrator/-in",
+    "company": "Bundesamt für Verfassungsschutz",
+    "location": "Köln, Deutschland",
+    "employment_type": "Full-time, Part-time",
+    "salary_range": "4.124,53 € – 5.753,35 € pro Monat (Jahresbruttogehalt von 51.320 € bis 70.793 €)",
+    "industry": "Government security",
+    "requirements": [
+      "Deutsche Staatsangehörigkeit",
+      "Abgeschlossene Hochschulbildung (Bachelor/Diplom [FH]) in Informatik oder vergleichbarem Studienfach mit informationstechnischer Ausrichtung sowie einjährige Berufserfahrung in entsprechender Tätigkeit",
+      "Oder: gleichwertige Fähigkeiten und Erfahrungen aufgrund entsprechender Tätigkeiten als sonstige/r Beschäftigte/r",
+      "Oder: mindestens dreijährige Berufserfahrung in einer Tätigkeit entsprechend den beschriebenen Aufgaben",
+      "Sicherstellung der permanenten Verfügbarkeit, Integrität und Leistungsfähigkeit der operativen Netzwerkinfrastrukturen",
+      "Ganzheitliche Betreuung mobiler, temporärer und stationärer Sondernetze",
+      "Planung, Konfiguration und Implementierung hochverfügbarer Routing-, Switching- und Sicherheitsarchitekturen",
+      "Proaktive Überwachung und systematische Fehlersuche und Störungsbeseitigung auch unter hohem Zeitdruck",
+      "Konzeptionierung zukunftssicherer Netzwerklösungen",
+      "Erstellung technischer Dokumentationen",
+      "Durchsetzung strenger IT-Sicherheitsvorgaben zum Schutz verschlüsselter Kommunikationsträger",
+      "Grundsätzliche Bereitschaft zu meist planbaren Dienstreisen im In- und Ausland",
+      "Bestehen von schriftlichen und mündlichen Eignungstests",
+      "Sicherheitsüberprüfung für eine Tätigkeit im Inlandsnachrichtendienst des Bundes"
+    ],
+    "responsibilities": [
+      "Sicherstellung der permanenten Verfügbarkeit, Integrität und Leistungsfähigkeit der operativen Netzwerkinfrastrukturen",
+      "Ganzheitliche Betreuung mobiler, temporärer und stationärer Sondernetze",
+      "Planung, Konfiguration und Implementierung hochverfügbarer Routing-, Switching- und Sicherheitsarchitekturen",
+      "Dynamische Anpassung der Netzwerkarchitekturen an nachrichtendienstliche Anforderungen",
+      "Proaktive Überwachung der Netzwerke",
+      "Systematische Fehlersuche und Störungsbeseitigung auch unter hohem Zeitdruck",
+      "Mitwirkung an der Konzeptionierung zukunftssicherer Netzwerklösungen",
+      "Erstellung technischer Dokumentationen",
+      "Durchsetzung strenger IT-Sicherheitsvorgaben zum Schutz verschlüsselter Kommunikationsträger"
+    ],
+    "nice_to_have": [
+      "Nachweise von Zertifizierungen im Bereich Netzwerktechnik wie z. B. CCNA oder CompTIA Netzwerk+ o. Ä."
+    ],
+    "keywords": [
+      "Netzwerkadministration",
+      "Routing",
+      "Switching",
+      "Netzwerksicherheit",
+      "Hochverfügbarkeit",
+      "IT-Sicherheit",
+      "Netzwerkinfrastruktur",
+      "Fehlersuche",
+      "Störungsbeseitigung",
+      "Technische Dokumentation",
+      "CCNA",
+      "CompTIA Netzwerk+",
+      "Verschlüsselte Kommunikation",
+      "Sondernetze"
+    ],
+    "licences": [
+      "CCNA oder CompTIA Netzwerk+ (wünschenswert)"
+    ],
+    "experience_years": [
+      {
+        "years": 1,
+        "area": "Netzwerkadministration oder entsprechende IT-Tätigkeit"
+      },
+      {
+        "years": 3,
+        "area": "Netzwerkadministration oder entsprechende IT-Tätigkeit (alternative Qualifikation)"
+      }
+    ],
+    "language_requirements": [
+      {
+        "language": "German",
+        "level": ""
+      }
+    ],
+    "skills": [
+      {
+        "name": "Network administration",
+        "ad_name": "Netzwerkadministration",
+        "category": "Technical"
+      },
+      {
+        "name": "Routing",
+        "ad_name": "Routing",
+        "category": "Technical"
+      },
+      {
+        "name": "Switching",
+        "ad_name": "Switching",
+        "category": "Technical"
+      },
+      {
+        "name": "Network security",
+        "ad_name": "Netzwerksicherheit",
+        "category": "Technical"
+      },
+      {
+        "name": "High availability systems",
+        "ad_name": "Hochverfügbarkeit",
+        "category": "Technical"
+      },
+      {
+        "name": "IT security",
+        "ad_name": "IT-Sicherheit",
+        "category": "Technical"
+      },
+      {
+        "name": "Network infrastructure",
+        "ad_name": "Netzwerkinfrastruktur",
+        "category": "Technical"
+      },
+      {
+        "name": "Troubleshooting",
+        "ad_name": "Fehlersuche und Störungsbeseitigung",
+        "category": "Technical"
+      },
+      {
+        "name": "Technical documentation",
+        "ad_name": "Technische Dokumentation",
+        "category": "Technical"
+      },
+      {
+        "name": "Network monitoring",
+        "ad_name": "Netzwerküberwachung",
+        "category": "Technical"
+      },
+      {
+        "name": "CCNA",
+        "ad_name": "CCNA",
+        "category": "Tools"
+      },
+      {
+        "name": "CompTIA Network+",
+        "ad_name": "CompTIA Netzwerk+",
+        "category": "Tools"
+      }
+    ],
+    "summary": "Das Bundesamt für Verfassungsschutz sucht einen Informatiker/-in als Netzwerkadministrator/-in für die Sicherstellung und Verwaltung hochverfügbarer Netzwerkinfrastrukturen im Inlandsnachrichtendienst. Die Rolle umfasst Planung, Konfiguration und Implementierung von Routing-, Switching- und Sicherheitsarchitekturen sowie proaktive Überwachung und Fehlerbeseitigung unter hohem Zeitdruck. Erforderlich sind eine abgeschlossene Hochschulbildung in Informatik mit mindestens einjähriger Berufserfahrung oder gleichwertige Qualifikationen sowie deutsche Staatsangehörigkeit."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSwkuDBy8UFH7unGtADz",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Informatiker/-in als Netzwerkadministrator/-in\",\n  \"company\": \"Bundesamt für Verfassungsschutz\",\n  \"location\": \"Köln, Deutschland\",\n  \"employment_type\": \"Full-time, Part-time\",\n  \"salary_range\": \"4.124,53 € – 5.753,35 € pro Monat (Jahresbruttogehalt von 51.320 € bis 70.793 €)\",\n  \"industry\": \"Government security\",\n  \"requirements\": [\n    \"Deutsche Staatsangehörigkeit\",\n    \"Abgeschlossene Hochschulbildung (Bachelor/Diplom [FH]) in Informatik oder vergleichbarem Studienfach mit informationstechnischer Ausrichtung sowie einjährige Berufserfahrung in entsprechender Tätigkeit\",\n    \"Oder: gleichwertige Fähigkeiten und Erfahrungen aufgrund entsprechender Tätigkeiten als sonstige/r Beschäftigte/r\",\n    \"Oder: mindestens dreijährige Berufserfahrung in einer Tätigkeit entsprechend den beschriebenen Aufgaben\",\n    \"Sicherstellung der permanenten Verfügbarkeit, Integrität und Leistungsfähigkeit der operativen Netzwerkinfrastrukturen\",\n    \"Ganzheitliche Betreuung mobiler, temporärer und stationärer Sondernetze\",\n    \"Planung, Konfiguration und Implementierung hochverfügbarer Routing-, Switching- und Sicherheitsarchitekturen\",\n    \"Proaktive Überwachung und systematische Fehlersuche und Störungsbeseitigung auch unter hohem Zeitdruck\",\n    \"Konzeptionierung zukunftssicherer Netzwerklösungen\",\n    \"Erstellung technischer Dokumentationen\",\n    \"Durchsetzung strenger IT-Sicherheitsvorgaben zum Schutz verschlüsselter Kommunikationsträger\",\n    \"Grundsätzliche Bereitschaft zu meist planbaren Dienstreisen im In- und Ausland\",\n    \"Bestehen von schriftlichen und mündlichen Eignungstests\",\n    \"Sicherheitsüberprüfung für eine Tätigkeit im Inlandsnachrichtendienst des Bundes\"\n  ],\n  \"responsibilities\": [\n    \"Sicherstellung der permanenten Verfügbarkeit, Integrität und Leistungsfähigkeit der operativen Netzwerkinfrastrukturen\",\n    \"Ganzheitliche Betreuung mobiler, temporärer und stationärer Sondernetze\",\n    \"Planung, Konfiguration und Implementierung hochverfügbarer Routing-, Switching- und Sicherheitsarchitekturen\",\n    \"Dynamische Anpassung der Netzwerkarchitekturen an nachrichtendienstliche Anforderungen\",\n    \"Proaktive Überwachung der Netzwerke\",\n    \"Systematische Fehlersuche und Störungsbeseitigung auch unter hohem Zeitdruck\",\n    \"Mitwirkung an der Konzeptionierung zukunftssicherer Netzwerklösungen\",\n    \"Erstellung technischer Dokumentationen\",\n    \"Durchsetzung strenger IT-Sicherheitsvorgaben zum Schutz verschlüsselter Kommunikationsträger\"\n  ],\n  \"nice_to_have\": [\n    \"Nachweise von Zertifizierungen im Bereich Netzwerktechnik wie z. B. CCNA oder CompTIA Netzwerk+ o. Ä.\"\n  ],\n  \"keywords\": [\n    \"Netzwerkadministration\",\n    \"Routing\",\n    \"Switching\",\n    \"Netzwerksicherheit\",\n    \"Hochverfügbarkeit\",\n    \"IT-Sicherheit\",\n    \"Netzwerkinfrastruktur\",\n    \"Fehlersuche\",\n    \"Störungsbeseitigung\",\n    \"Technische Dokumentation\",\n    \"CCNA\",\n    \"CompTIA Netzwerk+\",\n    \"Verschlüsselte Kommunikation\",\n    \"Sondernetze\"\n  ],\n  \"licences\": [\n    \"CCNA oder CompTIA Netzwerk+ (wünschenswert)\"\n  ],\n  \"experience_years\": [\n    {\n      \"years\": 1,\n      \"area\": \"Netzwerkadministration oder entsprechende IT-Tätigkeit\"\n    },\n    {\n      \"years\": 3,\n      \"area\": \"Netzwerkadministration oder entsprechende IT-Tätigkeit (alternative Qualifikation)\"\n    }\n  ],\n  \"language_requirements\": [\n    {\n      \"language\": \"German\",\n      \"level\": \"\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Network administration\",\n      \"ad_name\": \"Netzwerkadministration\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Routing\",\n      \"ad_name\": \"Routing\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Switching\",\n      \"ad_name\": \"Switching\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Network security\",\n      \"ad_name\": \"Netzwerksicherheit\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"High availability systems\",\n      \"ad_name\": \"Hochverfügbarkeit\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"IT security\",\n      \"ad_name\": \"IT-Sicherheit\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Network infrastructure\",\n      \"ad_name\": \"Netzwerkinfrastruktur\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Troubleshooting\",\n      \"ad_name\": \"Fehlersuche und Störungsbeseitigung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Technical documentation\",\n      \"ad_name\": \"Technische Dokumentation\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Network monitoring\",\n      \"ad_name\": \"Netzwerküberwachung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"CCNA\",\n      \"ad_name\": \"CCNA\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"CompTIA Network+\",\n      \"ad_name\": \"CompTIA Netzwerk+\",\n      \"category\": \"Tools\"\n    }\n  ],\n  \"summary\": \"Das Bundesamt für Verfassungsschutz sucht einen Informatiker/-in als Netzwerkadministrator/-in für die Sicherstellung und Verwaltung hochverfügbarer Netzwerkinfrastrukturen im Inlandsnachrichtendienst. Die Rolle umfasst Planung, Konfiguration und Implementierung von Routing-, Switching- und Sicherheitsarchitekturen sowie proaktive Überwachung und Fehlerbeseitigung unter hohem Zeitdruck. Erforderlich sind eine abgeschlossene Hochschulbildung in Informatik mit mindestens einjähriger Berufserfahrung oder gleichwertige Qualifikationen sowie deutsche Staatsangehörigkeit.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4190,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1935,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

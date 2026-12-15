@@ -1,0 +1,170 @@
+{
+  "id": "p115",
+  "ms": 15621,
+  "error": "",
+  "normalized": {
+    "title": "IT Koordinator",
+    "company": "Apleona GmbH",
+    "location": "Birkenwerder, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Facility Management",
+    "requirements": [
+      "Abgeschlossenes Studium oder Ausbildung",
+      "Kenntnisse im Microsoft 365- und Azure-Umfeld",
+      "Erfahrungen mit der Microsoft Power Platform",
+      "Erfahrung im Umfeld von IT-Due-Diligence-Prozessen bei Unternehmensakquisitionen",
+      "Erfahrung in der technischen Integration von Unternehmen oder vergleichbaren IT-Transformations- und Migrationsprojekten",
+      "Fundiertes Verständnis von Enterprise-Architecture-Prinzipien sowie der Umsetzung technischer Architekturvorgaben in komplexen IT-Umgebungen",
+      "Kenntnisse in den Bereichen IT-Governance, IT-Service-Management und IT-Betrieb",
+      "Strukturierte, eigenständige und lösungsorientierte Arbeitsweise sowie ausgeprägte Kommunikations- und Koordinationsfähigkeiten",
+      "Unterstützung des zuständigen Fachbereichs im Umfeld der Microsoft Power Platform bei technischen Fragestellungen, Umsetzung von Lösungen sowie Betrieb und Weiterentwicklung",
+      "Mitwirkung bei der technischen Vorbereitung, Planung und Integration neuer Gesellschaften im Rahmen von Unternehmensakquisitionen",
+      "Unterstützung bei der Einführung neuer Technologien sowie bei der Modernisierung und Standardisierung der IT-Landschaft",
+      "Mitwirkung bei der Sicherstellung, Einhaltung und Weiterentwicklung von IT-Governance-, Compliance- und Architekturvorgaben",
+      "Übernahme koordinierender Aufgaben innerhalb der IT-Organisation sowie Vertretung verantwortlicher Kolleginnen und Kollegen in definierten Themenbereichen",
+      "Zusammenarbeit mit internen und externen Stakeholdern zur erfolgreichen Umsetzung von IT-Projekten und Transformationsvorhaben"
+    ],
+    "responsibilities": [
+      "Unterstützung der kontinuierlichen Weiterentwicklung sowie des sicheren und zuverlässigen Betriebs der IT-Landschaft",
+      "Verbindung von technischem Know-how mit organisatorischer Kompetenz",
+      "Enge Zusammenarbeit mit Fachbereichen, internen IT-Teams sowie externen Dienstleistern",
+      "Unterstützung des Fachbereichs im Microsoft Power Platform-Umfeld bei technischen Fragestellungen und Lösungsumsetzung",
+      "Technische Vorbereitung, Planung und Integration neuer Gesellschaften bei M&A-Prozessen",
+      "Einführung neuer Technologien und Modernisierung der IT-Landschaft",
+      "Sicherstellung von IT-Governance-, Compliance- und Architekturvorgaben",
+      "Koordinierende Aufgaben innerhalb der IT-Organisation"
+    ],
+    "nice_to_have": [
+      "Idealerweise Zertifizierungen im Bereich ITIL, Microsoft-Technologien oder Projektmanagement"
+    ],
+    "keywords": [
+      "Microsoft 365",
+      "Azure",
+      "Microsoft Power Platform",
+      "IT-Due-Diligence",
+      "Mergers & Acquisitions",
+      "IT-Integration",
+      "Enterprise Architecture",
+      "IT-Governance",
+      "IT-Service-Management",
+      "IT-Betrieb",
+      "IT-Transformation",
+      "Migration",
+      "Compliance",
+      "ITIL",
+      "Projektmanagement"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [],
+    "skills": [
+      {
+        "name": "Microsoft 365",
+        "ad_name": "Microsoft 365",
+        "category": "Tools"
+      },
+      {
+        "name": "Azure",
+        "ad_name": "Azure",
+        "category": "Tools"
+      },
+      {
+        "name": "Microsoft Power Platform",
+        "ad_name": "Microsoft Power Platform",
+        "category": "Tools"
+      },
+      {
+        "name": "IT-Due-Diligence",
+        "ad_name": "IT-Due-Diligence-Prozesse",
+        "category": "Technical"
+      },
+      {
+        "name": "IT integration",
+        "ad_name": "technische Integration",
+        "category": "Technical"
+      },
+      {
+        "name": "Enterprise Architecture",
+        "ad_name": "Enterprise-Architecture-Prinzipien",
+        "category": "Technical"
+      },
+      {
+        "name": "IT-Governance",
+        "ad_name": "IT-Governance",
+        "category": "Technical"
+      },
+      {
+        "name": "IT-Service-Management",
+        "ad_name": "IT-Service-Management",
+        "category": "Technical"
+      },
+      {
+        "name": "IT operations",
+        "ad_name": "IT-Betrieb",
+        "category": "Technical"
+      },
+      {
+        "name": "IT transformation",
+        "ad_name": "IT-Transformations- und Migrationsprojekten",
+        "category": "Technical"
+      },
+      {
+        "name": "Communication",
+        "ad_name": "Kommunikations- und Koordinationsfähigkeiten",
+        "category": "Soft"
+      },
+      {
+        "name": "Coordination",
+        "ad_name": "Koordinationsfähigkeiten",
+        "category": "Soft"
+      },
+      {
+        "name": "Stakeholder management",
+        "ad_name": "Zusammenarbeit mit Stakeholdern",
+        "category": "Soft"
+      },
+      {
+        "name": "Project management",
+        "ad_name": "Projektmanagement",
+        "category": "Technical"
+      },
+      {
+        "name": "ITIL",
+        "ad_name": "ITIL",
+        "category": "Other"
+      }
+    ],
+    "summary": "Apleona GmbH sucht einen IT Koordinator (w/m/d) für ihren Standort in Birkenwerder oder Berlin, um die kontinuierliche Weiterentwicklung und den sicheren Betrieb der IT-Landschaft zu unterstützen. Die Rolle verbindet technisches Know-how mit organisatorischer Kompetenz und umfasst Aufgaben im Microsoft 365- und Azure-Umfeld, IT-Due-Diligence bei M&A-Prozessen, Enterprise Architecture und IT-Governance."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSxEGj1kvvKCXTbZr8uE",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"IT Koordinator (w/m/d)\",\n  \"company\": \"Apleona GmbH\",\n  \"location\": \"Birkenwerder, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Facility Management\",\n  \"requirements\": [\n    \"Abgeschlossenes Studium oder Ausbildung\",\n    \"Kenntnisse im Microsoft 365- und Azure-Umfeld\",\n    \"Erfahrungen mit der Microsoft Power Platform\",\n    \"Erfahrung im Umfeld von IT-Due-Diligence-Prozessen bei Unternehmensakquisitionen\",\n    \"Erfahrung in der technischen Integration von Unternehmen oder vergleichbaren IT-Transformations- und Migrationsprojekten\",\n    \"Fundiertes Verständnis von Enterprise-Architecture-Prinzipien sowie der Umsetzung technischer Architekturvorgaben in komplexen IT-Umgebungen\",\n    \"Kenntnisse in den Bereichen IT-Governance, IT-Service-Management und IT-Betrieb\",\n    \"Strukturierte, eigenständige und lösungsorientierte Arbeitsweise sowie ausgeprägte Kommunikations- und Koordinationsfähigkeiten\",\n    \"Unterstützung des zuständigen Fachbereichs im Umfeld der Microsoft Power Platform bei technischen Fragestellungen, Umsetzung von Lösungen sowie Betrieb und Weiterentwicklung\",\n    \"Mitwirkung bei der technischen Vorbereitung, Planung und Integration neuer Gesellschaften im Rahmen von Unternehmensakquisitionen\",\n    \"Unterstützung bei der Einführung neuer Technologien sowie bei der Modernisierung und Standardisierung der IT-Landschaft\",\n    \"Mitwirkung bei der Sicherstellung, Einhaltung und Weiterentwicklung von IT-Governance-, Compliance- und Architekturvorgaben\",\n    \"Übernahme koordinierender Aufgaben innerhalb der IT-Organisation sowie Vertretung verantwortlicher Kolleginnen und Kollegen in definierten Themenbereichen\",\n    \"Zusammenarbeit mit internen und externen Stakeholdern zur erfolgreichen Umsetzung von IT-Projekten und Transformationsvorhaben\"\n  ],\n  \"responsibilities\": [\n    \"Unterstützung der kontinuierlichen Weiterentwicklung sowie des sicheren und zuverlässigen Betriebs der IT-Landschaft\",\n    \"Verbindung von technischem Know-how mit organisatorischer Kompetenz\",\n    \"Enge Zusammenarbeit mit Fachbereichen, internen IT-Teams sowie externen Dienstleistern\",\n    \"Unterstützung des Fachbereichs im Microsoft Power Platform-Umfeld bei technischen Fragestellungen und Lösungsumsetzung\",\n    \"Technische Vorbereitung, Planung und Integration neuer Gesellschaften bei M&A-Prozessen\",\n    \"Einführung neuer Technologien und Modernisierung der IT-Landschaft\",\n    \"Sicherstellung von IT-Governance-, Compliance- und Architekturvorgaben\",\n    \"Koordinierende Aufgaben innerhalb der IT-Organisation\"\n  ],\n  \"nice_to_have\": [\n    \"Idealerweise Zertifizierungen im Bereich ITIL, Microsoft-Technologien oder Projektmanagement\"\n  ],\n  \"keywords\": [\n    \"Microsoft 365\",\n    \"Azure\",\n    \"Microsoft Power Platform\",\n    \"IT-Due-Diligence\",\n    \"Mergers & Acquisitions\",\n    \"IT-Integration\",\n    \"Enterprise Architecture\",\n    \"IT-Governance\",\n    \"IT-Service-Management\",\n    \"IT-Betrieb\",\n    \"IT-Transformation\",\n    \"Migration\",\n    \"Compliance\",\n    \"ITIL\",\n    \"Projektmanagement\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [],\n  \"language_requirements\": [],\n  \"skills\": [\n    {\n      \"name\": \"Microsoft 365\",\n      \"ad_name\": \"Microsoft 365\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Azure\",\n      \"ad_name\": \"Azure\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Microsoft Power Platform\",\n      \"ad_name\": \"Microsoft Power Platform\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"IT-Due-Diligence\",\n      \"ad_name\": \"IT-Due-Diligence-Prozesse\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"IT integration\",\n      \"ad_name\": \"technische Integration\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Enterprise Architecture\",\n      \"ad_name\": \"Enterprise-Architecture-Prinzipien\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"IT-Governance\",\n      \"ad_name\": \"IT-Governance\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"IT-Service-Management\",\n      \"ad_name\": \"IT-Service-Management\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"IT operations\",\n      \"ad_name\": \"IT-Betrieb\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"IT transformation\",\n      \"ad_name\": \"IT-Transformations- und Migrationsprojekten\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Communication\",\n      \"ad_name\": \"Kommunikations- und Koordinationsfähigkeiten\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Coordination\",\n      \"ad_name\": \"Koordinationsfähigkeiten\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Stakeholder management\",\n      \"ad_name\": \"Zusammenarbeit mit Stakeholdern\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Project management\",\n      \"ad_name\": \"Projektmanagement\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"ITIL\",\n      \"ad_name\": \"ITIL\",\n      \"category\": \"Other\"\n    }\n  ],\n  \"summary\": \"Apleona GmbH sucht einen IT Koordinator (w/m/d) für ihren Standort in Birkenwerder oder Berlin, um die kontinuierliche Weiterentwicklung und den sicheren Betrieb der IT-Landschaft zu unterstützen. Die Rolle verbindet technisches Know-how mit organisatorischer Kompetenz und umfasst Aufgaben im Microsoft 365- und Azure-Umfeld, IT-Due-Diligence bei M&A-Prozessen, Enterprise Architecture und IT-Governance.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4548,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1806,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

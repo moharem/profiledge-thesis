@@ -1,0 +1,236 @@
+{
+  "id": "p094",
+  "ms": 18190,
+  "error": "",
+  "normalized": {
+    "title": "Analytics Engineer",
+    "company": "Convene Hospitality Group",
+    "location": "Remote (US East Coast / Eastern Time Zone Preferred)",
+    "employment_type": "Full-time",
+    "salary_range": "$120,000 - $160,000",
+    "industry": "Hospitality",
+    "requirements": [
+      "3+ years in analytics engineering, data engineering, or BI development building data products people rely on",
+      "Strong SQL skills and experience building and maintaining dbt models in production",
+      "Experience working in a cloud data warehouse, ideally Snowflake",
+      "Experience with ELT ingestion tools like Fivetran and ability to troubleshoot source-data issues such as schema changes, late-arriving data, and API limits",
+      "Understanding of data modeling including dimensional models, medallion layering, grain, slowly changing dimensions, and event lifecycles",
+      "Experience building dashboards or self-service data products that people use to make decisions",
+      "Testing and documenting work as a habit",
+      "Curiosity about the business and ability to ask what decision a request supports before building",
+      "Use of AI agents for real multi-step work like writing SQL, dbt models, generating tests, and drafting documentation with verification of output",
+      "Ability to explain work clearly to technical and non-technical partners",
+      "Ownership mindset with ability to see work through, ask for help when stuck, and look for ways to improve"
+    ],
+    "responsibilities": [
+      "Partner with Finance, Sales, Operations, and venue teams to understand their needs and turn them into models and metrics they trust",
+      "Set up and maintain Fivetran connectors, land data in bronze, and handle schema drift and load failures",
+      "Build dbt models that move data through bronze, silver, and gold layers shaped around how CHG runs",
+      "Own the semantic layer by setting metrics, dimensions, and relationships so numbers mean the same thing across dashboards, searches, and agent answers",
+      "Build models and Liveboards in ThoughtSpot that let teams explore data on their own",
+      "Test answers like code by building and maintaining a golden question set of real business questions paired with certified answers as regression test cases",
+      "Tag sensitive data at ingestion, apply access controls such as tag-based masking and row access policies, and follow governance standards",
+      "Monitor freshness, data quality, and pipeline health so problems surface before reaching dashboards or agent answers",
+      "Tune query and model performance from incremental dbt models to warehouse sizing to keep answers fast and Snowflake costs in check",
+      "Lead with specs and hand agents end-to-end tasks from exploring source data to building models, tests, and documentation"
+    ],
+    "nice_to_have": [
+      "Experience evaluating LLM or natural-language analytics output, for example with golden sets or regression testing",
+      "Experience working in hospitality, events, real estate, or another customer-centric, multi-location business"
+    ],
+    "keywords": [
+      "Analytics Engineering",
+      "Data Engineering",
+      "BI Development",
+      "SQL",
+      "dbt",
+      "Snowflake",
+      "Fivetran",
+      "ELT",
+      "Data Modeling",
+      "Dimensional Modeling",
+      "Medallion Architecture",
+      "Bronze Silver Gold",
+      "Semantic Layer",
+      "ThoughtSpot",
+      "Liveboards",
+      "Data Governance",
+      "Tag-based Masking",
+      "Row Access Policies",
+      "Data Quality",
+      "Pipeline Monitoring",
+      "Query Performance Tuning",
+      "Snowflake Cortex",
+      "Semantic Views",
+      "Conversational Analytics",
+      "AI Agents",
+      "Golden Question Sets",
+      "Regression Testing",
+      "Schema Drift",
+      "Slowly Changing Dimensions",
+      "Event Lifecycle",
+      "Self-service Analytics"
+    ],
+    "licences": [],
+    "experience_years": [
+      {
+        "years": 3,
+        "area": "analytics engineering, data engineering, or BI development"
+      }
+    ],
+    "language_requirements": [],
+    "skills": [
+      {
+        "name": "SQL",
+        "ad_name": "SQL",
+        "category": "Technical"
+      },
+      {
+        "name": "dbt",
+        "ad_name": "dbt",
+        "category": "Tools"
+      },
+      {
+        "name": "Snowflake",
+        "ad_name": "Snowflake",
+        "category": "Tools"
+      },
+      {
+        "name": "Fivetran",
+        "ad_name": "Fivetran",
+        "category": "Tools"
+      },
+      {
+        "name": "ELT",
+        "ad_name": "ELT",
+        "category": "Technical"
+      },
+      {
+        "name": "Data modeling",
+        "ad_name": "data modeling",
+        "category": "Technical"
+      },
+      {
+        "name": "Dimensional modeling",
+        "ad_name": "dimensional models",
+        "category": "Technical"
+      },
+      {
+        "name": "Medallion architecture",
+        "ad_name": "medallion layering",
+        "category": "Technical"
+      },
+      {
+        "name": "ThoughtSpot",
+        "ad_name": "ThoughtSpot",
+        "category": "Tools"
+      },
+      {
+        "name": "Dashboard development",
+        "ad_name": "dashboards",
+        "category": "Technical"
+      },
+      {
+        "name": "Data governance",
+        "ad_name": "governance",
+        "category": "Technical"
+      },
+      {
+        "name": "Data quality testing",
+        "ad_name": "testing",
+        "category": "Technical"
+      },
+      {
+        "name": "Semantic layer design",
+        "ad_name": "semantic layer",
+        "category": "Technical"
+      },
+      {
+        "name": "Snowflake Cortex",
+        "ad_name": "Cortex",
+        "category": "Tools"
+      },
+      {
+        "name": "Conversational analytics",
+        "ad_name": "conversational analytics",
+        "category": "Technical"
+      },
+      {
+        "name": "AI agents",
+        "ad_name": "AI agents",
+        "category": "Technical"
+      },
+      {
+        "name": "Regression testing",
+        "ad_name": "regression testing",
+        "category": "Technical"
+      },
+      {
+        "name": "Schema management",
+        "ad_name": "schema drift",
+        "category": "Technical"
+      },
+      {
+        "name": "Slowly changing dimensions",
+        "ad_name": "slowly changing dimensions",
+        "category": "Technical"
+      },
+      {
+        "name": "Cloud data warehouse",
+        "ad_name": "cloud data warehouse",
+        "category": "Technical"
+      },
+      {
+        "name": "Self-service analytics",
+        "ad_name": "self-service data products",
+        "category": "Technical"
+      },
+      {
+        "name": "Stakeholder communication",
+        "ad_name": "explain your work clearly",
+        "category": "Soft"
+      },
+      {
+        "name": "Business acumen",
+        "ad_name": "curious about the business",
+        "category": "Soft"
+      },
+      {
+        "name": "Ownership",
+        "ad_name": "take ownership",
+        "category": "Soft"
+      }
+    ],
+    "summary": "Convene Hospitality Group is seeking an Analytics Engineer to join their Data Platform team and build foundational data infrastructure that democratizes data access across the organization. The role involves owning the full data pipeline from ingestion through visualization, working with Snowflake, dbt, and Fivetran to create trusted metrics and self-service analytics products. You'll partner with business teams to model data, maintain data quality and governance, and leverage AI agents to accelerate analytics work."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSx7Gqm5FqrSZD2cvMAt",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Analytics Engineer\",\n  \"company\": \"Convene Hospitality Group\",\n  \"location\": \"Remote (US East Coast / Eastern Time Zone Preferred)\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"$120,000 - $160,000\",\n  \"industry\": \"Hospitality\",\n  \"requirements\": [\n    \"3+ years in analytics engineering, data engineering, or BI development building data products people rely on\",\n    \"Strong SQL skills and experience building and maintaining dbt models in production\",\n    \"Experience working in a cloud data warehouse, ideally Snowflake\",\n    \"Experience with ELT ingestion tools like Fivetran and ability to troubleshoot source-data issues such as schema changes, late-arriving data, and API limits\",\n    \"Understanding of data modeling including dimensional models, medallion layering, grain, slowly changing dimensions, and event lifecycles\",\n    \"Experience building dashboards or self-service data products that people use to make decisions\",\n    \"Testing and documenting work as a habit\",\n    \"Curiosity about the business and ability to ask what decision a request supports before building\",\n    \"Use of AI agents for real multi-step work like writing SQL, dbt models, generating tests, and drafting documentation with verification of output\",\n    \"Ability to explain work clearly to technical and non-technical partners\",\n    \"Ownership mindset with ability to see work through, ask for help when stuck, and look for ways to improve\"\n  ],\n  \"responsibilities\": [\n    \"Partner with Finance, Sales, Operations, and venue teams to understand their needs and turn them into models and metrics they trust\",\n    \"Set up and maintain Fivetran connectors, land data in bronze, and handle schema drift and load failures\",\n    \"Build dbt models that move data through bronze, silver, and gold layers shaped around how CHG runs\",\n    \"Own the semantic layer by setting metrics, dimensions, and relationships so numbers mean the same thing across dashboards, searches, and agent answers\",\n    \"Build models and Liveboards in ThoughtSpot that let teams explore data on their own\",\n    \"Test answers like code by building and maintaining a golden question set of real business questions paired with certified answers as regression test cases\",\n    \"Tag sensitive data at ingestion, apply access controls such as tag-based masking and row access policies, and follow governance standards\",\n    \"Monitor freshness, data quality, and pipeline health so problems surface before reaching dashboards or agent answers\",\n    \"Tune query and model performance from incremental dbt models to warehouse sizing to keep answers fast and Snowflake costs in check\",\n    \"Lead with specs and hand agents end-to-end tasks from exploring source data to building models, tests, and documentation\"\n  ],\n  \"nice_to_have\": [\n    \"Experience evaluating LLM or natural-language analytics output, for example with golden sets or regression testing\",\n    \"Experience working in hospitality, events, real estate, or another customer-centric, multi-location business\"\n  ],\n  \"keywords\": [\n    \"Analytics Engineering\",\n    \"Data Engineering\",\n    \"BI Development\",\n    \"SQL\",\n    \"dbt\",\n    \"Snowflake\",\n    \"Fivetran\",\n    \"ELT\",\n    \"Data Modeling\",\n    \"Dimensional Modeling\",\n    \"Medallion Architecture\",\n    \"Bronze Silver Gold\",\n    \"Semantic Layer\",\n    \"ThoughtSpot\",\n    \"Liveboards\",\n    \"Data Governance\",\n    \"Tag-based Masking\",\n    \"Row Access Policies\",\n    \"Data Quality\",\n    \"Pipeline Monitoring\",\n    \"Query Performance Tuning\",\n    \"Snowflake Cortex\",\n    \"Semantic Views\",\n    \"Conversational Analytics\",\n    \"AI Agents\",\n    \"Golden Question Sets\",\n    \"Regression Testing\",\n    \"Schema Drift\",\n    \"Slowly Changing Dimensions\",\n    \"Event Lifecycle\",\n    \"Self-service Analytics\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 3,\n      \"area\": \"analytics engineering, data engineering, or BI development\"\n    }\n  ],\n  \"language_requirements\": [],\n  \"skills\": [\n    {\n      \"name\": \"SQL\",\n      \"ad_name\": \"SQL\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"dbt\",\n      \"ad_name\": \"dbt\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Snowflake\",\n      \"ad_name\": \"Snowflake\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Fivetran\",\n      \"ad_name\": \"Fivetran\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"ELT\",\n      \"ad_name\": \"ELT\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data modeling\",\n      \"ad_name\": \"data modeling\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Dimensional modeling\",\n      \"ad_name\": \"dimensional models\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Medallion architecture\",\n      \"ad_name\": \"medallion layering\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"ThoughtSpot\",\n      \"ad_name\": \"ThoughtSpot\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Dashboard development\",\n      \"ad_name\": \"dashboards\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data governance\",\n      \"ad_name\": \"governance\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Data quality testing\",\n      \"ad_name\": \"testing\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Semantic layer design\",\n      \"ad_name\": \"semantic layer\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Snowflake Cortex\",\n      \"ad_name\": \"Cortex\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Conversational analytics\",\n      \"ad_name\": \"conversational analytics\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"AI agents\",\n      \"ad_name\": \"AI agents\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Regression testing\",\n      \"ad_name\": \"regression testing\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Schema management\",\n      \"ad_name\": \"schema drift\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Slowly changing dimensions\",\n      \"ad_name\": \"slowly changing dimensions\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Cloud data warehouse\",\n      \"ad_name\": \"cloud data warehouse\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Self-service analytics\",\n      \"ad_name\": \"self-service data products\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Stakeholder communication\",\n      \"ad_name\": \"explain your work clearly\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Business acumen\",\n      \"ad_name\": \"curious about the business\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Ownership\",\n      \"ad_name\": \"take ownership\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"Convene Hospitality Group is seeking an Analytics Engineer to join their Data Platform team and build foundational data infrastructure that democratizes data access across the organization. The role involves owning the full data pipeline from ingestion through visualization, working with Snowflake, dbt, and Fivetran to create trusted metrics and self-service analytics products. You'll partner with business teams to model data, maintain data quality and governance, and leverage AI agents to accelerate analytics work.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 4157,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1983,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

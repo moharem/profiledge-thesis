@@ -1,0 +1,207 @@
+{
+  "id": "p050",
+  "ms": 11828,
+  "error": "",
+  "normalized": {
+    "title": "German Speaking Full-Stack Developer - Healthcare",
+    "company": "Ignite",
+    "location": "Kiel, Germany (Remote across Germany)",
+    "employment_type": "Full-time",
+    "salary_range": "€60,000 – €75,000 gross per annum",
+    "industry": "Healthcare software",
+    "requirements": [
+      "At least 4 years of hands-on software development experience with strong primary focus on Java backend engineering",
+      "In-depth proficiency with modern Java toolsets (Jakarta EE, Quarkus, or equivalent enterprise Java frameworks like Spring Boot)",
+      "Solid, practical experience building web applications using TypeScript and Angular",
+      "Strong command of Clean Code guidelines, software design patterns, system security, and Git/GitHub version control workflows",
+      "Legal residency within Germany",
+      "C2-level German fluency (written and spoken)",
+      "Professional English proficiency",
+      "Willingness to travel to Kiel headquarters 1 to 4 times a year for company gatherings"
+    ],
+    "responsibilities": [
+      "Architect, build, and maintain robust backend microservices and API integrations utilizing modern Java frameworks (Jakarta EE / Quarkus) within an agile Scrum environment",
+      "Create responsive, modern user interfaces and deliver seamless end-to-end features using TypeScript and Angular",
+      "Take an active part in technology stack decisions, system architecture design, and application security standards",
+      "Produce clean, maintainable code adhering strictly to Clean Code principles, participating in regular peer code reviews, automated testing, and CI/CD pipelines",
+      "Work shoulder-to-shoulder with 5–10 developers, Product Owners, and cross-functional partners in an open, peer-to-peer communication setting"
+    ],
+    "nice_to_have": [
+      "Professional background in Healthcare IT, MedTech, SaaS, or medical practice administration systems",
+      "Practical experience designing scalable, resilient microservice architectures",
+      "Familiarity with modern cloud environments, automated CI/CD tooling, or DevOps practices"
+    ],
+    "keywords": [
+      "Java",
+      "Jakarta EE",
+      "Quarkus",
+      "Spring Boot",
+      "TypeScript",
+      "Angular",
+      "Microservices",
+      "API integrations",
+      "Clean Code",
+      "Design patterns",
+      "Git",
+      "GitHub",
+      "CI/CD",
+      "Agile",
+      "Scrum",
+      "Healthcare IT",
+      "MedTech",
+      "SaaS",
+      "DevOps",
+      "Cloud environments"
+    ],
+    "licences": [],
+    "experience_years": [
+      {
+        "years": 4,
+        "area": "software development with focus on Java backend engineering"
+      }
+    ],
+    "language_requirements": [
+      {
+        "language": "German",
+        "level": "C2"
+      },
+      {
+        "language": "English",
+        "level": "Professional proficiency"
+      }
+    ],
+    "skills": [
+      {
+        "name": "Java",
+        "ad_name": "Java",
+        "category": "Technical"
+      },
+      {
+        "name": "Jakarta EE",
+        "ad_name": "Jakarta EE",
+        "category": "Technical"
+      },
+      {
+        "name": "Quarkus",
+        "ad_name": "Quarkus",
+        "category": "Tools"
+      },
+      {
+        "name": "Spring Boot",
+        "ad_name": "Spring Boot",
+        "category": "Tools"
+      },
+      {
+        "name": "TypeScript",
+        "ad_name": "TypeScript",
+        "category": "Technical"
+      },
+      {
+        "name": "Angular",
+        "ad_name": "Angular",
+        "category": "Tools"
+      },
+      {
+        "name": "Microservices architecture",
+        "ad_name": "Microservices",
+        "category": "Technical"
+      },
+      {
+        "name": "API integration",
+        "ad_name": "API integrations",
+        "category": "Technical"
+      },
+      {
+        "name": "Clean Code",
+        "ad_name": "Clean Code",
+        "category": "Technical"
+      },
+      {
+        "name": "Design patterns",
+        "ad_name": "Design patterns",
+        "category": "Technical"
+      },
+      {
+        "name": "System security",
+        "ad_name": "System security",
+        "category": "Technical"
+      },
+      {
+        "name": "Git",
+        "ad_name": "Git",
+        "category": "Tools"
+      },
+      {
+        "name": "GitHub",
+        "ad_name": "GitHub",
+        "category": "Tools"
+      },
+      {
+        "name": "CI/CD pipelines",
+        "ad_name": "CI/CD",
+        "category": "Technical"
+      },
+      {
+        "name": "Automated testing",
+        "ad_name": "Automated testing",
+        "category": "Technical"
+      },
+      {
+        "name": "Agile",
+        "ad_name": "Agile",
+        "category": "Technical"
+      },
+      {
+        "name": "Scrum",
+        "ad_name": "Scrum",
+        "category": "Technical"
+      },
+      {
+        "name": "Code review",
+        "ad_name": "Code reviews",
+        "category": "Soft"
+      },
+      {
+        "name": "DevOps",
+        "ad_name": "DevOps",
+        "category": "Technical"
+      },
+      {
+        "name": "Cloud environments",
+        "ad_name": "Cloud environments",
+        "category": "Technical"
+      }
+    ],
+    "summary": "Ignite, a healthcare software company, seeks a Full-Stack Developer with 4+ years of Java backend experience and TypeScript/Angular frontend skills for a permanent remote role based in Kiel, Germany. The position emphasizes backend microservices architecture, Clean Code principles, and collaborative agile development within a mission-driven team, requiring C2-level German and professional English fluency."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr1h1SSAUGW39guxNrFW",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"German Speaking Full-Stack Developer - Healthcare\",\n  \"company\": \"Ignite\",\n  \"location\": \"Kiel, Germany (Remote across Germany)\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"€60,000 – €75,000 gross per annum\",\n  \"industry\": \"Healthcare software\",\n  \"requirements\": [\n    \"At least 4 years of hands-on software development experience with strong primary focus on Java backend engineering\",\n    \"In-depth proficiency with modern Java toolsets (Jakarta EE, Quarkus, or equivalent enterprise Java frameworks like Spring Boot)\",\n    \"Solid, practical experience building web applications using TypeScript and Angular\",\n    \"Strong command of Clean Code guidelines, software design patterns, system security, and Git/GitHub version control workflows\",\n    \"Legal residency within Germany\",\n    \"C2-level German fluency (written and spoken)\",\n    \"Professional English proficiency\",\n    \"Willingness to travel to Kiel headquarters 1 to 4 times a year for company gatherings\"\n  ],\n  \"responsibilities\": [\n    \"Architect, build, and maintain robust backend microservices and API integrations utilizing modern Java frameworks (Jakarta EE / Quarkus) within an agile Scrum environment\",\n    \"Create responsive, modern user interfaces and deliver seamless end-to-end features using TypeScript and Angular\",\n    \"Take an active part in technology stack decisions, system architecture design, and application security standards\",\n    \"Produce clean, maintainable code adhering strictly to Clean Code principles, participating in regular peer code reviews, automated testing, and CI/CD pipelines\",\n    \"Work shoulder-to-shoulder with 5–10 developers, Product Owners, and cross-functional partners in an open, peer-to-peer communication setting\"\n  ],\n  \"nice_to_have\": [\n    \"Professional background in Healthcare IT, MedTech, SaaS, or medical practice administration systems\",\n    \"Practical experience designing scalable, resilient microservice architectures\",\n    \"Familiarity with modern cloud environments, automated CI/CD tooling, or DevOps practices\"\n  ],\n  \"keywords\": [\n    \"Java\",\n    \"Jakarta EE\",\n    \"Quarkus\",\n    \"Spring Boot\",\n    \"TypeScript\",\n    \"Angular\",\n    \"Microservices\",\n    \"API integrations\",\n    \"Clean Code\",\n    \"Design patterns\",\n    \"Git\",\n    \"GitHub\",\n    \"CI/CD\",\n    \"Agile\",\n    \"Scrum\",\n    \"Healthcare IT\",\n    \"MedTech\",\n    \"SaaS\",\n    \"DevOps\",\n    \"Cloud environments\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 4,\n      \"area\": \"software development with focus on Java backend engineering\"\n    }\n  ],\n  \"language_requirements\": [\n    {\n      \"language\": \"German\",\n      \"level\": \"C2\"\n    },\n    {\n      \"language\": \"English\",\n      \"level\": \"Professional proficiency\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Java\",\n      \"ad_name\": \"Java\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Jakarta EE\",\n      \"ad_name\": \"Jakarta EE\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Quarkus\",\n      \"ad_name\": \"Quarkus\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Spring Boot\",\n      \"ad_name\": \"Spring Boot\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"TypeScript\",\n      \"ad_name\": \"TypeScript\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Angular\",\n      \"ad_name\": \"Angular\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Microservices architecture\",\n      \"ad_name\": \"Microservices\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"API integration\",\n      \"ad_name\": \"API integrations\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Clean Code\",\n      \"ad_name\": \"Clean Code\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Design patterns\",\n      \"ad_name\": \"Design patterns\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"System security\",\n      \"ad_name\": \"System security\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Git\",\n      \"ad_name\": \"Git\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"GitHub\",\n      \"ad_name\": \"GitHub\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"CI/CD pipelines\",\n      \"ad_name\": \"CI/CD\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Automated testing\",\n      \"ad_name\": \"Automated testing\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Agile\",\n      \"ad_name\": \"Agile\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Scrum\",\n      \"ad_name\": \"Scrum\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Code review\",\n      \"ad_name\": \"Code reviews\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"DevOps\",\n      \"ad_name\": \"DevOps\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Cloud environments\",\n      \"ad_name\": \"Cloud environments\",\n      \"category\": \"Technical\"\n    }\n  ],\n  \"summary\": \"Ignite, a healthcare software company, seeks a Full-Stack Developer with 4+ years of Java backend experience and TypeScript/Angular frontend skills for a permanent remote role based in Kiel, Germany. The position emphasizes backend microservices architecture, Clean Code principles, and collaborative agile development within a mission-driven team, requiring C2-level German and professional English fluency.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3466,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1552,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "p082",
+  "ms": 3176,
+  "error": "",
+  "normalized": {
+    "title": "Business Development Manager",
+    "company": "Günther Spelsberg GmbH + Co. KG",
+    "location": "Schalksmühle, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Electrical engineering",
+    "requirements": [],
+    "responsibilities": [],
+    "nice_to_have": [],
+    "keywords": [
+      "Business Development",
+      "Electrical installation",
+      "Enclosure technology",
+      "Sales",
+      "Customer solutions"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [],
+    "skills": [
+      {
+        "name": "Business Development",
+        "ad_name": "Business Development",
+        "category": "Other"
+      }
+    ],
+    "summary": "Günther Spelsberg GmbH + Co. KG, a leading electrical engineering manufacturer with over 120 years of history, is seeking a Business Development Manager to help deliver customized solutions for customers globally. The role offers hybrid work, professional development opportunities, and a team-oriented environment with comprehensive benefits including 30 days vacation and flexible working hours."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSwzFirCwWq9kiuva4gJ",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Business Development Manager (m/f/d)\",\n  \"company\": \"Günther Spelsberg GmbH + Co. KG\",\n  \"location\": \"Schalksmühle, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Electrical engineering\",\n  \"requirements\": [],\n  \"responsibilities\": [],\n  \"nice_to_have\": [],\n  \"keywords\": [\n    \"Business Development\",\n    \"Electrical installation\",\n    \"Enclosure technology\",\n    \"Sales\",\n    \"Customer solutions\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [],\n  \"language_requirements\": [],\n  \"skills\": [\n    {\n      \"name\": \"Business Development\",\n      \"ad_name\": \"Business Development\",\n      \"category\": \"Other\"\n    }\n  ],\n  \"summary\": \"Günther Spelsberg GmbH + Co. KG, a leading electrical engineering manufacturer with over 120 years of history, is seeking a Business Development Manager to help deliver customized solutions for customers globally. The role offers hybrid work, professional development opportunities, and a team-oriented environment with comprehensive benefits including 30 days vacation and flexible working hours.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3626,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 303,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

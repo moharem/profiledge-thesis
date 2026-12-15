@@ -1,0 +1,157 @@
+{
+  "id": "p039",
+  "ms": 9272,
+  "error": "",
+  "normalized": {
+    "title": "Fachinformatiker für Anwendungsentwicklung – Cybersecurity",
+    "company": "Beckhoff Automation GmbH & Co. KG",
+    "location": "Verl, Germany",
+    "employment_type": "Full-time",
+    "salary_range": "",
+    "industry": "Automation technology",
+    "requirements": [
+      "Successfully completed vocational training as Fachinformatiker with specialization in Anwendungsentwicklung or comparable technical qualification",
+      "Programming knowledge in C++, C# or another object-oriented programming language",
+      "Very good German language skills (minimum C1 level)",
+      "Pronounced teamwork ability and communication strength",
+      "Affinity for formalism"
+    ],
+    "responsibilities": [
+      "Further development of internally used software and processes in and with Microsoft D365, Azure DevOps, Microsoft SQL Server, e.g. for automatic monitoring of vulnerabilities in software components or creation of bill of materials for hardware and software components",
+      "Advise and support specialist departments in implementing cybersecure development processes",
+      "Conduct user training on developed and further-developed software",
+      "Support in internal assessment and remediation of security vulnerabilities in software components"
+    ],
+    "nice_to_have": [
+      "Development experience with Microsoft D365, Azure DevOps, Microsoft SQL Server, Visual Studio and version control system Git",
+      "Interest in practical application of artificial intelligence"
+    ],
+    "keywords": [
+      "C++",
+      "C#",
+      "Object-oriented programming",
+      "Microsoft D365",
+      "Azure DevOps",
+      "Microsoft SQL Server",
+      "Visual Studio",
+      "Git",
+      "Cybersecurity",
+      "Software development",
+      "Vulnerability management",
+      "Artificial intelligence",
+      "EtherCAT",
+      "PC-Control"
+    ],
+    "licences": [],
+    "experience_years": [],
+    "language_requirements": [
+      {
+        "language": "German",
+        "level": "C1"
+      }
+    ],
+    "skills": [
+      {
+        "name": "C++",
+        "ad_name": "C++",
+        "category": "Technical"
+      },
+      {
+        "name": "C#",
+        "ad_name": "C#",
+        "category": "Technical"
+      },
+      {
+        "name": "Object-oriented programming",
+        "ad_name": "objektorientierten Programmiersprache",
+        "category": "Technical"
+      },
+      {
+        "name": "Microsoft D365",
+        "ad_name": "Microsoft D365",
+        "category": "Tools"
+      },
+      {
+        "name": "Azure DevOps",
+        "ad_name": "Azure DevOps",
+        "category": "Tools"
+      },
+      {
+        "name": "Microsoft SQL Server",
+        "ad_name": "Microsoft SQL Server",
+        "category": "Tools"
+      },
+      {
+        "name": "Visual Studio",
+        "ad_name": "Visual Studio",
+        "category": "Tools"
+      },
+      {
+        "name": "Git",
+        "ad_name": "Git",
+        "category": "Tools"
+      },
+      {
+        "name": "Cybersecurity",
+        "ad_name": "Cybersecurity",
+        "category": "Technical"
+      },
+      {
+        "name": "Software development",
+        "ad_name": "Softwareentwicklung",
+        "category": "Technical"
+      },
+      {
+        "name": "Vulnerability assessment",
+        "ad_name": "Bewertung von Sicherheitslücken",
+        "category": "Technical"
+      },
+      {
+        "name": "Artificial intelligence",
+        "ad_name": "künstlicher Intelligenz",
+        "category": "Technical"
+      },
+      {
+        "name": "Teamwork",
+        "ad_name": "Teamfähigkeit",
+        "category": "Soft"
+      },
+      {
+        "name": "Communication",
+        "ad_name": "Kommunikationsstärke",
+        "category": "Soft"
+      }
+    ],
+    "summary": "Beckhoff Automation, a pioneer in automation technology, seeks a Fachinformatiker for application development with a focus on cybersecurity. The role involves developing internal software tools in Microsoft D365 and Azure DevOps, advising departments on secure development processes, and supporting vulnerability management. The ideal candidate combines strong programming skills in C++/C#, excellent communication abilities, and interest in practical AI applications."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011Cgr1ckuTxxP2wXmgQ8uJw",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Fachinformatiker (m/w/d) für Anwendungsentwicklung – Cybersecurity\",\n  \"company\": \"Beckhoff Automation GmbH & Co. KG\",\n  \"location\": \"Verl, Germany\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Automation technology\",\n  \"requirements\": [\n    \"Successfully completed vocational training as Fachinformatiker with specialization in Anwendungsentwicklung or comparable technical qualification\",\n    \"Programming knowledge in C++, C# or another object-oriented programming language\",\n    \"Very good German language skills (minimum C1 level)\",\n    \"Pronounced teamwork ability and communication strength\",\n    \"Affinity for formalism\"\n  ],\n  \"responsibilities\": [\n    \"Further development of internally used software and processes in and with Microsoft D365, Azure DevOps, Microsoft SQL Server, e.g. for automatic monitoring of vulnerabilities in software components or creation of bill of materials for hardware and software components\",\n    \"Advise and support specialist departments in implementing cybersecure development processes\",\n    \"Conduct user training on developed and further-developed software\",\n    \"Support in internal assessment and remediation of security vulnerabilities in software components\"\n  ],\n  \"nice_to_have\": [\n    \"Development experience with Microsoft D365, Azure DevOps, Microsoft SQL Server, Visual Studio and version control system Git\",\n    \"Interest in practical application of artificial intelligence\"\n  ],\n  \"keywords\": [\n    \"C++\",\n    \"C#\",\n    \"Object-oriented programming\",\n    \"Microsoft D365\",\n    \"Azure DevOps\",\n    \"Microsoft SQL Server\",\n    \"Visual Studio\",\n    \"Git\",\n    \"Cybersecurity\",\n    \"Software development\",\n    \"Vulnerability management\",\n    \"Artificial intelligence\",\n    \"EtherCAT\",\n    \"PC-Control\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [],\n  \"language_requirements\": [\n    {\n      \"language\": \"German\",\n      \"level\": \"C1\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"C++\",\n      \"ad_name\": \"C++\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"C#\",\n      \"ad_name\": \"C#\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Object-oriented programming\",\n      \"ad_name\": \"objektorientierten Programmiersprache\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Microsoft D365\",\n      \"ad_name\": \"Microsoft D365\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Azure DevOps\",\n      \"ad_name\": \"Azure DevOps\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Microsoft SQL Server\",\n      \"ad_name\": \"Microsoft SQL Server\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Visual Studio\",\n      \"ad_name\": \"Visual Studio\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Git\",\n      \"ad_name\": \"Git\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Cybersecurity\",\n      \"ad_name\": \"Cybersecurity\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Software development\",\n      \"ad_name\": \"Softwareentwicklung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Vulnerability assessment\",\n      \"ad_name\": \"Bewertung von Sicherheitslücken\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Artificial intelligence\",\n      \"ad_name\": \"künstlicher Intelligenz\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Teamwork\",\n      \"ad_name\": \"Teamfähigkeit\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Communication\",\n      \"ad_name\": \"Kommunikationsstärke\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"Beckhoff Automation, a pioneer in automation technology, seeks a Fachinformatiker for application development with a focus on cybersecurity. The role involves developing internal software tools in Microsoft D365 and Azure DevOps, advising departments on secure development processes, and supporting vulnerability management. The ideal candidate combines strong programming skills in C++/C#, excellent communication abilities, and interest in practical AI applications.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3627,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1150,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

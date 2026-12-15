@@ -1,0 +1,130 @@
+{
+  "id": "p044",
+  "ms": 8851,
+  "error": "",
+  "normalized": {
+    "title": "Pflegefachkraft/Altenpfleger",
+    "company": "Maria Frieden Mettingen",
+    "location": "Mettingen, Germany",
+    "employment_type": "Full-time, Part-time",
+    "salary_range": "",
+    "industry": "Elderly care",
+    "requirements": [
+      "3-year completed training in nursing (Gesundheits- und Krankenpfleger, Gesundheits- Kinderkrankenpfleger, Altenpfleger, or Pflegefachmann)",
+      "Nursing qualification recognized in Germany",
+      "Residence in Germany",
+      "Independent working style, motivation and teamwork ability",
+      "Patient and resident-oriented thinking and action",
+      "Experience-oriented care and support according to the Mäeutic care and support model"
+    ],
+    "responsibilities": [
+      "Experience-oriented care and support of residents according to the Mäeutic care and support model, specifically developed for people with dementia, placing the person with all their needs in the foreground",
+      "Interdisciplinary collaboration with other professional groups",
+      "Planning, coordination, and adaptation of the care process and documentation of care measures"
+    ],
+    "nice_to_have": [],
+    "keywords": [
+      "Altenpflege",
+      "Gesundheits- und Krankenpflege",
+      "Pflegeprozess",
+      "Dokumentation",
+      "Demenzbetreuung",
+      "Mäeutisches Pflege- und Betreuungsmodell",
+      "Interdisziplinäre Zusammenarbeit",
+      "Bewohnerbetreuung"
+    ],
+    "licences": [
+      "Abgeschlossene Ausbildung als Gesundheits- und Krankenpfleger, Gesundheits- Kinderkrankenpfleger, Altenpfleger oder Pflegefachmann (m/w/d)"
+    ],
+    "experience_years": [
+      {
+        "years": 3,
+        "area": "Pflegebereich"
+      }
+    ],
+    "language_requirements": [
+      {
+        "language": "German",
+        "level": ""
+      }
+    ],
+    "skills": [
+      {
+        "name": "Elderly care",
+        "ad_name": "Altenpflege",
+        "category": "Technical"
+      },
+      {
+        "name": "Care process planning",
+        "ad_name": "Planung des Pflegeprozesses",
+        "category": "Technical"
+      },
+      {
+        "name": "Care documentation",
+        "ad_name": "Dokumentation von Pflegemaßnahmen",
+        "category": "Technical"
+      },
+      {
+        "name": "Dementia care",
+        "ad_name": "Demenzbetreuung",
+        "category": "Technical"
+      },
+      {
+        "name": "Mäeutic care model",
+        "ad_name": "Mäeutisches Pflege- und Betreuungsmodell",
+        "category": "Technical"
+      },
+      {
+        "name": "Interdisciplinary collaboration",
+        "ad_name": "Interdisziplinäre Zusammenarbeit",
+        "category": "Soft"
+      },
+      {
+        "name": "Teamwork",
+        "ad_name": "Teamfähigkeit",
+        "category": "Soft"
+      },
+      {
+        "name": "Patient orientation",
+        "ad_name": "Patienten- und bewohnerorientiertes Denken und Handeln",
+        "category": "Soft"
+      },
+      {
+        "name": "Independent working",
+        "ad_name": "Selbstständige Arbeitsweise",
+        "category": "Soft"
+      }
+    ],
+    "summary": "Maria Frieden Mettingen seeks experienced nursing professionals (Pflegefachkraft/Altenpfleger) for full-time or part-time positions in day or night shifts at their elderly care facility. The role focuses on experience-oriented care for residents, particularly those with dementia, using the Mäeutic care model, with emphasis on interdisciplinary collaboration and care documentation."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSwn5GTvo96Pxz1je5GY",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Pflegefachkraft/Altenpfleger (m/w/d)\",\n  \"company\": \"Maria Frieden Mettingen\",\n  \"location\": \"Mettingen, Germany\",\n  \"employment_type\": \"Full-time, Part-time\",\n  \"salary_range\": \"\",\n  \"industry\": \"Elderly care\",\n  \"requirements\": [\n    \"3-year completed training in nursing (Gesundheits- und Krankenpfleger, Gesundheits- Kinderkrankenpfleger, Altenpfleger, or Pflegefachmann)\",\n    \"Nursing qualification recognized in Germany\",\n    \"Residence in Germany\",\n    \"Independent working style, motivation and teamwork ability\",\n    \"Patient and resident-oriented thinking and action\",\n    \"Experience-oriented care and support according to the Mäeutic care and support model\"\n  ],\n  \"responsibilities\": [\n    \"Experience-oriented care and support of residents according to the Mäeutic care and support model, specifically developed for people with dementia, placing the person with all their needs in the foreground\",\n    \"Interdisciplinary collaboration with other professional groups\",\n    \"Planning, coordination, and adaptation of the care process and documentation of care measures\"\n  ],\n  \"nice_to_have\": [],\n  \"keywords\": [\n    \"Altenpflege\",\n    \"Gesundheits- und Krankenpflege\",\n    \"Pflegeprozess\",\n    \"Dokumentation\",\n    \"Demenzbetreuung\",\n    \"Mäeutisches Pflege- und Betreuungsmodell\",\n    \"Interdisziplinäre Zusammenarbeit\",\n    \"Bewohnerbetreuung\"\n  ],\n  \"licences\": [\n    \"Abgeschlossene Ausbildung als Gesundheits- und Krankenpfleger, Gesundheits- Kinderkrankenpfleger, Altenpfleger oder Pflegefachmann (m/w/d)\"\n  ],\n  \"experience_years\": [\n    {\n      \"years\": 3,\n      \"area\": \"Pflegebereich\"\n    }\n  ],\n  \"language_requirements\": [\n    {\n      \"language\": \"German\",\n      \"level\": \"\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"Elderly care\",\n      \"ad_name\": \"Altenpflege\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Care process planning\",\n      \"ad_name\": \"Planung des Pflegeprozesses\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Care documentation\",\n      \"ad_name\": \"Dokumentation von Pflegemaßnahmen\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Dementia care\",\n      \"ad_name\": \"Demenzbetreuung\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Mäeutic care model\",\n      \"ad_name\": \"Mäeutisches Pflege- und Betreuungsmodell\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Interdisciplinary collaboration\",\n      \"ad_name\": \"Interdisziplinäre Zusammenarbeit\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Teamwork\",\n      \"ad_name\": \"Teamfähigkeit\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Patient orientation\",\n      \"ad_name\": \"Patienten- und bewohnerorientiertes Denken und Handeln\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Independent working\",\n      \"ad_name\": \"Selbstständige Arbeitsweise\",\n      \"category\": \"Soft\"\n    }\n  ],\n  \"summary\": \"Maria Frieden Mettingen seeks experienced nursing professionals (Pflegefachkraft/Altenpfleger) for full-time or part-time positions in day or night shifts at their elderly care facility. The role focuses on experience-oriented care for residents, particularly those with dementia, using the Mäeutic care model, with emphasis on interdisciplinary collaboration and care documentation.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3452,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1076,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

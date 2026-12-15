@@ -1,0 +1,202 @@
+{
+  "id": "p102",
+  "ms": 15537,
+  "error": "",
+  "normalized": {
+    "title": "Account Manager — New Business & Closing",
+    "company": "Jobgether (on behalf of partner company)",
+    "location": "Germany, Remote",
+    "employment_type": "Full-time",
+    "salary_range": "€5,000–€10,000 monthly (base salary plus performance-based variable compensation)",
+    "industry": "Loyalty programmes / B2B SaaS",
+    "requirements": [
+      "At least three years of B2B sales experience with a demonstrated track record of acquiring new customers and closing commercial agreements",
+      "Experience selling on the provider side of the loyalty, CRM, or marketing industry (loyalty technology company, software platform, agency, or specialist services provider)",
+      "Proven ability to manage the full sales cycle independently from discovery and qualification through presentations, proposals, negotiations, and contract signature",
+      "Experience selling to small and medium-sized businesses and managing multiple opportunities simultaneously",
+      "Ability to explain loyalty programmes in straightforward business terms and connect solutions to customer acquisition, retention, and business economics",
+      "Excellent presentation, negotiation, and relationship-building abilities with confidence engaging business stakeholders",
+      "Fluency in both German and English, with ability to conduct sales conversations, deliver presentations, and negotiate effectively in both languages",
+      "Practical experience using CRM platforms, ideally HubSpot, with strong habits around opportunity qualification, record keeping, follow-up, and forecasting",
+      "Confidence using AI tools in daily sales activities including research, preparation, communication, and pipeline analysis",
+      "Proactive, persistent, and commercially motivated mindset with ability to maintain deal momentum and navigate objections",
+      "Openness to coaching, willingness to share knowledge, and team-oriented approach to improving sales performance",
+      "Ability to work independently in an international remote environment and maintain reliable availability during Central European Time (CET) business hours"
+    ],
+    "responsibilities": [
+      "Own the full sales cycle: manage qualified opportunities from initial discovery through solution development, proposal preparation, commercial negotiations, and signed agreements",
+      "Conduct consultative discovery to understand prospect's business model, target audience, commercial priorities, and customer acquisition challenges",
+      "Develop tailored loyalty propositions demonstrating how loyalty currencies can help businesses attract customers, increase spending, and encourage repeat purchases",
+      "Lead presentations and negotiations, deliver compelling sales pitches, prepare customized proposals, address objections, and guide decision-makers toward purchasing decisions",
+      "Maintain deal momentum by establishing clear next steps, engaging stakeholders, following up consistently, and proactively addressing obstacles",
+      "Manage pipeline and forecasting: maintain accurate HubSpot records, qualify opportunities objectively, track deal progression, and produce realistic forecasts",
+      "Leverage AI-powered tools to improve prospect research, meeting preparation, follow-up communications, and pipeline analysis",
+      "Coordinate with Sales Development Representatives on qualified leads and provide Customer Success with structured handovers covering customer objectives and implementation expectations",
+      "Contribute to sales strategy by sharing insights on successful deals, objections, customer needs, and conversion challenges",
+      "Collaborate with Head of Partnerships on live opportunities, commercial strategies, and initiatives supporting sales team growth"
+    ],
+    "nice_to_have": [],
+    "keywords": [
+      "B2B sales",
+      "New business development",
+      "Sales cycle management",
+      "Loyalty programmes",
+      "CRM",
+      "HubSpot",
+      "Consultative selling",
+      "Pipeline management",
+      "Sales forecasting",
+      "Proposal development",
+      "Commercial negotiations",
+      "Customer acquisition",
+      "Retention strategies",
+      "AI sales tools",
+      "SME sales",
+      "Loyalty technology",
+      "Marketing technology",
+      "Sales presentations",
+      "Deal closure",
+      "Stakeholder management"
+    ],
+    "licences": [],
+    "experience_years": [
+      {
+        "years": 3,
+        "area": "B2B sales"
+      }
+    ],
+    "language_requirements": [
+      {
+        "language": "German",
+        "level": "fluent"
+      },
+      {
+        "language": "English",
+        "level": "fluent"
+      }
+    ],
+    "skills": [
+      {
+        "name": "B2B sales",
+        "ad_name": "B2B sales experience",
+        "category": "Technical"
+      },
+      {
+        "name": "Full-cycle sales",
+        "ad_name": "Full-cycle sales ownership",
+        "category": "Technical"
+      },
+      {
+        "name": "Consultative selling",
+        "ad_name": "Consultative selling",
+        "category": "Technical"
+      },
+      {
+        "name": "Pipeline management",
+        "ad_name": "Pipeline management",
+        "category": "Technical"
+      },
+      {
+        "name": "Sales forecasting",
+        "ad_name": "Forecasting",
+        "category": "Technical"
+      },
+      {
+        "name": "Proposal development",
+        "ad_name": "Proposal preparation",
+        "category": "Technical"
+      },
+      {
+        "name": "Commercial negotiations",
+        "ad_name": "Commercial negotiations",
+        "category": "Technical"
+      },
+      {
+        "name": "Customer acquisition",
+        "ad_name": "Customer acquisition",
+        "category": "Technical"
+      },
+      {
+        "name": "Loyalty programmes",
+        "ad_name": "Loyalty programmes",
+        "category": "Other"
+      },
+      {
+        "name": "HubSpot",
+        "ad_name": "HubSpot",
+        "category": "Tools"
+      },
+      {
+        "name": "CRM platforms",
+        "ad_name": "CRM platforms",
+        "category": "Tools"
+      },
+      {
+        "name": "AI tools",
+        "ad_name": "AI-powered tools",
+        "category": "Tools"
+      },
+      {
+        "name": "Sales presentations",
+        "ad_name": "Sales presentations",
+        "category": "Technical"
+      },
+      {
+        "name": "Stakeholder management",
+        "ad_name": "Stakeholder engagement",
+        "category": "Soft"
+      },
+      {
+        "name": "Relationship building",
+        "ad_name": "Relationship-building",
+        "category": "Soft"
+      },
+      {
+        "name": "Communication",
+        "ad_name": "Communication skills",
+        "category": "Soft"
+      },
+      {
+        "name": "Objection handling",
+        "ad_name": "Navigate objections",
+        "category": "Technical"
+      },
+      {
+        "name": "SME sales",
+        "ad_name": "SME sales expertise",
+        "category": "Technical"
+      }
+    ],
+    "summary": "This is a full-cycle B2B Account Manager role focused on new business development and closing deals in the loyalty programmes space. The successful candidate will manage qualified sales opportunities from discovery through contract closure, working with small and medium-sized businesses to demonstrate how loyalty solutions drive customer acquisition and retention. The position is remote-based in Germany, requires fluency in German and English, and offers a competitive salary of €5,000–€10,000 monthly with performance-based variable compensation."
+  },
+  "raw_response": {
+    "model": "claude-haiku-4-5-20251001",
+    "id": "msg_011CgSx8cPHDHMCYKgdRC7zV",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "```json\n{\n  \"title\": \"Account Manager — New Business & Closing\",\n  \"company\": \"Jobgether (on behalf of partner company)\",\n  \"location\": \"Germany, Remote\",\n  \"employment_type\": \"Full-time\",\n  \"salary_range\": \"€5,000–€10,000 monthly (base salary plus performance-based variable compensation)\",\n  \"industry\": \"Loyalty programmes / B2B SaaS\",\n  \"requirements\": [\n    \"At least three years of B2B sales experience with a demonstrated track record of acquiring new customers and closing commercial agreements\",\n    \"Experience selling on the provider side of the loyalty, CRM, or marketing industry (loyalty technology company, software platform, agency, or specialist services provider)\",\n    \"Proven ability to manage the full sales cycle independently from discovery and qualification through presentations, proposals, negotiations, and contract signature\",\n    \"Experience selling to small and medium-sized businesses and managing multiple opportunities simultaneously\",\n    \"Ability to explain loyalty programmes in straightforward business terms and connect solutions to customer acquisition, retention, and business economics\",\n    \"Excellent presentation, negotiation, and relationship-building abilities with confidence engaging business stakeholders\",\n    \"Fluency in both German and English, with ability to conduct sales conversations, deliver presentations, and negotiate effectively in both languages\",\n    \"Practical experience using CRM platforms, ideally HubSpot, with strong habits around opportunity qualification, record keeping, follow-up, and forecasting\",\n    \"Confidence using AI tools in daily sales activities including research, preparation, communication, and pipeline analysis\",\n    \"Proactive, persistent, and commercially motivated mindset with ability to maintain deal momentum and navigate objections\",\n    \"Openness to coaching, willingness to share knowledge, and team-oriented approach to improving sales performance\",\n    \"Ability to work independently in an international remote environment and maintain reliable availability during Central European Time (CET) business hours\"\n  ],\n  \"responsibilities\": [\n    \"Own the full sales cycle: manage qualified opportunities from initial discovery through solution development, proposal preparation, commercial negotiations, and signed agreements\",\n    \"Conduct consultative discovery to understand prospect's business model, target audience, commercial priorities, and customer acquisition challenges\",\n    \"Develop tailored loyalty propositions demonstrating how loyalty currencies can help businesses attract customers, increase spending, and encourage repeat purchases\",\n    \"Lead presentations and negotiations, deliver compelling sales pitches, prepare customized proposals, address objections, and guide decision-makers toward purchasing decisions\",\n    \"Maintain deal momentum by establishing clear next steps, engaging stakeholders, following up consistently, and proactively addressing obstacles\",\n    \"Manage pipeline and forecasting: maintain accurate HubSpot records, qualify opportunities objectively, track deal progression, and produce realistic forecasts\",\n    \"Leverage AI-powered tools to improve prospect research, meeting preparation, follow-up communications, and pipeline analysis\",\n    \"Coordinate with Sales Development Representatives on qualified leads and provide Customer Success with structured handovers covering customer objectives and implementation expectations\",\n    \"Contribute to sales strategy by sharing insights on successful deals, objections, customer needs, and conversion challenges\",\n    \"Collaborate with Head of Partnerships on live opportunities, commercial strategies, and initiatives supporting sales team growth\"\n  ],\n  \"nice_to_have\": [],\n  \"keywords\": [\n    \"B2B sales\",\n    \"New business development\",\n    \"Sales cycle management\",\n    \"Loyalty programmes\",\n    \"CRM\",\n    \"HubSpot\",\n    \"Consultative selling\",\n    \"Pipeline management\",\n    \"Sales forecasting\",\n    \"Proposal development\",\n    \"Commercial negotiations\",\n    \"Customer acquisition\",\n    \"Retention strategies\",\n    \"AI sales tools\",\n    \"SME sales\",\n    \"Loyalty technology\",\n    \"Marketing technology\",\n    \"Sales presentations\",\n    \"Deal closure\",\n    \"Stakeholder management\"\n  ],\n  \"licences\": [],\n  \"experience_years\": [\n    {\n      \"years\": 3,\n      \"area\": \"B2B sales\"\n    }\n  ],\n  \"language_requirements\": [\n    {\n      \"language\": \"German\",\n      \"level\": \"fluent\"\n    },\n    {\n      \"language\": \"English\",\n      \"level\": \"fluent\"\n    }\n  ],\n  \"skills\": [\n    {\n      \"name\": \"B2B sales\",\n      \"ad_name\": \"B2B sales experience\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Full-cycle sales\",\n      \"ad_name\": \"Full-cycle sales ownership\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Consultative selling\",\n      \"ad_name\": \"Consultative selling\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Pipeline management\",\n      \"ad_name\": \"Pipeline management\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Sales forecasting\",\n      \"ad_name\": \"Forecasting\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Proposal development\",\n      \"ad_name\": \"Proposal preparation\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Commercial negotiations\",\n      \"ad_name\": \"Commercial negotiations\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Customer acquisition\",\n      \"ad_name\": \"Customer acquisition\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Loyalty programmes\",\n      \"ad_name\": \"Loyalty programmes\",\n      \"category\": \"Other\"\n    },\n    {\n      \"name\": \"HubSpot\",\n      \"ad_name\": \"HubSpot\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"CRM platforms\",\n      \"ad_name\": \"CRM platforms\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"AI tools\",\n      \"ad_name\": \"AI-powered tools\",\n      \"category\": \"Tools\"\n    },\n    {\n      \"name\": \"Sales presentations\",\n      \"ad_name\": \"Sales presentations\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"Stakeholder management\",\n      \"ad_name\": \"Stakeholder engagement\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Relationship building\",\n      \"ad_name\": \"Relationship-building\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Communication\",\n      \"ad_name\": \"Communication skills\",\n      \"category\": \"Soft\"\n    },\n    {\n      \"name\": \"Objection handling\",\n      \"ad_name\": \"Navigate objections\",\n      \"category\": \"Technical\"\n    },\n    {\n      \"name\": \"SME sales\",\n      \"ad_name\": \"SME sales expertise\",\n      \"category\": \"Technical\"\n    }\n  ],\n  \"summary\": \"This is a full-cycle B2B Account Manager role focused on new business development and closing deals in the loyalty programmes space. The successful candidate will manage qualified sales opportunities from discovery through contract closure, working with small and medium-sized businesses to demonstrate how loyalty solutions drive customer acquisition and retention. The position is remote-based in Germany, requires fluency in German and English, and offers a competitive salary of €5,000–€10,000 monthly with performance-based variable compensation.\"\n}\n```"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 3879,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 1757,
+      "service_tier": "standard",
+      "inference_geo": "not_available",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}
